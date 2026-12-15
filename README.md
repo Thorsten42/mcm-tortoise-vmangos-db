@@ -5,34 +5,79 @@ No remote is configured.
 
 ## Layout
 
-- `sql/create_databases.sql` - creates and structures `vmangos_world`,
-  `vmangos_characters`, `vmangos_logon`, `vmangos_logs`.
+- `sql/create_databases.sql` - creates and structures the default databases
+  (`vmangos` world, `vmangos_characters`, `vmangos_logon`, `vmangos_logs`).
 - `sql/base/vmangos_world_*.sql` - one file per world table (175 files), split
   from the official vmangos database snapshot `db-89a0aef` (2026-12-15, max
   migration `20261214185037`), in the Tortoise `tw_world_*.sql` style.
 - `sql/base/vmangos_characters.sql`, `vmangos_logon.sql`, `vmangos_logs.sql` -
   the official characters, logon and logs base dumps.
-- `sql/setup_databases.sh` / `sql/setup_databases.bat` - create the databases
-  from `create_databases.sql`, load the committed base files, then apply
-  `sql/database_updates/{world,character,auth}/*.sql` in filename order.
+- `sql/setup_databases.sh` (Linux) and `sql/setup_databases.ps1` / `.bat`
+  (Windows) - create the databases, load the base, then apply missing
+  `sql/database_updates/{world,character,auth}/*.sql` migrations in order.
 - `sql/database_updates/{world,character,auth}/` - ordered migrations after the
   base snapshot (no upstream migration newer than `20261214185037` exists at
   scaffold time; the directories are ready).
-- `sql/wip_updates/create_update.sh` - build a timestamped migration from the
-  wip SQL files; defaults to `world`, accepts `world|character|auth`.
+- `sql/wip_updates/` - drop new `*.sql` files here, then run
+  `create_update.sh` (Linux) or `create_update.ps1` / `.bat` (Windows) to build
+  a timestamped migration.
+- `sql/check_update.py` - migration checker (naming, header, target, idempotency).
 
 ## Setup
 
-Set `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, `MYSQL_PASSWORD` (or `MYSQL_PWD`)
-as needed, then run:
+Connection parameters are accepted as flags or environment variables; no
+credentials are stored in this repository:
 
 ```sh
-bash sql/setup_databases.sh
+bash sql/setup_databases.sh --host 127.0.0.1 --port 3306 --user <user> \
+  --password <password> --prefix vmangos
 ```
 
-On Windows use `sql\setup_databases.bat`.
+Windows:
 
-The resulting world database has the same table list, row counts and
-`migrations` table as the official vmangos snapshot `db-89a0aef` portion of
-`p5clean_base`; the six module tables and the Tortoise/TW data layer are applied
-on top later as separate steps, not in this base repository.
+```bat
+sql\setup_databases.bat --host 127.0.0.1 --port 3306 --user <user> --password <password> --prefix vmangos
+```
+
+or `powershell -File sql\setup_databases.ps1 -DbHost ... -Port ... -User ... -Password ... -Prefix vmangos`.
+
+Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`,
+`P_logs`. The world base files (`vmangos_world_*.sql`) load into `P`.
+
+### Idempotency and migrations
+
+- First run on an empty server: applies `create_databases.sql`, loads the base
+  (175 world table files + characters/logon/logs), then applies migrations.
+- Re-run: when `P.migrations` already has rows, the base is not reloaded; only
+  migration files whose 14-digit timestamp is not in the target DB's `migrations`
+  table are applied and recorded there (`INSERT IGNORE INTO migrations (id)`).
+- A failing SQL file stops the script with its path and target database named.
+
+## Adding a migration (wip_updates)
+
+1. Put one or more `*.sql` files in `sql/wip_updates/` (generated migrations are
+   ignored as input).
+2. Run `./create_update.sh --target world` (or `character` / `auth`); Windows:
+   `create_update.ps1 -Target world` or `create_update.bat -Target world`.
+3. The generated file is `sql/database_updates/<target>/<YYYYMMDDHHMMSS>_<suffix>.sql`
+   with suffix `world`, `characters` or `logon`. Its required header is:
+
+   ```sql
+   -- target: world|character|auth
+   -- migration: YYYYMMDDHHMMSS_suffix
+   -- generated: YYYY-MM-DDTHH:MM:SSZ
+   -- files: file1.sql, file2.sql
+   ```
+
+4. The generator calls `python sql/check_update.py <file>` and removes the file
+   on failure. Run `python sql/check_update.py sql/database_updates` to check
+   all migrations. The checker requires the filename/header target to match the
+   directory and rejects non-idempotent statements: bare `INSERT INTO` (use
+   `INSERT IGNORE`, `REPLACE`, or `ON DUPLICATE KEY UPDATE`), `CREATE TABLE`
+   without `IF NOT EXISTS`, `DROP TABLE` without `IF EXISTS`, `CREATE INDEX`
+   without `IF NOT EXISTS`, `ALTER TABLE ADD/DROP COLUMN` without
+   `IF [NOT] EXISTS`, database create/drop without guards, and `RENAME TABLE`.
+
+The resulting world database matches the official vmangos snapshot tables, row
+counts and `migrations` table; the module tables and special layers are applied
+on top as separate steps.
