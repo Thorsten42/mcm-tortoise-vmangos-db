@@ -1,0 +1,208 @@
+#!/usr/bin/env python3
+"""MCM-1362 (C0): boot-gate a converted world database on a mangosd binary.
+
+Starts a temporary mangosd against --db using a copy of --conf-template with its own logs
+directory and world port, waits for "World initialized.", counts load lines and errors, then
+stops the process. Does not modify the template or the DB.
+
+Usage:
+  python tools/db/boot_gate.py --db vmlin_dbconv \
+    --mangosd /opt/mcm/server-mcm/bin/mangosd \
+    --conf-template /opt/mcm/server-mcm/etc/mangosd.conf \
+    --work-dir /tmp/mcm-boot-gate --port 8115 --data-dir /opt/mcm/data
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import re
+import signal
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+
+def set_conf_key(lines: list[str], key: str, value: str) -> list[str]:
+    pat = re.compile(r"^\s*" + re.escape(key) + r"\s*=")
+    out = []
+    found = False
+    for line in lines:
+        if pat.match(line):
+            out.append(f"{key} = {value}")
+            found = True
+        else:
+            out.append(line)
+    if not found:
+        out.append(f"{key} = {value}")
+    return out
+
+
+def read_text(path: Path) -> str:
+    try:
+        return path.read_text(encoding="utf-8", errors="replace")
+    except OSError:
+        return ""
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description="MCM-1362 C0 boot gate")
+    ap.add_argument("--db", required=True, help="converted world database name")
+    ap.add_argument("--conf-template", required=True, help="mangosd.conf template to copy")
+    ap.add_argument("--mangosd", required=True, help="mangosd executable")
+    ap.add_argument("--work-dir", required=True, help="scratch directory for conf/logs")
+    ap.add_argument("--port", type=int, default=8115, help="temporary WorldServerPort")
+    ap.add_argument("--host", default=os.environ.get("MCM_DB_HOST", "127.0.0.1"))
+    ap.add_argument("--db-port", type=int, default=int(os.environ.get("MCM_DB_PORT", "3317")))
+    ap.add_argument("--user", default=os.environ.get("MCM_DB_USER", "mangos"))
+    ap.add_argument("--password", default=os.environ.get("MCM_DB_PASSWORD", "mangos"))
+    ap.add_argument("--data-dir", default="", help="override DataDir in the generated config")
+    ap.add_argument("--wait", type=int, default=120, help="seconds to wait for World initialized.")
+    ap.add_argument("--max-errors", type=int, default=0, help="allowed ERROR lines (-1 = report only)")
+    ap.add_argument("--out", default="", help="markdown report path")
+    ap.add_argument("--json-out", default="", help="JSON report path")
+    args = ap.parse_args()
+
+    work = Path(args.work_dir)
+    logs = work / "logs"
+    logs.mkdir(parents=True, exist_ok=True)
+    template = Path(args.conf_template)
+    if not template.is_file():
+        print(f"ERROR: config template not found: {template}", file=sys.stderr)
+        return 2
+    mangosd = Path(args.mangosd)
+    if not mangosd.is_file():
+        print(f"ERROR: mangosd not found: {mangosd}", file=sys.stderr)
+        return 2
+
+    lines = template.read_text(encoding="utf-8").splitlines()
+    info = '"' + ";".join([args.host, str(args.db_port), args.user, args.password, args.db]) + '"'
+    lines = set_conf_key(lines, "WorldDatabase.Info", info)
+    lines = set_conf_key(lines, "WorldServerPort", str(args.port))
+    lines = set_conf_key(lines, "LogsDir", '"' + str(logs).replace("\\", "/") + '"')
+    lines = set_conf_key(lines, "LogFile.TimeStamp", "0")
+    lines = set_conf_key(lines, "LogFile.Basic", '"Server.log"')
+    lines = set_conf_key(lines, "SOAP.Enabled", "0")
+    if args.data_dir:
+        lines = set_conf_key(lines, "DataDir", '"' + args.data_dir.replace("\\", "/") + '"')
+    conf = work / "mangosd.gate.conf"
+    conf.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+    console_log = work / "console.log"
+    env = os.environ.copy()
+    # Do not leak the DB password into the log; the config file necessarily carries it (temp dir).
+    started = time.time()
+    with open(console_log, "wb") as con_fh:
+        proc = subprocess.Popen(
+            [str(mangosd), "-c", str(conf)],
+            cwd=str(mangosd.parent),
+            stdin=subprocess.PIPE,
+            stdout=con_fh,
+            stderr=subprocess.STDOUT,
+            env=env,
+        )
+        booted = False
+        log_path = logs / "Server.log"
+        deadline = started + args.wait
+        while time.time() < deadline:
+            if log_path.exists() and "World initialized." in read_text(log_path):
+                booted = True
+                break
+            if proc.poll() is not None:
+                break
+            time.sleep(0.5)
+        time.sleep(1.0)
+        elapsed = time.time() - started
+        if proc.poll() is None:
+            if os.name == "nt":
+                proc.terminate()
+            else:
+                proc.send_signal(signal.SIGTERM)
+            try:
+                proc.wait(timeout=15)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait(timeout=5)
+        rc = proc.returncode
+
+    log_text = ""
+    for cand in sorted(logs.glob("*Server*.log")) + sorted(logs.glob("server_*.log")):
+        if cand.exists():
+            log_text += read_text(cand) + "\n"
+    if not log_text.strip():
+        log_text = read_text(console_log)
+
+    log_lines = log_text.splitlines()
+    initialized = [ln for ln in log_lines if "World initialized." in ln]
+    errors = [ln for ln in log_lines if re.search(r"\bERROR\b|\bERROR:", ln)]
+    loaded_dyn = [ln for ln in log_lines if "Loaded dynamic module" in ln]
+    loaded_summary = [ln for ln in log_lines if re.search(r"\bLoaded\b", ln)]
+    arrow_loaded = [ln for ln in log_lines if ">> Loaded" in ln]
+    mod_lines = [ln for ln in log_lines if "[mod-tortoise-db-scripts]" in ln]
+    error_unique = []
+    seen = set()
+    for ln in errors:
+        if ln not in seen:
+            seen.add(ln)
+            error_unique.append(ln)
+
+    report = {
+        "db": args.db,
+        "mangosd": str(mangosd),
+        "conf": str(conf),
+        "work_dir": str(work),
+        "port": args.port,
+        "booted": bool(booted),
+        "elapsed_seconds": round(elapsed, 1),
+        "process_returncode": rc,
+        "world_initialized_lines": initialized,
+        "error_count": len(errors),
+        "unique_error_count": len(error_unique),
+        "loaded_dynamic_modules": loaded_dyn,
+        "loaded_line_count": len(loaded_summary),
+        "arrow_loaded_line_count": len(arrow_loaded),
+        "mod_tortoise_db_scripts_lines": mod_lines,
+        "first_errors": error_unique[:20],
+        "log_files": [str(p) for p in sorted(logs.glob("*.log"))],
+    }
+    md = [
+        f"# MCM-1362 C0 boot gate: `{args.db}`",
+        "",
+        f"- mangosd: `{mangosd}` (cwd `{mangosd.parent}`), temp conf `{conf}`, port {args.port}",
+        f"- booted: **{'YES' if booted else 'NO'}** in {elapsed:.1f}s (process rc {rc})",
+        f"- World initialized lines: {len(initialized)}",
+        f"- Loaded dynamic modules: {len(loaded_dyn)}"
+        + (": " + "; ".join(x.strip() for x in loaded_dyn) if loaded_dyn else ""),
+        f"- load lines: `>> Loaded` {len(arrow_loaded)}, `Loaded` total {len(loaded_summary)}, "
+        f"`[mod-tortoise-db-scripts]` {len(mod_lines)}",
+        f"- ERROR lines: {len(errors)} ({len(error_unique)} unique)",
+        "",
+    ]
+    if error_unique:
+        md += ["## First errors (unique, max 20)", ""]
+        md += ["```text", *error_unique[:20], "```", ""]
+    if mod_lines:
+        md += ["## mod-tortoise-db-scripts lines", "", "```text", *mod_lines[:10], "```", ""]
+    md += [f"Logs kept in `{logs}` (console: `{console_log}`).", ""]
+    text = "\n".join(md)
+    if args.out:
+        Path(args.out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.out).write_text(text, encoding="utf-8", newline="\n")
+    if args.json_out:
+        Path(args.json_out).parent.mkdir(parents=True, exist_ok=True)
+        Path(args.json_out).write_text(json.dumps(report, indent=2), encoding="utf-8", newline="\n")
+    print(text)
+    if not booted:
+        return 1
+    if args.max_errors >= 0 and len(errors) > args.max_errors:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:  # noqa: BLE001
+        print(f"ERROR: {exc}", file=sys.stderr)
+        raise SystemExit(1)
