@@ -1,7 +1,7 @@
 # mcm-tortoise-vmangos-db
 
-Local private database repository for the vmangos base in the Tortoise WoW layout.
-No remote is configured.
+Private database repository for the vmangos base in the Tortoise WoW layout.
+Remote: private GitLab `tortoise/mcm-tortoise-vmangos-db` (`main`); do not push to a public remote.
 
 ## Layout
 
@@ -40,6 +40,7 @@ sql\setup_databases.bat --host 127.0.0.1 --port 3306 --user <user> --password <p
 ```
 
 or `powershell -File sql\setup_databases.ps1 -DbHost ... -Port ... -User ... -Password ... -Prefix vmangos`.
+Add `-MySQL C:\path\to\mysql.exe` when neither `mariadb` nor `mysql` is on `PATH`. The database user must have server-level `CREATE`/`DROP` and database `ALTER`/`INDEX`/`INSERT` privileges (on the lab server port 3306 the `mangos` user has only per-prefix grants; `root` was used for the clean acceptance pass). The row-layer tables and Turtle-minus-upstream rows are applied on top of this base by the core repo (see `modules/mod-tortoise-db-scripts/sql/module_tables.sql` and `sql/import/README.md` there).
 
 Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`,
 `P_logs`. The world base files (`vmangos_world_*.sql`) load into `P`.
