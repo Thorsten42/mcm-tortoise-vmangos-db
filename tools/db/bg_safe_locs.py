@@ -6,11 +6,13 @@ and the core's fixed WS/AB/AV graveyard ids use the 1.12 ids. The core module mo
 dbc's records at startup from `world_safe_locs_alias` (module SQL, staged with the other module SQL). This step reads
 the dbc file, applies the alias rows with the core's rules (target must exist, an id that already has a record is
 refused) and checks every start point of every battleground_template row (patch rows included) and every fixed
-graveyard id. Read-only. Run it on the staged world (after the module SQL), with the DataDir's WorldSafeLocs.dbc.
+graveyard id. Ids the dbc uses for another place come from `world_safe_locs_map_alias` (id, map the core expects,
+target): applied with the core's rules (target must exist and lie on that map) to the core's lookups with a known map only
+(the Alterac Valley graveyards and the faction fallback graveyards 10 on map 1 / 4 on map 0). Read-only. Run it on the
+staged world (after the module SQL), with the DataDir's WorldSafeLocs.dbc.
 
 Usage: bg_safe_locs.py check --db <staged world> --dbc <DataDir>/dbc/WorldSafeLocs.dbc [--port 3317]
 Exit 1 when a start point or a fixed graveyard id does not resolve, or resolves to a record on another map.
-The AV Snowfall graveyard (169) is reported, not counted: on the TortoiseWoW dbc 169 is its own location on map 821.
 """
 import argparse, os, struct, subprocess, sys
 
@@ -23,8 +25,13 @@ CORE_IDS = {
     "Arathi Basin": (529, [890, 889, 895, 894, 893, 897, 896, 898, 899]),
     "Alterac Valley": (30, [611, 610, 751, 689, 729, 749, 690, 750, 169]),
 }
+# the core's lookups that go through McmWorldSafeLocOnMap(id, map): (label, map, ids)
+MAP_LOOKUPS = [
+    ("Alterac Valley", 30, [751, 689, 729, 169, 749, 690, 750, 611, 610]),
+    ("Fallback graveyard (Horde)", 1, [10]),
+    ("Fallback graveyard (Alliance)", 0, [4]),
+]
 TEMPLATE_MAP = {1: 30, 2: 489, 3: 529, 4: 26}
-REPORTED_ONLY = {169}
 
 
 def q(a, sql):
@@ -63,6 +70,21 @@ def check(a):
                 refused += 1
                 print("alias %d -> %d refused (target missing or id taken)" % (aid, tid))
     print("world_safe_locs_alias: %s, %d added, %d refused" % ("present" if have_alias else "ABSENT", added, refused))
+    have_map_alias = q(a, "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = DATABASE() "
+                          "AND table_name = 'world_safe_locs_map_alias'")[0][0] != "0"
+    map_alias = {}
+    added = refused = 0
+    if have_map_alias:
+        for aid, mid, tid in q(a, "SELECT `id`, `map_id`, `target_id` FROM `world_safe_locs_map_alias` ORDER BY `id`, `map_id`"):
+            aid, mid, tid = int(aid), int(mid), int(tid)
+            if tid in store and store[tid][1] == mid:
+                map_alias[(aid, mid)] = store[tid]
+                added += 1
+            else:
+                refused += 1
+                print("map alias %d on map %d -> %d refused (target missing or on another map)" % (aid, mid, tid))
+    print("world_safe_locs_map_alias: %s, %d added, %d refused" % ("present" if have_map_alias else "ABSENT", added, refused))
+    on_map = {(sid, mapid) for _n, mapid, ids in MAP_LOOKUPS for sid in ids}
     bad = 0
     for bid, patch, sa, sh in q(a, "SELECT `id`, `patch`, `alliance_start_location`, `horde_start_location` "
                                   "FROM `battleground_template` ORDER BY `id`, `patch`"):
@@ -74,13 +96,16 @@ def check(a):
             print("template %d patch %s %s start %d: %s%s" % (bid, patch, side, sid,
                   "dbc %d map %d (%.1f, %.1f, %.1f)" % e if e else "MISSING", "" if ok else "  <-- FAIL"))
             bad += not ok
-    for name, (mapid, ids) in CORE_IDS.items():
+    checks = [(name, mapid, ids) for name, (mapid, ids) in CORE_IDS.items()]
+    checks += [(name, mapid, ids) for name, mapid, ids in MAP_LOOKUPS if name not in CORE_IDS]
+    for name, mapid, ids in checks:
         for sid in ids:
-            e = store.get(sid)
+            e = map_alias.get((sid, mapid)) if (sid, mapid) in on_map else None
+            e = e or store.get(sid)
             ok = e is not None and e[1] == mapid
-            note = "" if ok else ("  (reported only)" if sid in REPORTED_ONLY else "  <-- FAIL")
-            print("%s graveyard/start %d: %s%s" % (name, sid, "dbc %d map %d" % e[:2] if e else "MISSING", note))
-            bad += (not ok) and sid not in REPORTED_ONLY
+            print("%s graveyard/start %d: %s%s" % (name, sid, "dbc %d map %d" % e[:2] if e else "MISSING",
+                                                   "" if ok else "  <-- FAIL"))
+            bad += not ok
     print("bg_safe_locs: %s" % ("PASS" if bad == 0 else "FAIL (%d)" % bad))
     return 0 if bad == 0 else 1
 
