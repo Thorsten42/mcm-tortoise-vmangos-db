@@ -22,6 +22,12 @@ Remote: private GitLab `tortoise/mcm-tortoise-vmangos-db` (`main`); do not push 
   `create_update.sh` (Linux) or `create_update.ps1` / `.bat` (Windows) to build
   a timestamped migration.
 - `sql/check_update.py` - migration checker (naming, header, target, idempotency).
+- `sql/tortoise_source/client_dbc_tables.sql` - schema of the 93 client-DBC tables the Tortoise
+  repository has no base file for; `tools/db/build_repo_world.py` adds them when it builds
+  `tw_world_src` from a Tortoise repository checkout.
+- `dumps/tw_world_src/` - mysqldump of `tw_world_src`, the source of the conversion pipeline
+  (35.6 MB gz), with SHA-256, per-table row counts and a README. Tortoise data: private only,
+  never push it to a public remote.
 
 ## Setup
 
