@@ -1,0 +1,12 @@
+-- A-D93 overlay: the rows tw_world_cur (Tortoise data dir 2026-09-26) has and the repo at 1181dev does not (MCM-1402, manager-1354).
+-- Applied to tw_world_src after the repo build; INSERT IGNORE so a row the repo later gains wins. Bot rows are not here (bots_tables).
+INSERT  IGNORE INTO `creature` (`guid`, `id`, `id2`, `id3`, `id4`, `map`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecsmin`, `spawntimesecsmax`, `wander_distance`, `health_percent`, `mana_percent`, `movement_type`, `spawn_flags`, `visibility_mod`) VALUES (332778,60053,0,0,0,0,-8792.97,651.797,95.033,3.99882,120,120,0,100,100,0,0,0);
+INSERT  IGNORE INTO `creature` (`guid`, `id`, `id2`, `id3`, `id4`, `map`, `position_x`, `position_y`, `position_z`, `orientation`, `spawntimesecsmin`, `spawntimesecsmax`, `wander_distance`, `health_percent`, `mana_percent`, `movement_type`, `spawn_flags`, `visibility_mod`) VALUES (332779,60053,0,0,0,1,-1391.88,-137.421,158.538,0.501992,120,120,0,100,100,0,0,0);
+INSERT  IGNORE INTO `areatrigger_involvedrelation` (`id`, `quest`) VALUES (522,1719);
+INSERT  IGNORE INTO `scripted_areatrigger` (`entry`, `script_name`) VALUES (2786,'at_stormwind_gates');
+INSERT  IGNORE INTO `gossip_menu` (`entry`, `text_id`, `script_id`, `condition_id`) VALUES (7167,8437,0,0);
+INSERT  IGNORE INTO `aura_event_script` (`spell_id`, `eff_index`, `event`, `script_id`, `comment`) VALUES (28169,0,1,9324001,'Mutating Injection removed (expiry, dispel, death, cancel): Mutagen Explosion 28206 from the caster on the target, Poison Cloud 28240 by the target on itself (spell_mutating_injection)');
+INSERT  IGNORE INTO `aura_event_script` (`spell_id`, `eff_index`, `event`, `script_id`, `comment`) VALUES (56516,0,4,9322005,'Solnius aura 56516 dispelled: adds 56517 on map 807 (spell_hateforge_dispel_counterpart)');
+INSERT  IGNORE INTO `spell_target_condition` (`spell_id`, `eff_index`, `condition_id`, `comment`) VALUES (27812,0,7019001,'Void Blast: not on a unit with Chains of Kel\'Thuzad 28410 (spell_kelthuzad_void_blast); the C++ hits it for 0');
+INSERT  IGNORE INTO `spell_target_condition` (`spell_id`, `eff_index`, `condition_id`, `comment`) VALUES (28062,0,7019003,'Positive Charge: not on a unit with Positive Charge 28059 (spell_thaddius_positive_charge); the C++ hits it for 0');
+INSERT  IGNORE INTO `spell_target_condition` (`spell_id`, `eff_index`, `condition_id`, `comment`) VALUES (28085,0,7019004,'Negative Charge: not on a unit with Negative Charge 28084 (spell_thaddius_negative_charge); the C++ hits it for 0');
