@@ -206,7 +206,6 @@ def main(argv=None):
     for f in fails:
         print("FAIL " + f)
     verdict = "FAIL" if fails else "PASS"
-    print("%s: %d fail, %d warn" % (verdict, len(fails), len(warns)))
     print("GATE_JSON " + json.dumps({
         "gate": "areatrigger_scripts_bound", "db": a.db, "result": verdict, "registered": len(registered),
         "scripted": len(scripted), "fail": fails, "warn": warns,
@@ -214,6 +213,7 @@ def main(argv=None):
         "unbound": [e for e, n, s, p in rows if s.startswith("FAIL")],
         "module_bound": [[t, e] for t, rr in extra.items() for e, n, s, r in rr if s != "FAIL missing"],
     }))
+    print("%s: %d fail, %d warn" % (verdict, len(fails), len(warns)))
     return 1 if fails else 0
 
 
