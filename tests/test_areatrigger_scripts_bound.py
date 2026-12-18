@@ -48,3 +48,12 @@ def test_compare_script_names_exemptions():
     assert st[95010] == "excluded"
     assert st[50537] == "FAIL missing" and len(fails) == 1
     assert 50529 not in st
+
+
+def test_module_world_requires_the_module_bound_names():
+    theirs = {15316: "mob_twins_bug", 15317: "mob_twins_bug", 15517: "boss_ouro"}
+    rows, fails = g.compare_script_names("creature_template", {}, theirs, module_world=True)
+    assert len(fails) == 3 and all(r[2] == "FAIL missing" for r in rows)
+    ours = dict(theirs)
+    rows, fails = g.compare_script_names("creature_template", ours, theirs, module_world=True)
+    assert not rows and not fails

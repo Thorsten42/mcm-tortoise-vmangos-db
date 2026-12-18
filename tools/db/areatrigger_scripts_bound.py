@@ -140,14 +140,15 @@ def evaluate(registered, scripted, templates):
     return rows, warns, fails
 
 
-def compare_script_names(table, ours, theirs):
-    """ours/theirs: {entry: script_name}. Returns (rows, fails); row = (entry, name, status, reason)."""
+def compare_script_names(table, ours, theirs, module_world=False):
+    """ours/theirs: {entry: script_name}. Returns (rows, fails); row = (entry, name, status, reason).
+    On a module world (module_world=True) the MODULE_BOUND entries are not exempt: they must carry the name."""
     rows, fails = [], []
     for entry in sorted(theirs):
         name = theirs[entry]
         if not name or ours.get(entry) == name:
             continue
-        reason = MODULE_BOUND.get((table, entry))
+        reason = None if module_world else MODULE_BOUND.get((table, entry))
         if reason is None:
             for t, lo, hi, why in EXCLUDED_RANGES:
                 if t == table and lo <= entry <= hi:
@@ -169,6 +170,8 @@ def main(argv=None):
     ap.add_argument("--password", default="mangos")
     ap.add_argument("--source-roots", nargs="*", default=DEFAULT_ROOTS)
     ap.add_argument("--tortoise-db", default=None)
+    ap.add_argument("--module-world", action="store_true",
+                    help="the world runs the modules: the module-bound creatures must carry their script names")
     a = ap.parse_args(argv)
 
     roots = [r for r in a.source_roots if os.path.isdir(r)]
@@ -189,7 +192,7 @@ def main(argv=None):
         for table in ("creature_template", "spell_template"):
             ours = {int(e): n for e, n in mysql(a, a.db, "SELECT entry, script_name FROM %s WHERE script_name<>''" % table)}
             theirs = {int(e): n for e, n in mysql(a, a.tortoise_db, "SELECT entry, script_name FROM %s WHERE script_name<>''" % table)}
-            r2, f2 = compare_script_names(table, ours, theirs)
+            r2, f2 = compare_script_names(table, ours, theirs, a.module_world)
             extra[table] = r2
             fails.extend(f2)
 
