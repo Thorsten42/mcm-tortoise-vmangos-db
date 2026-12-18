@@ -17,6 +17,7 @@ import argparse
 import json
 import os
 import re
+import shutil
 import signal
 import subprocess
 import sys
@@ -60,6 +61,8 @@ def main() -> int:
     ap.add_argument("--data-dir", default="", help="override DataDir in the generated config")
     ap.add_argument("--wait", type=int, default=120, help="seconds to wait for World initialized.")
     ap.add_argument("--max-errors", type=int, default=0, help="allowed ERROR lines (-1 = report only)")
+    ap.add_argument("--stall", type=int, default=60,
+                    help="give up after this many seconds with no console output and no Server.log")
     ap.add_argument("--out", default="", help="markdown report path")
     ap.add_argument("--json-out", default="", help="JSON report path")
     args = ap.parse_args()
@@ -89,7 +92,20 @@ def main() -> int:
     conf = work / "mangosd.gate.conf"
     conf.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
-    # mangosd on Windows does not boot (no log, no output) with an absolute -c path; a path relative to its cwd does.
+    # mangosd reads its module configs from <directory of the -c file>/modules/. Without them it logs the error
+    # before any log file or banner exists and then waits for a key press: no output, no logs, never exits.
+    # So the template's modules/ directory is copied next to the generated config.
+    tpl_modules = template.resolve().parent / "modules"
+    if tpl_modules.is_dir():
+        shutil.copytree(tpl_modules, work / "modules", dirs_exist_ok=True)
+    else:
+        print(f"WARNING: no modules/ directory beside the config template {template}; "
+              "mangosd will wait silently for a key press if it needs module configs", file=sys.stderr)
+    missing_dlls = [n for n in ("libmysql.dll",) if not (mangosd.parent / n).is_file()]
+    if missing_dlls:
+        print(f"ERROR: {', '.join(missing_dlls)} missing next to {mangosd}", file=sys.stderr)
+        return 2
+
     # cwd stays the binary directory so the dynamic modules resolve beside it.
     try:
         conf_arg = os.path.relpath(str(conf), str(mangosd.parent.resolve()))
@@ -110,6 +126,7 @@ def main() -> int:
             env=env,
         )
         booted = False
+        stalled = False
         log_path = logs / "Server.log"
         deadline = started + args.wait
         while time.time() < deadline:
@@ -117,6 +134,9 @@ def main() -> int:
                 booted = True
                 break
             if proc.poll() is not None:
+                break
+            if time.time() - started > args.stall and not log_path.exists() and console_log.stat().st_size == 0:
+                stalled = True
                 break
             time.sleep(0.5)
         time.sleep(1.0)
@@ -161,6 +181,7 @@ def main() -> int:
         "work_dir": str(work),
         "port": args.port,
         "booted": bool(booted),
+        "stalled": bool(stalled),
         "elapsed_seconds": round(elapsed, 1),
         "process_returncode": rc,
         "world_initialized_lines": initialized,
@@ -178,6 +199,8 @@ def main() -> int:
         "",
         f"- mangosd: `{mangosd}` (cwd `{mangosd.parent}`), temp conf `{conf}`, port {args.port}",
         f"- booted: **{'YES' if booted else 'NO'}** in {elapsed:.1f}s (process rc {rc})",
+        *([f"- STALLED: no console output and no Server.log within {args.stall}s; check modules/ configs beside the "
+           "generated conf and the DLLs beside mangosd.exe"] if stalled else []),
         f"- World initialized lines: {len(initialized)}",
         f"- Loaded dynamic modules: {len(loaded_dyn)}"
         + (": " + "; ".join(x.strip() for x in loaded_dyn) if loaded_dyn else ""),
