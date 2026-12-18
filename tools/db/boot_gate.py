@@ -89,13 +89,20 @@ def main() -> int:
     conf = work / "mangosd.gate.conf"
     conf.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
+    # mangosd on Windows does not boot (no log, no output) with an absolute -c path; a path relative to its cwd does.
+    # cwd stays the binary directory so the dynamic modules resolve beside it.
+    try:
+        conf_arg = os.path.relpath(str(conf), str(mangosd.parent.resolve()))
+    except ValueError:  # another drive: no relative form exists
+        conf_arg = str(conf)
+
     console_log = work / "console.log"
     env = os.environ.copy()
     # Do not leak the DB password into the log; the config file necessarily carries it (temp dir).
     started = time.time()
     with open(console_log, "wb") as con_fh:
         proc = subprocess.Popen(
-            [str(mangosd), "-c", str(conf)],
+            [str(mangosd), "-c", conf_arg],
             cwd=str(mangosd.parent),
             stdin=subprocess.PIPE,
             stdout=con_fh,
