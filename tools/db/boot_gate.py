@@ -119,7 +119,7 @@ def main() -> int:
     else:
         print(f"WARNING: no modules/ directory beside the config template {template}; "
               "mangosd will wait silently for a key press if it needs module configs", file=sys.stderr)
-    missing_dlls = [n for n in ("libmysql.dll",) if not (mangosd.parent / n).is_file()]
+    missing_dlls = [n for n in (("libmysql.dll",) if sys.platform == "win32" else ()) if not (mangosd.parent / n).is_file()]
     if missing_dlls:
         print(f"ERROR: {', '.join(missing_dlls)} missing next to {mangosd}", file=sys.stderr)
         return 2
