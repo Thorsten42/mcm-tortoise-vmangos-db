@@ -46,7 +46,10 @@ class AllowList(unittest.TestCase):
     def test_explains_inherited_lines(self):
         self.assertTrue(explained("ERROR: Calculated period for transport 176080 doesn't match db value. (1 vs 2)"))
         self.assertTrue(explained("ERROR: Script registering but script_name spell_first_aid is not assigned in database. Script will not be used."))
-        self.assertTrue(explained("ERROR: Table `creature_ai_scripts` has an unknown or refused MCM target_type = 141 used for id 5500706."))
+
+    def test_our_own_defects_are_not_allow_listed(self):
+        self.assertFalse(explained("ERROR: Table `creature_ai_scripts` has an unknown or refused MCM target_type = 141 used for id 5500706."))
+        self.assertFalse(explained("ERROR: MCM: script command 1001 refused: the id is already registered (ids are claimed first come, by one module)."))
 
     def test_does_not_hide_what_the_dead_row_stage_fixes(self):
         for line in ("ERROR: Table creature_movement contains path for creature guid 5, but this creature guid does not exist. Skipping.",
