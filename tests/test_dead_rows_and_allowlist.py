@@ -33,6 +33,13 @@ class DeadRows(unittest.TestCase):
                 col = zero.split("=")[0].strip()
                 self.assertIn(col, pred, name)
 
+    def test_unused_gossip_menu_rule_runs_before_its_option_rule_and_checks_every_user(self):
+        names = [r[0] for r in m.RULES]
+        self.assertLess(names.index("gossip_menu_unused_no_text"), names.index("gossip_option_no_menu"))
+        pred = dict((r[0], r[3]) for r in m.RULES)["gossip_menu_unused_no_text"]
+        for user in ("`npc_text`", "`creature_template`", "`gameobject_template`", "`action_menu_id`"):
+            self.assertIn(user, pred)
+
     def test_empty_pool_rule_only_touches_pools_this_stage_emptied(self):
         self.assertIn("mcm_dead_pool_creature", m.EMPTY_POOL_PRED)
         self.assertIn("mcm_dead_pool_gameobject", m.EMPTY_POOL_PRED)
@@ -56,7 +63,9 @@ class AllowList(unittest.TestCase):
                      "ERROR: Table `npc_trainer` have data for creature (Entry: 3) without trainer flag, ignore",
                      "ERROR: Gameobject (Entry: 9) has gossip_menu_id = 4 for nonexistent menu",
                      "ERROR: `pool_creature` has a non existing creature spawn (GUID: 1) defined for pool id (2), skipped.",
-                     "ERROR: Pool Id (43525) is empty."):
+                     "ERROR: Pool Id (43525) is empty.",
+                     "ERROR: Table gossip_menu entry 62987 are using non-existing text_id 62987",
+                     "ERROR: Gossip menu option (MenuId: 62987) for nonexistent menu"):
             self.assertFalse(explained(line), line)
 
 

@@ -22,7 +22,7 @@ core and listed with a reason in `tools/db/boot_allowlist.tsv`. The core is unto
 | Script registering but script_name not assigned | 102 | upstream C++ scripts Tortoise never assigns; Tortoise's core logs the same | allow-list |
 | No script found for script_name | 28 | Tortoise names with no code yet (module backlog EX05) | allow-list |
 | mod-shop skipped items 314, 456 | 2 | Tortoise rows with an unknown item | allow-list |
-| gossip_menu 62987 text missing (menu line + its option line) | 2 | raw | allow-list (deleting the row would orphan its option) |
+| gossip_menu with no npc_text and no user (62987; menu line + its option line) | 2 | raw | `gossip_menu_unused_no_text` (+ `gossip_option_no_menu` for its option) |
 | pool map mix (pool_pool 5665, pool_gameobject 5004) | 12 | raw, upstream PoolMapChecker skips the foreign members | allow-list |
 | GO 210287 type 22 with spell 0 | 1 | raw | allow-list |
 
@@ -37,7 +37,7 @@ boot, now only with `mod-real.GuardSelfTest = 1` (core 2fb650d28).
 * **no script found (28):** 27 of the names are assigned in raw Tortoise data and exist in no vmangos DB; they are Tortoise C++ scripts without a ported module yet (module backlog EX05); Tortoise's own core resolves them from its modules.
 * **pool map mix (12):** pool_pool rows 5004/5031/5164 -> mother 5665 are the same in raw Tortoise (the mother mixes map 0 and map 229 children); the core's PoolMapChecker is upstream code and skips the foreign members the same way.
 * **mod-shop 314, 456 (2):** both `shop_items` rows are byte-equal in raw Tortoise (item 92041 / 68070 unknown there too); the module skips them by design.
-* **gossip_menu 62987 text (2 lines):** the core skips the menu for the missing text and then logs its option as for a nonexistent menu (devops-515 measured both);  raw Tortoise has the gossip_menu row and no npc_text 62987 (checked: 1 row / 0 rows).
+* **gossip_menu 62987 (2 lines):** raw Tortoise has the menu row and no npc_text 62987, and nothing opens it (no creature, gameobject or option names it; Nar'lan uses 6298701). The core skips it and logs its option as nonexistent; the unused menu and its option are moved to `mcm_dead_gossip_menu` / `mcm_dead_gossip_menu_option`.
 * **GO 210287 (1):** raw Tortoise has type 22 data0 = 0 for it (checked).
 
 Expected after: 722 - 563 (dead rows) - 7 (stale DLL) - 3 (mod-real) = **149 allow-listed lines, 0 unexplained**; `boot_gate` now reports `error_count`, `explained_error_count`
