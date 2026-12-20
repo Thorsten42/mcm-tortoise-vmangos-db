@@ -46,7 +46,7 @@ and `unexplained_error_count`, and `--max-errors` is checked against the unexpla
 
 ## MCM-1464: the remaining 155 allow-listed lines, class by class
 
-Measured on `t1_i1449` (devops run boot-gate-allow4: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv`.
+Measured on `t1_i1449` (devops run boot-gate-allow4: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv` (class A) and `docs/boot-error-no-code-names.tsv` (the 18 names and the '0' rows cleared in class B, with row counts and code searches in Tortoise and in this core).
 
 | class | lines | result |
 |---|---|---|
