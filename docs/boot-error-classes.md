@@ -1,0 +1,32 @@
+# Clean boot ERROR lines: classes and what was done (MCM-1449)
+
+Baseline: boot of `t1_clean` (installer conversion 2026-12-20), `boot_gate.py --max-errors -1`: **722 ERROR lines**.
+
+Rule: an ERROR line is never harmless. Either the conversion removes its cause (`tools/db/dead_rows.py`, lossless: every removed or
+zeroed row is kept in `mcm_dead_<table>` with the rule name), or the line is proven identical in upstream vmangos or in Tortoise's own
+core and listed with a reason in `tools/db/boot_allowlist.tsv`. The core is untouched.
+
+| Class | Lines | Origin | Treatment |
+|---|---|---|---|
+| creature_movement path for a nonexistent creature guid | 314 | raw Tortoise rows (17 guids), vm_world has none | dead_rows `movement_orphan_guid` |
+| npc_trainer rows of a creature without the trainer flag | 66 (1547 rows) | raw Tortoise | `trainer_without_flag` |
+| gameobject gossip_menu_id for a nonexistent menu | 63 | raw Tortoise | `go_questgiver_no_menu` (data3 = 0) |
+| creature gossip_menu_id for a nonexistent menu | 4 | raw | `creature_no_menu` |
+| gossip menu option for a nonexistent menu | 2 | raw | `gossip_option_no_menu` |
+| trap GO missing / not a trap | 31 + 1 | raw | `go_*_no_trap`, `go_focus_trap_not_a_trap` (link = 0) |
+| locales_gameobject / game_event_creature_data / locales_gossip_menu_option orphans | 20 / 14 / 14 | raw | `*_orphan` rules |
+| pool_creature / pool_gameobject spawn that does not exist, empty pool 43525 | 9 / 6 / 1 | raw | `pool_*_orphan`, `pool_emptied` |
+| game_event_quest, gameobject_questrelation/involvedrelation orphans | 4 / 1 / 1 | raw | `event_quest_orphan`, `go_*relation_orphan` |
+| gossip_menu / fishing_loot_template condition_id that does not exist | 2 / 2 | raw | `*_condition_missing` (condition_id = 0, the core ignores it anyway) |
+| transport period mismatch | 11 | `transports` identical in vm_world, raw, t1_clean | allow-list `transport_period` |
+| Script registering but script_name not assigned | 102 | upstream C++ scripts Tortoise never assigns; Tortoise's core logs the same | allow-list |
+| No script found for script_name | 28 | Tortoise names with no code yet (module backlog EX05) | allow-list |
+| MCM target_type 141/143 | 7 | Tortoise AI target types 41/43 without an MCM target | allow-list (module work) |
+| MCM command refusals | 3 | mod-real provokes them on purpose | allow-list |
+| mod-shop skipped items 314, 456 | 2 | Tortoise rows with an unknown item | allow-list |
+| gossip_menu 62987 text missing | 1 | raw | allow-list (deleting the row would orphan its option) |
+| pool map mix (pool_pool 5665, pool_gameobject 5004) | 12 | raw, upstream PoolMapChecker skips the foreign members | allow-list |
+| GO 210287 type 22 with spell 0 | 1 | raw | allow-list |
+
+Expected after: 722 - 563 = **159 allow-listed lines, 0 unexplained**; `boot_gate` now reports `error_count`, `explained_error_count`
+and `unexplained_error_count`, and `--max-errors` is checked against the unexplained ones.

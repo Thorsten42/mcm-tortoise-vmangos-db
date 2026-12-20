@@ -40,6 +40,22 @@ def set_conf_key(lines: list[str], key: str, value: str) -> list[str]:
     return out
 
 
+def load_allow_list(path: str):
+    """[(compiled regex, class, reason)]; blank lines and lines starting with # are skipped."""
+    rules = []
+    p = Path(path)
+    if not p.is_file():
+        return rules
+    for raw in p.read_text(encoding="utf-8").splitlines():
+        if not raw.strip() or raw.lstrip().startswith("#"):
+            continue
+        cols = raw.split("\t")
+        if len(cols) < 3 or not cols[2].strip():
+            raise SystemExit(f"allow-list line without a reason: {raw[:80]}")
+        rules.append((re.compile(cols[0]), cols[1], cols[2]))
+    return rules
+
+
 def read_text(path: Path) -> str:
     try:
         return path.read_text(encoding="utf-8", errors="replace")
@@ -60,7 +76,9 @@ def main() -> int:
     ap.add_argument("--password", default=os.environ.get("MCM_DB_PASSWORD", "mangos"))
     ap.add_argument("--data-dir", default="", help="override DataDir in the generated config")
     ap.add_argument("--wait", type=int, default=120, help="seconds to wait for World initialized.")
-    ap.add_argument("--max-errors", type=int, default=0, help="allowed ERROR lines (-1 = report only)")
+    ap.add_argument("--max-errors", type=int, default=0, help="allowed unexplained ERROR lines (-1 = report only)")
+    ap.add_argument("--allow-list", default=str(Path(__file__).with_name("boot_allowlist.tsv")),
+                    help="TSV: regex, class, reason (one line each); an ERROR line matching a regex is explained, not counted against --max-errors")
     ap.add_argument("--stall", type=int, default=60,
                     help="give up after this many seconds with no console output and no Server.log")
     ap.add_argument("--out", default="", help="markdown report path")
@@ -174,6 +192,17 @@ def main() -> int:
             seen.add(ln)
             error_unique.append(ln)
 
+    allow = load_allow_list(args.allow_list)
+    explained: dict = {}
+    unexplained = []
+    for ln in errors:
+        hit = next((r for r in allow if r[0].search(ln)), None)
+        if hit:
+            explained[hit[1]] = explained.get(hit[1], 0) + 1
+        else:
+            unexplained.append(ln)
+    unexplained_unique = list(dict.fromkeys(unexplained))
+
     report = {
         "db": args.db,
         "mangosd": str(mangosd),
@@ -187,6 +216,11 @@ def main() -> int:
         "world_initialized_lines": initialized,
         "error_count": len(errors),
         "unique_error_count": len(error_unique),
+        "explained_error_count": len(errors) - len(unexplained),
+        "explained_by_class": explained,
+        "unexplained_error_count": len(unexplained),
+        "unexplained_unique_count": len(unexplained_unique),
+        "first_unexplained": unexplained_unique[:20],
         "loaded_dynamic_modules": loaded_dyn,
         "loaded_line_count": len(loaded_summary),
         "arrow_loaded_line_count": len(arrow_loaded),
@@ -206,12 +240,14 @@ def main() -> int:
         + (": " + "; ".join(x.strip() for x in loaded_dyn) if loaded_dyn else ""),
         f"- load lines: `>> Loaded` {len(arrow_loaded)}, `Loaded` total {len(loaded_summary)}, "
         f"`[mod-tortoise-db-scripts]` {len(mod_lines)}",
-        f"- ERROR lines: {len(errors)} ({len(error_unique)} unique)",
+        f"- ERROR lines: {len(errors)} ({len(error_unique)} unique), explained by the allow-list {len(errors) - len(unexplained)}"
+        + (" (" + ", ".join(f"{k} {v}" for k, v in sorted(explained.items())) + ")" if explained else "")
+        + f", **unexplained {len(unexplained)}** ({len(unexplained_unique)} unique)",
         "",
     ]
-    if error_unique:
-        md += ["## First errors (unique, max 20)", ""]
-        md += ["```text", *error_unique[:20], "```", ""]
+    if unexplained_unique:
+        md += ["## First unexplained errors (unique, max 20)", ""]
+        md += ["```text", *unexplained_unique[:20], "```", ""]
     if mod_lines:
         md += ["## mod-tortoise-db-scripts lines", "", "```text", *mod_lines[:10], "```", ""]
     md += [f"Logs kept in `{logs}` (console: `{console_log}`).", ""]
@@ -225,7 +261,7 @@ def main() -> int:
     print(text)
     if not booted:
         return 1
-    if args.max_errors >= 0 and len(errors) > args.max_errors:
+    if args.max_errors >= 0 and len(unexplained) > args.max_errors:
         return 1
     return 0
 
