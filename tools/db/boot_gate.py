@@ -25,6 +25,11 @@ import time
 from pathlib import Path
 
 
+def required_runtime_files(platform: str = sys.platform) -> tuple:
+    """Files that must sit beside mangosd: the MySQL client dll exists on Windows only."""
+    return ("libmysql.dll",) if platform == "win32" else ()
+
+
 def set_conf_key(lines: list[str], key: str, value: str) -> list[str]:
     pat = re.compile(r"^\s*" + re.escape(key) + r"\s*=")
     out = []
@@ -119,7 +124,7 @@ def main() -> int:
     else:
         print(f"WARNING: no modules/ directory beside the config template {template}; "
               "mangosd will wait silently for a key press if it needs module configs", file=sys.stderr)
-    missing_dlls = [n for n in (("libmysql.dll",) if sys.platform == "win32" else ()) if not (mangosd.parent / n).is_file()]
+    missing_dlls = [n for n in required_runtime_files() if not (mangosd.parent / n).is_file()]
     if missing_dlls:
         print(f"ERROR: {', '.join(missing_dlls)} missing next to {mangosd}", file=sys.stderr)
         return 2
