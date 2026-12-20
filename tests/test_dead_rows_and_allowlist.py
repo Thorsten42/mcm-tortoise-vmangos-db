@@ -76,6 +76,44 @@ class AllowList(unittest.TestCase):
                      "ERROR: Gossip menu option (MenuId: 62987) for nonexistent menu"):
             self.assertFalse(explained(line), line)
 
+    def test_lines_the_data_stage_removes_are_not_allow_listed_any_more(self):
+        for line in ("ERROR: No script found for script_name 'npc_nasuna'.",
+                     "ERROR: No script found for script_name '0'.",
+                     "ERROR: No script found for script_name 'spell_druid_wrath'.",
+                     "ERROR: `pool_pool` has pool with creature/gameobject spawned at map 0 when one or several other spawned at different instanceable map 229 in pool id 5665, skipped.",
+                     "ERROR: mod-shop: shop item 314 skipped (no price, unknown category or item).",
+                     "ERROR: Gameobject (Entry: 210287 GoType: 22) have data0=0 but Spell (Entry 0) not exist."):
+            self.assertFalse(explained(line), line)
+
+    def test_ports_not_done_yet_and_unassigned_scripts_stay_explained_by_name_only(self):
+        self.assertTrue(explained("ERROR: No script found for script_name 'AV_commander'."))
+        self.assertTrue(explained("ERROR: Script registering but script_name boss_thaddius is not assigned in database. Script will not be used."))
+        self.assertFalse(explained("ERROR: Script registering but script_name spell_a_new_one is not assigned in database. Script will not be used."))
+        self.assertFalse(explained("ERROR: No script found for script_name 'npc_a_new_one'."))
+
+
+class ScriptNameRules(unittest.TestCase):
+    def rule(self, name):
+        return next(r for r in m.RULES if r[0] == name)
+
+    def test_script_name_rules_zero_only_the_name_and_keep_a_ledger(self):
+        for name in ("script_name_zero_creature", "script_name_zero_gameobject", "script_name_no_code_creature",
+                     "script_name_no_code_gameobject", "script_name_no_code_item", "script_name_no_code_spell"):
+            _n, _t, kind, pred, _l, zero = self.rule(name)
+            self.assertEqual(kind, "zero", name)
+            self.assertEqual(zero, "t.`script_name` = ''", name)
+            self.assertIn("script_name", pred)
+
+    def test_names_that_have_code_in_tortoise_are_never_cleared(self):
+        cleared = " ".join(r[3] for r in m.RULES if r[0].startswith("script_name_no_code"))
+        for keep in ("AV_commander", "AV_dismount", "boss_cindarion", "event_rysons_beacon", "npc_loothelper"):
+            self.assertNotIn(keep, cleared)
+
+    def test_pool_foreign_member_rule_runs_before_the_empty_pool_rule(self):
+        names = [r[0] for r in m.RULES]
+        self.assertIn("pool_creature_foreign_map", names)
+        self.assertGreater(names.index("pool_creature_foreign_map"), names.index("pool_creature_orphan"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -76,6 +76,26 @@ RULES = [
      "t.`condition_id` > 0 AND NOT EXISTS (SELECT 1 FROM `conditions` c WHERE c.`condition_entry` = t.`condition_id`)", 2, "t.`condition_id` = 0"),
     ("fishing_loot_condition_missing", "fishing_loot_template", "zero",
      "t.`condition_id` > 0 AND NOT EXISTS (SELECT 1 FROM `conditions` c WHERE c.`condition_entry` = t.`condition_id`)", 2, "t.`condition_id` = 0"),
+    # a pool whose gameobject members are on map 0 and that also holds a creature of an instanceable map: the core
+    # skips the whole pool (and the parent pools) at load. The creature is the foreign member of the Tortoise source.
+    ("pool_creature_foreign_map", "pool_creature", "delete",
+     "EXISTS (SELECT 1 FROM `creature` c WHERE c.`guid` = t.`guid` AND EXISTS (SELECT 1 FROM `pool_gameobject` pg "
+     "JOIN `gameobject` g ON g.`guid` = pg.`guid` WHERE pg.`pool_entry` = t.`pool_entry` AND g.`map` <> c.`map`))", 12, None),
+    # a spellcaster object with no spell, no spawn and no reference anywhere
+    ("go_spellcaster_no_spell_unused", "gameobject_template", "delete",
+     "t.`type` = 22 AND t.`data0` = 0 AND NOT EXISTS (SELECT 1 FROM `gameobject` g WHERE g.`id` = t.`entry`) AND "
+     "NOT EXISTS (SELECT 1 FROM `locales_gameobject` l WHERE l.`entry` = t.`entry`) AND "
+     "NOT EXISTS (SELECT 1 FROM `gameobject_questrelation` q WHERE q.`id` = t.`entry`) AND "
+     "NOT EXISTS (SELECT 1 FROM `gameobject_involvedrelation` q WHERE q.`id` = t.`entry`)", 1, None),
+    # script names that name no code anywhere: '0' is an export artefact; the others are named by Tortoise rows whose
+    # C++ does not exist in the Tortoise source either (Tortoise logs "Script not found" for them too). Clearing the
+    # name changes nothing at run time and the ledger keeps the old name.
+    ("script_name_zero_creature", "creature_template", "zero", "t.`script_name` = '0'", 1, "t.`script_name` = ''"),
+    ("script_name_zero_gameobject", "gameobject_template", "zero", "t.`script_name` = '0'", 1, "t.`script_name` = ''"),
+    ("script_name_no_code_creature", "creature_template", "zero", "t.`script_name` IN ('npc_alexandros_mograine', 'duplicate_tirion_fordring', 'npc_breanna_darrowmont', 'npc_chieftain_icepaw', 'npc_chromie_dialogue', 'npc_distance_trigger', 'npc_frostshiv', 'npc_kitten', 'npc_lady_ripper', 'npc_nasuna', 'npc_surgeon_go', 'npc_teslinah')", 12, "t.`script_name` = ''"),
+    ("script_name_no_code_gameobject", "gameobject_template", "zero", "t.`script_name` IN ('custom_dungeon_portal', 'go_airplane', 'go_curious_leaf')", 3, "t.`script_name` = ''"),
+    ("script_name_no_code_item", "item_template", "zero", "t.`script_name` IN ('item_radio', 'item_temporal_bronze_disc')", 2, "t.`script_name` = ''"),
+    ("script_name_no_code_spell", "spell_template", "zero", "t.`script_name` = 'spell_druid_wrath'", 1, "t.`script_name` = ''"),
 ]
 
 
