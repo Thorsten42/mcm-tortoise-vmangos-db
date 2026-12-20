@@ -40,6 +40,14 @@ class DeadRows(unittest.TestCase):
         for user in ("`npc_text`", "`creature_template`", "`gameobject_template`", "`action_menu_id`"):
             self.assertIn(user, pred)
 
+    def test_a_delete_rule_never_reads_its_own_table_outside_a_derived_table(self):
+        # MariaDB error 1093: DELETE FROM t ... WHERE ... (SELECT .. FROM t ..) is refused unless the read is a derived table
+        for name, table, kind, pred, _l, _z in m.RULES:
+            if kind != "delete":
+                continue
+            flat = pred.replace("(SELECT m.`entry` FROM `gossip_menu` m JOIN `npc_text` n ON n.`ID` = m.`text_id`)", "")
+            self.assertNotIn("FROM `%s` " % table, flat, name)
+
     def test_empty_pool_rule_only_touches_pools_this_stage_emptied(self):
         self.assertIn("mcm_dead_pool_creature", m.EMPTY_POOL_PRED)
         self.assertIn("mcm_dead_pool_gameobject", m.EMPTY_POOL_PRED)

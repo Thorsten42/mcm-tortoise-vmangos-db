@@ -24,7 +24,7 @@ import sys
 LEDGER = "mcm_dead_%s"
 
 # (rule, table, kind, offending-row predicate over alias t, log lines of the 2026-12-20 boot, SET clause for kind 'zero')
-# Predicates read parent tables only; none reads the table it fixes except pools (written with a derived table).
+# Predicates read parent tables only; none reads the table it fixes except pools and the unused-menu rule (written with a derived table: MariaDB refuses to DELETE from a table it also reads, error 1093).
 RULES = [
     ("movement_orphan_guid", "creature_movement", "delete",
      "NOT EXISTS (SELECT 1 FROM `creature` c WHERE c.`guid` = t.`id`)", 314, None),
@@ -34,7 +34,7 @@ RULES = [
     # a menu whose every row names a missing npc_text and that nothing opens: the core skips it at load and then
     # logs its options as being for a nonexistent menu, so both go (the options by the next rule)
     ("gossip_menu_unused_no_text", "gossip_menu", "delete",
-     "NOT EXISTS (SELECT 1 FROM `gossip_menu` m JOIN `npc_text` n ON n.`ID` = m.`text_id` WHERE m.`entry` = t.`entry`) AND "
+     "t.`entry` NOT IN (SELECT d.`entry` FROM (SELECT m.`entry` FROM `gossip_menu` m JOIN `npc_text` n ON n.`ID` = m.`text_id`) d) AND "
      "NOT EXISTS (SELECT 1 FROM `creature_template` c WHERE c.`gossip_menu_id` = t.`entry`) AND "
      "NOT EXISTS (SELECT 1 FROM `gameobject_template` g WHERE (g.`type` = 2 AND g.`data3` = t.`entry`) OR (g.`type` = 10 AND g.`data19` = t.`entry`)) AND "
      "NOT EXISTS (SELECT 1 FROM `gossip_menu_option` o WHERE o.`action_menu_id` = t.`entry`)", 1, None),
