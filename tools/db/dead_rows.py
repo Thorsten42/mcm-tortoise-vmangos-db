@@ -87,6 +87,13 @@ RULES = [
      "NOT EXISTS (SELECT 1 FROM `locales_gameobject` l WHERE l.`entry` = t.`entry`) AND "
      "NOT EXISTS (SELECT 1 FROM `gameobject_questrelation` q WHERE q.`id` = t.`entry`) AND "
      "NOT EXISTS (SELECT 1 FROM `gameobject_involvedrelation` q WHERE q.`id` = t.`entry`)", 1, None),
+    # The core moves a transport by the path time it calculates from the client's path data (ShipTransport::SetPeriod(pathTime)); the
+    # `period` column is only compared with that value at boot (TransportMgr "Calculated period ... doesn't match db value"). Tortoise's own
+    # core never reads the column (its transports table is guid, entry), so the Tortoise values are leftovers: the five within 1 to 554 ms
+    # are rounding, the six 13 to 223 s off are placeholders. The column is set to the calculated value, the ledger keeps the old one.
+    ("transport_period_calculated", "transports", "zero",
+     "t.`entry` IN (176231, 177233, 175080, 176244, 20809, 20808, 181646, 190549, 190550, 190552, 176250) AND t.`period` <> CASE t.`entry` WHEN 176231 THEN 329312 WHEN 177233 THEN 317040 WHEN 175080 THEN 303462 WHEN 176244 THEN 316411 WHEN 20809 THEN 355554 WHEN 20808 THEN 363975 WHEN 181646 THEN 234534 WHEN 190549 THEN 566763 WHEN 190550 THEN 245034 WHEN 190552 THEN 374052 WHEN 176250 THEN 300055 ELSE t.`period` END", 11,
+     "t.`period` = CASE t.`entry` WHEN 176231 THEN 329312 WHEN 177233 THEN 317040 WHEN 175080 THEN 303462 WHEN 176244 THEN 316411 WHEN 20809 THEN 355554 WHEN 20808 THEN 363975 WHEN 181646 THEN 234534 WHEN 190549 THEN 566763 WHEN 190550 THEN 245034 WHEN 190552 THEN 374052 WHEN 176250 THEN 300055 ELSE t.`period` END"),
     # script names that name no code anywhere: '0' is an export artefact; the others are named by Tortoise rows whose
     # C++ does not exist in the Tortoise source either (Tortoise logs "Script not found" for them too). Clearing the
     # name changes nothing at run time and the ledger keeps the old name.

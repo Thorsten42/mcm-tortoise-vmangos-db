@@ -59,7 +59,7 @@ class AllowList(unittest.TestCase):
             self.assertTrue(cls and len(reason) > 30, cls)
 
     def test_explains_inherited_lines(self):
-        self.assertTrue(explained("ERROR: Calculated period for transport 176080 doesn't match db value. (1 vs 2)"))
+        self.assertFalse(explained("ERROR: Calculated period for transport 176080 doesn't match db value. (1 vs 2)"))
         self.assertTrue(explained("ERROR: Script registering but script_name spell_first_aid is not assigned in database. Script will not be used."))
 
     def test_our_own_defects_are_not_allow_listed(self):
