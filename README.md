@@ -29,7 +29,7 @@ Remote: private GitLab `tortoise/mcm-tortoise-vmangos-db` (`main`); do not push 
   hook-table rows, references and the raid creature rows (Naxxramas, Molten Core, AQ20/AQ40), with MD5SUMS, EXPECTED and
   `91_content_version.sql` (see its README). `sql/easter_egg/` - the mod-easter-egg-loot rows and their reverse (hand tools).
 - `dumps/tw_world_src/` - mysqldump of `tw_world_src`, the source of the conversion pipeline
-  (35.6 MB gz), with SHA-256, per-table row counts and a README. Tortoise data: private only,
+  (34.9 MB gz), with SHA-256, per-table row counts and a README. Tortoise data: private only,
   never push it to a public remote.
 
 ## Setup
