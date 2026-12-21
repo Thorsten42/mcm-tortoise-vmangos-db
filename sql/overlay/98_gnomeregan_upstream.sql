@@ -28,7 +28,6 @@ UPDATE `broadcast_text` SET `emote_id1`=5 WHERE `entry`=4134;
 UPDATE `broadcast_text` SET `emote_id1`=21 WHERE `entry`=4206;
 UPDATE `broadcast_text` SET `emote_id1`=0 WHERE `entry`=4137;
 INSERT IGNORE INTO `conditions` (`condition_entry`, `type`, `value1`, `value2`, `value3`, `value4`, `flags`) VALUES
-(360, 34, 0, 3, 0, 0, 1), 
 (369, 36, 7998, 0, 0, 0, 0), 
 (370, 32, 10, 0, 0, 0, 0), 
 (371, 32, 12, 0, 0, 0, 0), 
@@ -43,7 +42,7 @@ DELETE t FROM `npc_gossip` t WHERE t.`npc_guid`=30136;
 INSERT INTO `gossip_menu` (`entry`, `text_id`, `script_id`, `condition_id`) VALUES
 (1080, 1693, 0, 0);
 INSERT INTO `gossip_menu_option` (`menu_id`, `id`, `option_icon`, `option_text`, `option_broadcast_text`, `option_id`, `npc_option_npcflag`, `action_menu_id`, `action_poi_id`, `action_script_id`, `box_coded`, `box_money`, `box_text`, `box_broadcast_text`, `condition_id`) VALUES
-(1080, 0, 0, 'I am ready to begin.', 4084, 1, 1, -1, 0, 799801, 0, 0, NULL, 0, 360);
+(1080, 0, 0, 'I am ready to begin.', 4084, 1, 1, -1, 0, 799801, 0, 0, NULL, 0, 349002);
 INSERT INTO `gossip_scripts` (`id`, `delay`, `priority`, `command`, `datalong`, `datalong2`, `datalong3`, `datalong4`, `target_param1`, `target_param2`, `target_type`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `condition_id`, `comments`) VALUES
 (799801,  0, 0, 37,    0,    1, 0, 0, 0, 0, 0, 0,    0,      0, 0, 0, 0, 0, 0, 0,   0, 'Blastmaster Emi Shortfuse - Set Instance Data TYPE_GRUBBIS IN_PROGRESS'),
 (799801,  0, 1, 61, 7998, 3600, 0, 0, 0, 0, 0, 4,    0,      0, 386, 799805, 0, 0, 0, 0, 0, 'Blastmaster Emi Shortfuse - Start Map Event Escort'),
@@ -290,35 +289,35 @@ DELETE t FROM `creature_ai_events` t WHERE t.`creature_id`=6228;
 CREATE TABLE IF NOT EXISTS `mcm_dead_creature_ai_scripts` AS SELECT CAST('' AS CHAR(48)) AS `mcm_rule`, t.* FROM `creature_ai_scripts` t WHERE 0;
 INSERT INTO `mcm_dead_creature_ai_scripts` SELECT 'gnomeregan_delete_creature_ai_scripts', t.* FROM `creature_ai_scripts` t WHERE t.`id` BETWEEN 622801 AND 622899;
 DELETE t FROM `creature_ai_scripts` t WHERE t.`id` BETWEEN 622801 AND 622899;
-UPDATE `creature` SET `position_x`=-670.911, `position_y`=686.071, `position_z`=-326.812, `orientation`=2.99763 WHERE `guid` IN (300376, 30132);
+UPDATE `creature` SET `position_x`=-670.911, `position_y`=686.071, `position_z`=-326.812, `orientation`=2.99763 WHERE `guid` IN (590004, 30132);
 CREATE TABLE IF NOT EXISTS `mcm_dead_creature_movement` AS SELECT CAST('' AS CHAR(48)) AS `mcm_rule`, t.* FROM `creature_movement` t WHERE 0;
-INSERT INTO `mcm_dead_creature_movement` SELECT 'gnomeregan_delete_creature_movement', t.* FROM `creature_movement` t WHERE t.`id` IN (300376, 30132);
-DELETE t FROM `creature_movement` t WHERE t.`id` IN (300376, 30132);
+INSERT INTO `mcm_dead_creature_movement` SELECT 'gnomeregan_delete_creature_movement', t.* FROM `creature_movement` t WHERE t.`id` IN (590004, 30132);
+DELETE t FROM `creature_movement` t WHERE t.`id` IN (590004, 30132);
 INSERT INTO `creature_movement` (`id`, `point`, `position_x`, `position_y`, `position_z`, `orientation`, `waittime`, `wander_distance`, `script_id`) VALUES
-(300376, 1, -690.742, 691.155, -318.06, 100, 0, 0, 0),
-(300376, 2, -705.044, 694.504, -318.06, 100, 0, 0, 0),
-(300376, 3, -716.368, 687.813, -318.06, 100, 0, 0, 0),
-(300376, 4, -720.547, 673.148, -318.06, 100, 0, 0, 0),
-(300376, 5, -726.027, 652.772, -309.067, 100, 0, 0, 0),
-(300376, 6, -733.01, 624.574, -300.06, 100, 0, 0, 0),
-(300376, 7, -740.017, 596.719, -291.195, 100, 0, 0, 0),
-(300376, 8, -743.506, 581.688, -291.06, 100, 0, 0, 0),
-(300376, 9, -736.813, 570.41, -291.06, 100, 0, 0, 0),
-(300376, 10, -722.587, 566.386, -291.06, 100, 0, 0, 0),
-(300376, 11, -701.512, 561.003, -282.06, 100, 0, 0, 0),
-(300376, 12, -694.008, 559.451, -282.06, 100, 0, 0, 0),
-(300376, 13, -701.512, 561.003, -282.06, 100, 0, 0, 0),
-(300376, 14, -722.587, 566.386, -291.06, 100, 0, 0, 0),
-(300376, 15, -736.813, 570.41, -291.06, 100, 0, 0, 0),
-(300376, 16, -743.506, 581.688, -291.06, 100, 0, 0, 0),
-(300376, 17, -740.017, 596.719, -291.195, 100, 0, 0, 0),
-(300376, 18, -733.052, 624.405, -300.06, 100, 0, 0, 0),
-(300376, 19, -726.031, 652.755, -309.06, 100, 0, 0, 0),
-(300376, 20, -720.547, 673.148, -318.06, 100, 0, 0, 0),
-(300376, 21, -716.368, 687.813, -318.06, 100, 0, 0, 0),
-(300376, 22, -705.044, 694.504, -318.06, 100, 0, 0, 0),
-(300376, 23, -690.742, 691.155, -318.06, 100, 0, 0, 0),
-(300376, 24, -669.55, 685.436, -327.06, 100, 0, 0, 0),
+(590004, 1, -690.742, 691.155, -318.06, 100, 0, 0, 0),
+(590004, 2, -705.044, 694.504, -318.06, 100, 0, 0, 0),
+(590004, 3, -716.368, 687.813, -318.06, 100, 0, 0, 0),
+(590004, 4, -720.547, 673.148, -318.06, 100, 0, 0, 0),
+(590004, 5, -726.027, 652.772, -309.067, 100, 0, 0, 0),
+(590004, 6, -733.01, 624.574, -300.06, 100, 0, 0, 0),
+(590004, 7, -740.017, 596.719, -291.195, 100, 0, 0, 0),
+(590004, 8, -743.506, 581.688, -291.06, 100, 0, 0, 0),
+(590004, 9, -736.813, 570.41, -291.06, 100, 0, 0, 0),
+(590004, 10, -722.587, 566.386, -291.06, 100, 0, 0, 0),
+(590004, 11, -701.512, 561.003, -282.06, 100, 0, 0, 0),
+(590004, 12, -694.008, 559.451, -282.06, 100, 0, 0, 0),
+(590004, 13, -701.512, 561.003, -282.06, 100, 0, 0, 0),
+(590004, 14, -722.587, 566.386, -291.06, 100, 0, 0, 0),
+(590004, 15, -736.813, 570.41, -291.06, 100, 0, 0, 0),
+(590004, 16, -743.506, 581.688, -291.06, 100, 0, 0, 0),
+(590004, 17, -740.017, 596.719, -291.195, 100, 0, 0, 0),
+(590004, 18, -733.052, 624.405, -300.06, 100, 0, 0, 0),
+(590004, 19, -726.031, 652.755, -309.06, 100, 0, 0, 0),
+(590004, 20, -720.547, 673.148, -318.06, 100, 0, 0, 0),
+(590004, 21, -716.368, 687.813, -318.06, 100, 0, 0, 0),
+(590004, 22, -705.044, 694.504, -318.06, 100, 0, 0, 0),
+(590004, 23, -690.742, 691.155, -318.06, 100, 0, 0, 0),
+(590004, 24, -669.55, 685.436, -327.06, 100, 0, 0, 0),
 (30132, 1, -690.742, 691.155, -318.06, 100, 0, 0, 0),
 (30132, 2, -705.044, 694.504, -318.06, 100, 0, 0, 0),
 (30132, 3, -716.368, 687.813, -318.06, 100, 0, 0, 0),
