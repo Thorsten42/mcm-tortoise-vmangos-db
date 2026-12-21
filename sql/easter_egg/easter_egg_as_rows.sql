@@ -1,5 +1,5 @@
 -- The Holiday Cache (92010) and Gizbert Eggwell (60150): its C++ as rows.
--- Written from the d6 world; easter_egg_restore.sql puts
+-- Written from the reference world; easter_egg_restore.sql puts
 -- back what this replaces. R8: a person applies it, into the world database.
 --
 -- The C++ keeps its script names: mod-easter-egg-loot is the switch.

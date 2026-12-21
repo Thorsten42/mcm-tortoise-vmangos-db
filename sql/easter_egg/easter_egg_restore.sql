@@ -1,4 +1,4 @@
--- Puts back what easter_egg_as_rows.sql replaced, as d6_world had it when the migration
+-- Puts back what easter_egg_as_rows.sql replaced, as the reference world had it when the migration
 -- was written. The rows the migration added are removed.
 
 UPDATE `creature_template` SET `ai_name` = 'EventAI', `script_name` = 'npc_egg_hunter', `flags_extra` = 0, `gossip_menu_id` = 0 WHERE `entry` = 60150;

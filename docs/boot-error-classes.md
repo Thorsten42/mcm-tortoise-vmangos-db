@@ -26,7 +26,7 @@ core and listed with a reason in `tools/db/boot_allowlist.tsv`. The core is unto
 | pool map mix (pool_pool 5665, pool_gameobject 5004) | 12 | raw, upstream PoolMapChecker skips the foreign members | allow-list |
 | GO 210287 type 22 with spell 0 | 1 | raw | allow-list |
 
-Own defects fixed instead of allow-listed (manager 2026-12-20): MCM target types 141/143 (Tortoise 41/43) are registered by `McmTwTargets.cpp` since core
+Own defects fixed instead of allow-listed (2026-12-20): MCM target types 141/143 (Tortoise 41/43) are registered by `McmTwTargets.cpp` since core
 ca9774b09 (17:13), the measured boot ran a DLL built at 15:06 - the 7 lines are gone on a current build; `mod-real` provoked three registry refusals on every
 boot, now only with `mod-real.GuardSelfTest = 1` (core 2fb650d28).
 

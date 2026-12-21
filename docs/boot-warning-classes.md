@@ -17,15 +17,15 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
 - **1642 lines in 36 classes stay open** (rows below), to be fixed or explained per slice.
 - **generic_scripts "not referenced from anywhere" (1219 lines, the biggest class):**
   - The earlier inflation is gone: `<prefix>_world.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
-  - The upstream collector in our core (`ScriptMgr::CollectPossibleGenericIds`) was narrower than the Tortoise server's. Core commit bfb40e7b8
+  - The upstream collector in the core (`ScriptMgr::CollectPossibleGenericIds`) was narrower than the Tortoise server's. Core commit bfb40e7b8
     copies the Tortoise rules (commands 31, 105, 113, 3, 68 second script, `item_scripts`, the five Tortoise script tables, `gameobject_spawn_state`;
     differences: `areatrigger_scripts` kept, a table the stock schema lacks is asked only when it exists, shorter code through two helpers). The set
     feeds only two boot log lines (proof: `tools/testlab_pipeline/generic_collector_test.py`). Run on `<prefix>_world` the function's own queries leave
     **800 ids** (3003 rows); that is the expected new line count (a boot with a rebuilt core confirms it).
-  - Origin of the 800 (read-only analysis, `tools/db/generic_script_refs.py`; Tortoise lab world `w1_world` as reference):
-    - 461: Turtle-layer ids (`tw_ids.txt`) that are unreferenced in Tortoise's own lab world `w1_world` too (1074 ids there): inherited, no row of
-      Tortoise calls them (their caller is C++ or nothing). No row-level port gap: every Turtle-layer id that `w1_world` references is referenced here.
-    - 7: Turtle-layer ids 4091900-4091906 (Molten Core "Rune of ... - its circle gone", command 81): newer than the lab world, but the raw Tortoise dump
+  - Origin of the 800 (read-only analysis, `tools/db/generic_script_refs.py`; a Tortoise reference world as reference):
+    - 461: Turtle-layer ids (`tw_ids.txt`) that are unreferenced in Tortoise's own reference world too (1074 ids there): inherited, no row of
+      Tortoise calls them (their caller is C++ or nothing). No row-level port gap: every Turtle-layer id that the reference world references is referenced here.
+    - 7: Turtle-layer ids 4091900-4091906 (Molten Core "Rune of ... - its circle gone", command 81): newer than the reference world, but the raw Tortoise dump
       has them unreferenced too, so Tortoise's own data has no row that calls them: inherited, explained with the 461.
     - 332: upstream vmangos scripts (newer stock base dump) whose callers the Tortoise data replaced; Tortoise itself does not have these scripts, so
       its log never prints them. **Slice 2b: 274 of them, plus 60 that only they call, move to `mcm_dead_generic_scripts`** (rule
@@ -36,7 +36,7 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
       57 ids appear as a number in C++; each was read (coordinates, NPC/spell/text ids, no script id), marked in the proof file. **Kept: 791501**
       (Walking Bomb, Gnomeregan): `instance_gnomeregan.cpp` says the bomb walks by "its own spawn script (EventAI 791501)", the stock
       `creature_ai_scripts` 791501 starts generic 791501 (command 39), but Tortoise's row 791501 of the same id replaced it (cast only), so the
-      walk script has no caller. Checked against Tortoise: its lab world has the same cast-only caller and no generic 791501; the bomb walks by C++
+      walk script has no caller. Checked against Tortoise: its reference world has the same cast-only caller and no generic 791501; the bomb walks by C++
       (`mod-gnomeregan` `boss_thermaplugg.cpp`, `MoveFollow` once landed) and a module's script registration replaces the core's, so with the module
       on this is Tortoise's behaviour, not a gap. The row stays (module-off fallback) and the line is allow-listed with that reason.
     - Lines after the move: 800 - 331 = **469**, all explained in the allow-list (468 Turtle-layer inherited, and 791501 above).
