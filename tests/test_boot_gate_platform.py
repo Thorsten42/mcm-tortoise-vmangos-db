@@ -62,3 +62,23 @@ class GatePath(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+    def test_bots_config_beside_the_template_is_copied_next_to_the_gate_config(self):
+        import tempfile
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            (d / "bin").mkdir()
+            (d / "bin" / "mangosd.exe").write_bytes(b"")
+            (d / "bin" / "libmariadb.dll").write_bytes(b"")
+            (d / "mangosd.conf.dist").write_text('DataDir = "x"\n', encoding="utf-8")
+            (d / "aiplayerbot.conf").write_text("AiPlayerbot.Enabled = 1\n", encoding="utf-8")
+            argv = ["boot_gate.py", "--db", "x", "--conf-template", str(d / "mangosd.conf.dist"),
+                    "--mangosd", str(d / "bin" / "mangosd.exe"), "--work-dir", str(d / "w")]
+            with mock.patch.object(sys, "argv", argv), \
+                 mock.patch.object(boot_gate, "required_runtime_files", lambda: ("libmysql.dll|libmariadb*.dll",)), \
+                 mock.patch.object(boot_gate.subprocess, "Popen", side_effect=_Reached):
+                with self.assertRaises(_Reached):
+                    boot_gate.main()
+            self.assertEqual((d / "w" / "aiplayerbot.conf").read_text(encoding="utf-8"), "AiPlayerbot.Enabled = 1\n")

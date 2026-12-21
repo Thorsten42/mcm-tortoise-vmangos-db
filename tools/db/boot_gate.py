@@ -137,6 +137,11 @@ def main() -> int:
     else:
         print(f"WARNING: no modules/ directory beside the config template {template}; "
               "mangosd will wait silently for a key press if it needs module configs", file=sys.stderr)
+    # The bots module reads aiplayerbot.conf from the directory of the -c file; without it the module reports "AI Playerbot is
+    # Disabled" and logs an error about its account registry on every gate boot. The one beside the template is copied too.
+    tpl_bots = template.resolve().parent / "aiplayerbot.conf"
+    if tpl_bots.is_file():
+        shutil.copy2(tpl_bots, work / "aiplayerbot.conf")
     missing_dlls = [n for n in required_runtime_files() if not runtime_file_present(mangosd.parent, n)]
     if missing_dlls:
         print(f"ERROR: {', '.join(missing_dlls)} missing next to {mangosd}", file=sys.stderr)
