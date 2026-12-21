@@ -30,7 +30,8 @@ and the tools that convert and check them. It is a new project (not a fork) and 
   hook-table rows, references and the raid creature rows (Naxxramas, Molten Core, AQ20/AQ40), with MD5SUMS, EXPECTED and
   `91_content_version.sql` (see its README). `sql/easter_egg/` - the mod-easter-egg-loot rows and their reverse (hand tools).
 - `dumps/tw_world_src/` - mysqldump of `tw_world_src`, the source of the conversion pipeline
-  (34.9 MB gz), with SHA-256, per-table row counts and a README. Tortoise-derived data (see `NOTICE`).
+  (34.9 MB gz), with SHA-256, per-table row counts and a README.
+  The dump is about 34 MB; it is kept in git directly (no LFS), and regenerating it adds that size to the history again. Tortoise-derived data (see `NOTICE`).
 
 ## Setup
 
