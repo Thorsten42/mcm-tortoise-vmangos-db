@@ -5,6 +5,7 @@
   MCM_MYSQLDUMP    path of the mysqldump binary (default: next to MCM_MYSQL)
   MCM_CORE_DIR     root of the core checkout (holds src/scripts and modules/)
   MCM_SPEC_DIR     directory with the C7 spec files (convert_c7.py)
+  MCM_SAFE_DB_PREFIXES  comma list of prefixes that mark a database as disposable (default mcm_)
 """
 import os
 import sys
@@ -31,3 +32,8 @@ def core_module_tools() -> str:
 
 def core_module_import() -> str:
     return os.path.join(core_dir(), "modules", "mod-tortoise-db-scripts", "sql", "import") + "/"
+
+
+def safe_db_prefixes() -> list:
+    raw = os.environ.get("MCM_SAFE_DB_PREFIXES", "mcm_")
+    return [p.strip() for p in raw.split(",") if p.strip()]
