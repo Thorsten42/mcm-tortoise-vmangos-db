@@ -25,6 +25,9 @@ Remote: private GitLab `tortoise/mcm-tortoise-vmangos-db` (`main`); do not push 
 - `sql/tortoise_source/client_dbc_tables.sql` - schema of the 93 client-DBC tables the Tortoise
   repository has no base file for; `tools/db/build_repo_world.py` adds them when it builds
   `tw_world_src` from a Tortoise repository checkout.
+- `sql/rows_package/` - the rows package of the core's rows engine mod-tortoise-db-scripts: conditions, generic scripts,
+  hook-table rows, references and the raid creature rows (Naxxramas, Molten Core, AQ20/AQ40), with MD5SUMS, EXPECTED and
+  `91_content_version.sql` (see its README). `sql/easter_egg/` - the mod-easter-egg-loot rows and their reverse (hand tools).
 - `dumps/tw_world_src/` - mysqldump of `tw_world_src`, the source of the conversion pipeline
   (35.6 MB gz), with SHA-256, per-table row counts and a README. Tortoise data: private only,
   never push it to a public remote.
@@ -46,7 +49,7 @@ sql\setup_databases.bat --host 127.0.0.1 --port 3306 --user <user> --password <p
 ```
 
 or `powershell -File sql\setup_databases.ps1 -DbHost ... -Port ... -User ... -Password ... -Prefix vmangos`.
-Add `-MySQL C:\path\to\mysql.exe` when neither `mariadb` nor `mysql` is on `PATH`. The database user must have server-level `CREATE`/`DROP` and database `ALTER`/`INDEX`/`INSERT` privileges (on the lab server port 3306 the `mangos` user has only per-prefix grants; `root` was used for the clean acceptance pass). The row-layer tables and Turtle-minus-upstream rows are applied on top of this base by the core repo (see `modules/mod-tortoise-db-scripts/sql/module_tables.sql` and `sql/import/README.md` there).
+Add `-MySQL C:\path\to\mysql.exe` when neither `mariadb` nor `mysql` is on `PATH`. The database user must have server-level `CREATE`/`DROP` and database `ALTER`/`INDEX`/`INSERT` privileges (on the lab server port 3306 the `mangos` user has only per-prefix grants; `root` was used for the clean acceptance pass). The row-layer tables (`modules/mod-tortoise-db-scripts/sql/module_tables.sql` of the core) and the Turtle-minus-upstream rows (`sql/rows_package/` here, applied by the core's `modules/mod-tortoise-db-scripts/sql/import/apply.py --package-dir sql/rows_package`) go on top of this base.
 
 Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`,
 `P_logs`. The world base files (`vmangos_world_*.sql`) load into `P`.
@@ -88,3 +91,7 @@ Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`,
 The resulting world database matches the official vmangos snapshot tables, row
 counts and `migrations` table; the module tables and special layers are applied
 on top as separate steps.
+
+## Source and license note
+
+The Turtle-derived content here (`dumps/tw_world_src/`, `sql/rows_package/`, `sql/easter_egg/`, `sql/tortoise_source/`, the overlays that carry Turtle rows) is Tortoise WoW content, copied from the Tortoise WoW world data, renumbered and diffed against vmangos for this core. The same Source note applies as for the modules of the core (`modules/ORIGINS.md`, `NOTICE`): the rights to publish it are those of the Tortoise WoW project and are not stated in this repository. The vmangos base is upstream content (GPL-2.0). This repository is private; do not push it to a public remote.
