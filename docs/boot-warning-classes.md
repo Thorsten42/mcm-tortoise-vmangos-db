@@ -1,4 +1,4 @@
-# Boot warning classes (MCM-1471)
+# Boot warning classes
 
 Source: `DBErrors.log` of the installer boot `inst-1449` (2140 non-ERROR lines, 83 classes; ERROR lines are in `boot-error-classes.md`).
 Baseline: the Tortoise server's own `errors.log` of its 2026-09-28 boot (1444 lines, same line texts, older Tortoise data), column "Tortoise".
@@ -16,7 +16,7 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
   Counts match within a factor 1.6 (older dump), origin Tortoise data, the 1:1 rule keeps them. Allow-list entries carry the Tortoise count.
 - **1642 lines in 36 classes stay open** (rows below), to be fixed or explained per slice.
 - **generic_scripts "not referenced from anywhere" (1219 lines, the biggest class):**
-  - MCM-1447's inflation is gone: `t1_i1449.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
+  - The earlier inflation is gone: `t1_i1449.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
   - The upstream collector in our core (`ScriptMgr::CollectPossibleGenericIds`) was narrower than the Tortoise server's. Core commit bfb40e7b8
     copies the Tortoise rules (commands 31, 105, 113, 3, 68 second script, `item_scripts`, the five Tortoise script tables, `gameobject_spawn_state`;
     differences: `areatrigger_scripts` kept, a table the stock schema lacks is asked only when it exists, shorter code through two helpers). The set
@@ -28,7 +28,7 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
     - 7: Turtle-layer ids 4091900-4091906 (Molten Core "Rune of ... - its circle gone", command 81): newer than the lab world, but the raw Tortoise dump
       has them unreferenced too, so Tortoise's own data has no row that calls them: inherited, explained with the 461.
     - 332: upstream vmangos scripts (newer stock base dump) whose callers the Tortoise data replaced; Tortoise itself does not have these scripts, so
-      its log never prints them. **Slice 2b (MCM-1471): 274 of them, plus 60 that only they call, move to `mcm_dead_generic_scripts`** (rule
+      its log never prints them. **Slice 2b: 274 of them, plus 60 that only they call, move to `mcm_dead_generic_scripts`** (rule
       `generic_scripts_upstream_orphan`, 401 ids, 1379 rows, lossless: a move, not a drop). Proof per id in `docs/generic-scripts-orphans.tsv`
       (made by `tools/db/generic_orphans.py`): no live caller in the converted world by any collector rule (also through generic chains, creature_ai,
       creature_movement, gossip, spell, quest, event and gameobject scripts and the Tortoise tables), not in the raw Tortoise dump, not a number in
@@ -129,7 +129,7 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
 | 1 | 0 | **open** | `Table `generic_scripts` does not contain script (Id: N) referenced from another script` |
 | 1 | 1 | explained: Tortoise prints it too | `Table `battleground_template` for id N associated with nonexistent refloot id N. Setting to N.` |
 
-## Slice 3 (MCM-1471): allow-list proofs and conditions
+## Slice 3: allow-list proofs and conditions
 
 - `NO_AUTOMATIC_REGEN` 159 lines: upstream-core diagnostic (Tortoise core has no such check, baseline 0); all 159 creature rows (guid, entry, current
   health/mana percent) are identical in the raw Tortoise dump -> allow-list enumerated by guid, proof `docs/creature-regen-flag-proof.tsv`.
@@ -147,5 +147,5 @@ All 13 are Tortoise rows present in source_world (raw Tortoise), allow-listed wi
 reputation_reward_rate empty (empty in source_world and vm_world), gossip_menu_option 5500930 id 1 (option 20 unknown to the core), spell_scripts 19250 (no script effect),
 and the two script lines naming condition 10036002 (Deadmines cannon; its operand 10036001, type 55, is in source_world but the conversion could not carry it, so the core skips the
 condition exactly as it skips the dependent scripts).
-With the conditions rules (slice 3), the generic-orphan move and the core collector (devops rebuild with core bfb40e7b8), the expected unexplained count of a rerun is 0;
+With the conditions rules (slice 3), the generic-orphan move and the core collector (a rebuild with core bfb40e7b8), the expected unexplained count of a rerun is 0;
 the --max-warnings default is set from that measurement.

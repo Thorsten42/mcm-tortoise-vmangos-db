@@ -1,4 +1,4 @@
-# Clean boot ERROR lines: classes and what was done (MCM-1449)
+# Clean boot ERROR lines: classes and what was done
 
 Baseline: boot of `t1_clean` (installer conversion 2026-12-20), `boot_gate.py --max-errors -1`: **722 ERROR lines**.
 
@@ -44,16 +44,16 @@ Expected after: 722 - 563 (dead rows) - 7 (stale DLL) - 3 (mod-real) = **149 all
 and `unexplained_error_count`, and `--max-errors` is checked against the unexplained ones. The number counts only after a rerun of the installer.
 
 
-## MCM-1464: the remaining 155 allow-listed lines, class by class
+## The remaining 155 allow-listed lines, class by class
 
-Measured on `t1_i1449` (devops run boot-gate-allow4: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv` (class A) and `docs/boot-error-no-code-names.tsv` (the 18 names and the '0' rows cleared in class B, with row counts and code searches in Tortoise and in this core).
+Measured on `t1_i1449` (a boot-gate run: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv` (class A) and `docs/boot-error-no-code-names.tsv` (the 18 names and the '0' rows cleared in class B, with row counts and code searches in Tortoise and in this core).
 
 | class | lines | result |
 |---|---|---|
 | A. script registered, not assigned | 102 (98 names) | **cannot be fixed in data.** 2 names are unassigned in stock vmangos too; for 96 the stock vmangos DB assigns the C++ class to spells/creatures/objects/areatriggers whose Tortoise rows carry a different script (e.g. spell_warrior_execute_dummy vs spell_warrior_execute) or none, or the entity is not in the Tortoise data. Assigning the stock name would layer the upstream script over Tortoise behaviour; removing the registration is a core change (core stays upstream-pure). Allow-list now names the 98 scripts, so a new unassigned script is a new unexplained line. |
 | B. no script found | 27 | **20 fixed:** `'0'` (2 lines; 2 creature_template + 355 gameobject_template rows) and 18 names that have no code in this core nor in Tortoise's fork/1181dev (Tortoise logs "Script not found" for them as well) are cleared with a ledger row by `script_name_zero_*` / `script_name_no_code_*` (behaviour-neutral). **7 stay, port scheduled** (Tortoise has the C++): AV_commander, AV_dismount, event_rysons_beacon_alliance/destroyed/horde (battleground_alterac.cpp), npc_loothelper, boss_cindarion (mod-onyxias-lair). |
 | C. pool map mix | 12 | **fixed:** pool 5004 (map 0 gameobject veins) holds a creature member of map 229 (pool_creature guid 40461); the foreign member is moved to `mcm_dead_pool_creature` by `pool_creature_foreign_map`, so pools 5004 and 5665 load. |
-| D. transport period | 11 | **fixed (MCM-1470):** the core moves a transport by the path time it calculates (`SetPeriod(pathTime)`); `transports.period` is only compared with it at boot, and Tortoise's own core never reads the column (its table is guid, entry). `transport_period_calculated` sets the 11 periods to the calculated value and keeps the old ones in `mcm_dead_transports`; no player-visible change. Table: `docs/transport-periods.md`. |
+| D. transport period | 11 | **fixed:** the core moves a transport by the path time it calculates (`SetPeriod(pathTime)`); `transports.period` is only compared with it at boot, and Tortoise's own core never reads the column (its table is guid, entry). `transport_period_calculated` sets the 11 periods to the calculated value and keeps the old ones in `mcm_dead_transports`; no player-visible change. Table: `docs/transport-periods.md`. |
 | E. shop 314 / 456, GO 210287 | 3 | **fixed:** mod-shop now hides a region-locked item with a detail line instead of an ERROR (both rows are region 2; the items exist in item_template, the earlier note about unknown items was wrong); GO 210287 (type 22, spell 0, no spawn, no reference) is moved to `mcm_dead_gameobject_template` by `go_spellcaster_no_spell_unused`. |
 
-Result: 155 allow-listed lines become **109** (A 102 + B 7; D fixed by MCM-1470) after a rerun of the installer on a core built with b8da98def; `dead_rows.py count` offending rows on t1_i1449: pool_creature 1, gameobject_template 1 + 355 + 3, creature_template 2 + 12, item_template 2, spell_template 1.
+Result: 155 allow-listed lines become **109** (A 102 + B 7; D fixed) after a rerun of the installer on a core built with b8da98def; `dead_rows.py count` offending rows on t1_i1449: pool_creature 1, gameobject_template 1 + 355 + 3, creature_template 2 + 12, item_template 2, spell_template 1.

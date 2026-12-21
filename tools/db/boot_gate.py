@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MCM-1362 (C0): boot-gate a converted world database on a mangosd binary.
+"""C0: boot-gate a converted world database on a mangosd binary.
 
 Starts a temporary mangosd against --db using a copy of --conf-template with its own logs
 directory and world port, waits for "World initialized.", counts load lines and errors, then
@@ -70,7 +70,7 @@ def read_text(path: Path) -> str:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="MCM-1362 C0 boot gate")
+    ap = argparse.ArgumentParser(description="C0 boot gate")
     ap.add_argument("--db", required=True, help="converted world database name")
     ap.add_argument("--conf-template", required=True, help="mangosd.conf template to copy")
     ap.add_argument("--mangosd", required=True, help="mangosd executable")
@@ -86,7 +86,7 @@ def main() -> int:
     ap.add_argument("--allow-list", default=str(Path(__file__).with_name("boot_allowlist.tsv")),
                     help="TSV: regex, class, reason (one line each); an ERROR line matching a regex is explained, not counted against --max-errors")
     ap.add_argument("--max-warnings", type=int, default=-1,
-                    help="allowed unexplained warning-level DBErrors.log lines (-1 = report only; MCM-1471)")
+                    help="allowed unexplained warning-level DBErrors.log lines (-1 = report only)")
     ap.add_argument("--warning-allow-list", default=str(Path(__file__).with_name("warning_allowlist.tsv")),
                     help="TSV: regex, class, reason; a non-ERROR DBErrors.log line matching a regex is explained")
     ap.add_argument("--stall", type=int, default=60,
@@ -262,7 +262,7 @@ def main() -> int:
         "log_files": [str(p) for p in sorted(logs.glob("*.log"))],
     }
     md = [
-        f"# MCM-1362 C0 boot gate: `{args.db}`",
+        f"# C0 boot gate: `{args.db}`",
         "",
         f"- mangosd: `{mangosd}` (cwd `{mangosd.parent}`), temp conf `{conf}`, port {args.port}",
         f"- booted: **{'YES' if booted else 'NO'}** in {elapsed:.1f}s (process rc {rc})",

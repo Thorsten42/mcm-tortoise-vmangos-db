@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MCM-1471: classify the warning-level boot lines of DBErrors.log.
+"""Classify the warning-level boot lines of DBErrors.log.
 
 A class is a log line with its time stamp cut off and every number replaced by a placeholder. The allow-list
 (tools/db/warning_allowlist.tsv: regex, class, reason) is built from such classes; boot_gate.py counts a warning

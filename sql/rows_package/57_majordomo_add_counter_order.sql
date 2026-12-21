@@ -1,4 +1,4 @@
--- Molten Core, Majordomo Executus: the add-death counter (D35) and the raid TALK lines of 50-52. Idempotent.
+-- Molten Core, Majordomo Executus: the add-death counter and the raid TALK lines of 50-52. Idempotent.
 -- The counter is 16 SUMMONED_JUST_DIED events, one per phase (0-7) and add entry; each sets the next phase at once (SET_PHASE runs direct).
 -- The core walks a creature's events in the order the table returns them (no ORDER BY), and a MyISAM table returns insertion order.
 -- 50 inserts phase 0 first, so one add's death walks phase 0 -> 1 -> ... -> 8 in the same call: the one-add-left yell and the submission

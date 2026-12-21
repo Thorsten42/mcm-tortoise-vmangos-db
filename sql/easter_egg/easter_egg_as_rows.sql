@@ -8,12 +8,12 @@
 -- the names find no script and the creatures run these rows (their ai_name).
 --
 -- Gizbert Eggwell (60150): gossip_menu_id 0 -> 6015000 (gossip_menu text 64000, as the C++ sent), and one option of type 19
--- (GOSSIP_OPTION_LOOT_REFUND): one menu item per refundable loot ledger record, "<item name> -> 40 tokens". Needs the core G22-G24.
+-- (GOSSIP_OPTION_LOOT_REFUND): one menu item per refundable loot ledger record, "<item name> -> 40 tokens". Needs the core support for option type 19 and for CREATE_ITEM datalong3/datalong4.
 -- The Holiday Cache (92010): item_scripts 92010 -- one CREATE_ITEM, datalong3 7 (reference roll + ledger + AddItem), datalong4 92010 (consume the used egg), dataint 6471 ("Try again!").
 -- reference_loot_template 9201000: the pool's 56 items in one group, chance = weight / 4554 * 100, the last (92019) 0 = the
--- remainder. Weights are 10000 / price (shop_items, else the C++'s hardcoded price), the first item +1; frozen here (D2).
--- Open differences, none accepted (A25, spec section 6): D1 the SEA pool (NiHao) is not carried; D2 weights frozen at generation;
--- D3 odds to float precision; D4 the roll runs on the next map script pass, one tick after the use.
+-- remainder. Weights are 10000 / price (shop_items, else the C++'s hardcoded price), the first item +1; frozen here.
+-- Open differences, none accepted: the SEA pool (NiHao) is not carried; the weights are frozen at generation;
+-- the odds are to float precision; the roll runs on the next map script pass, one tick after the use.
 
 UPDATE `creature_template` SET `gossip_menu_id` = 6015000 WHERE `entry` = 60150;
 
