@@ -32,6 +32,22 @@ UPSTREAM_ORPHAN_GENERIC_IDS = (100, 314, 2521, 2755, 4340, 4341, 5608, 5609, 561
 RULES = [
     ("generic_scripts_upstream_orphan", "generic_scripts", "delete",
      "t.`id` IN (" + ", ".join(map(str, UPSTREAM_ORPHAN_GENERIC_IDS)) + ")", 331, None),
+    # conditions the core rejects at load (and so never evaluates): a DB-guid condition whose spawn does not exist in this world, a quest condition
+    # whose quest does not exist, an AND/OR/fit condition naming a condition that is not there; the third kind is repeated once so a chain of two goes with its
+    # first dead link. Moved to the ledger, nothing reads them either way.
+    ("conditions_db_guid_missing", "conditions", "delete",
+     "t.`type` = 52 AND NOT EXISTS (SELECT 1 FROM `creature` c WHERE c.`guid` = t.`value1`) AND "
+     "NOT EXISTS (SELECT 1 FROM `gameobject` g WHERE g.`guid` = t.`value1`)", 11, None),
+    ("conditions_quest_missing", "conditions", "delete",
+     "t.`type` = 8 AND NOT EXISTS (SELECT 1 FROM `quest_template` q WHERE q.`entry` = t.`value1`)", 1, None),
+    ("conditions_dangling_link_1", "conditions", "delete",
+     "(t.`type` IN (-1, -2) AND ((t.`value1` <> 0 AND t.`value1` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d)) OR "
+     "(t.`value2` <> 0 AND t.`value2` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d)))) OR "
+     "(t.`type` = 50 AND t.`value2` <> 0 AND t.`value2` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d))", 3, None),
+    ("conditions_dangling_link_2", "conditions", "delete",
+     "(t.`type` IN (-1, -2) AND ((t.`value1` <> 0 AND t.`value1` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d)) OR "
+     "(t.`value2` <> 0 AND t.`value2` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d)))) OR "
+     "(t.`type` = 50 AND t.`value2` <> 0 AND t.`value2` NOT IN (SELECT d.`condition_entry` FROM (SELECT `condition_entry` FROM `conditions`) d))", 3, None),
     ("movement_orphan_guid", "creature_movement", "delete",
      "NOT EXISTS (SELECT 1 FROM `creature` c WHERE c.`guid` = t.`id`)", 314, None),
     ("trainer_without_flag", "npc_trainer", "delete",

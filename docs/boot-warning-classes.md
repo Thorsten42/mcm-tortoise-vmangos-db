@@ -128,3 +128,14 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
 | 1 | 0 | **open** | `Table `generic_scripts` has invalid gameobject (GUID: N) in SCRIPT_COMMAND_LOAD_GAMEOBJECT_SPAWN for script id N` |
 | 1 | 0 | **open** | `Table `generic_scripts` does not contain script (Id: N) referenced from another script` |
 | 1 | 1 | explained: Tortoise prints it too | `Table `battleground_template` for id N associated with nonexistent refloot id N. Setting to N.` |
+
+## Slice 3 (MCM-1471): allow-list proofs and conditions
+
+- `NO_AUTOMATIC_REGEN` 159 lines: upstream-core diagnostic (Tortoise core has no such check, baseline 0); all 159 creature rows (guid, entry, current
+  health/mana percent) are identical in the raw Tortoise dump -> allow-list enumerated by guid, proof `docs/creature-regen-flag-proof.tsv`.
+- `npc_vendor` duplicate items 41 and `npc_trainer` redundant reqlevel 36: every row identical in the raw Tortoise dump -> allow-list per row, proofs
+  `docs/npc-vendor-duplicates-proof.tsv`, `docs/npc-trainer-reqlevel-proof.tsv`.
+- Conditions (15 "invalid condition_entry" + 11 DB_GUID + 3 AND/OR/fit + 1 quest = 30 lines): upstream conditions whose spawn / quest does not exist in
+  the Tortoise world (13 type-52 guids, quest 7670, 10036001); the core already skips them, so they move to `mcm_dead_conditions` by rules
+  `conditions_db_guid_missing`, `conditions_quest_missing`, `conditions_dangling_link_1/2` (no runtime change). The other rows that name these
+  conditions (event_scripts 3600101, gameobject_scripts 26206) keep their own line.
