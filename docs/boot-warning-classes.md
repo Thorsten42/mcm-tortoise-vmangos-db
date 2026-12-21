@@ -29,12 +29,15 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
       has them unreferenced too, so Tortoise's own data has no row that calls them: inherited, explained with the 461.
     - 332: upstream vmangos scripts (newer stock base dump) whose callers the Tortoise data replaced; Tortoise itself does not have these scripts, so
       its log never prints them. **Slice 2b (MCM-1471): 274 of them, plus 60 that only they call, move to `mcm_dead_generic_scripts`** (rule
-      `generic_scripts_upstream_orphan`, 334 ids, 1082 rows, lossless: a move, not a drop). Proof per id in `docs/generic-scripts-orphans.tsv`
+      `generic_scripts_upstream_orphan`, 401 ids, 1379 rows, lossless: a move, not a drop). Proof per id in `docs/generic-scripts-orphans.tsv`
       (made by `tools/db/generic_orphans.py`): no live caller in the converted world by any collector rule (also through generic chains, creature_ai,
       creature_movement, gossip, spell, quest, event and gameobject scripts and the Tortoise tables), not in the raw Tortoise dump, not a number in
-      core/module C++, upstream callers listed (67 ids had one in `vm_world`, replaced by the Tortoise data), 60 chained ids move only with their parent.
-      The 58 ids that appear as a number in C++ stay; whether those numbers are script ids is the next check.
-    - Lines after the move: 800 - 274 = **526** (468 Turtle-layer inherited, enumerated in the warning allow-list, and the 58).
+      core/module C++, upstream callers listed (67 ids had one in `vm_world`, replaced by the Tortoise data), 70 chained ids move only with their parent.
+      57 ids appear as a number in C++; each was read (coordinates, NPC/spell/text ids, no script id), marked in the proof file. **Kept: 791501**
+      (Walking Bomb, Gnomeregan): `instance_gnomeregan.cpp` says the bomb walks by "its own spawn script (EventAI 791501)", the stock
+      `creature_ai_scripts` 791501 starts generic 791501 (command 39), but Tortoise's row 791501 of the same id replaced it (cast only), so the
+      walk script has no caller: a possible module/port gap, reported to the manager.
+    - Lines after the move: 800 - 331 = **469** (468 Turtle-layer inherited, enumerated in the warning allow-list, and 791501).
 
 ## All classes
 

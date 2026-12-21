@@ -1,4 +1,10 @@
 id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	cpp_number
+100	16	-	-	-	-	read, not a script id
+314	3	-	-	-	-	read, not a script id
+2521	28	-	-	-	-	read, not a script id
+2755	7	-	-	-	-	read, not a script id
+4340	4	-	-	-	-	read, not a script id
+4341	7	-	-	-	-	read, not a script id
 5608	1	-	-	-	-	no
 5609	1	-	-	-	-	no
 5610	1	-	-	-	-	no
@@ -11,21 +17,30 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 5621	1	-	-	-	-	no
 5622	1	-	-	-	-	no
 5623	1	-	-	-	-	no
+6550	1	-	-	-	-	read, not a script id
 7461	1	-	-	quest_end_scripts:7461	-	no
 7462	3	-	-	quest_end_scripts:7461	-	no
 7463	2	-	-	quest_end_scripts:7461	-	no
 7464	3	-	-	quest_end_scripts:7461	-	no
 7465	2	-	-	quest_end_scripts:7461	-	no
+7466	2	-	-	quest_end_scripts:7461	-	read, not a script id
 7467	2	-	-	quest_end_scripts:7461	-	no
+8446	3	-	-	event_scripts:3084	-	read, not a script id
 9453	3	-	-	event_scripts:3708	-	no
+9541	3	-	-	-	-	read, not a script id
 10581	1	-	-	-	-	no
+10917	8	-	-	creature_ai_scripts:1044001	-	read, not a script id
+10936	3	-	-	-	-	read, not a script id
 12120	1	-	-	-	-	no
+12121	1	-	-	-	-	read, not a script id
+12122	1	-	-	-	-	read, not a script id
 12123	1	-	-	-	-	no
 12124	3	-	-	-	-	no
 12125	1	-	-	-	-	no
 12126	3	-	-	-	-	no
 12127	1	-	-	-	-	no
 12128	1	-	-	-	-	no
+12129	1	-	-	-	-	read, not a script id
 12130	3	-	-	-	-	no
 12131	1	-	-	-	-	no
 12132	3	-	-	-	-	no
@@ -39,32 +54,50 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 12140	3	-	-	-	-	no
 12141	3	-	-	-	-	no
 12142	2	-	-	-	-	no
+12143	1	-	-	-	-	read, not a script id
 12144	1	-	-	-	-	no
 12145	1	-	-	-	-	no
 12146	3	-	-	-	-	no
 12147	1	-	-	-	-	no
 12148	1	-	-	-	-	no
 12149	1	-	-	-	-	no
+12150	3	-	-	-	-	read, not a script id
 12151	2	-	-	-	-	no
 12152	3	-	-	-	-	no
 12153	1	-	-	-	-	no
 12154	2	-	-	-	-	no
 12155	1	-	-	-	-	no
+12156	3	-	-	-	-	read, not a script id
+12157	1	-	-	-	-	read, not a script id
+12158	1	-	-	-	-	read, not a script id
+12159	3	-	-	-	-	read, not a script id
+12160	1	-	-	-	-	read, not a script id
 12161	1	-	-	-	-	no
+12162	3	-	-	-	-	read, not a script id
 12163	3	-	-	-	-	no
 12164	3	-	-	-	-	no
 12165	3	-	-	-	-	no
 12166	3	-	-	-	-	no
 12167	1	-	-	-	-	no
 12168	3	-	-	-	-	no
+12169	1	-	-	-	-	read, not a script id
+12170	3	-	-	-	-	read, not a script id
 12171	1	-	-	-	-	no
+12172	3	-	-	-	-	read, not a script id
 12173	1	-	-	-	-	no
+12174	3	-	-	-	-	read, not a script id
 12175	3	-	-	-	-	no
+12176	1	-	-	-	-	read, not a script id
+12177	1	-	-	-	-	read, not a script id
+12178	1	-	-	-	-	read, not a script id
+12179	1	-	-	-	-	read, not a script id
+12180	3	-	-	-	-	read, not a script id
 12181	1	-	-	-	-	no
 12182	1	-	-	-	-	no
 12183	3	-	-	-	-	no
 12184	3	-	-	-	-	no
 12185	3	-	-	-	-	no
+12186	1	-	-	-	-	read, not a script id
 12187	3	-	-	-	-	no
 12188	1	-	-	-	-	no
 12189	1	-	-	-	-	no
@@ -72,19 +105,49 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 12191	2	-	-	-	-	no
 12192	1	-	-	-	-	no
 12193	1	-	-	-	-	no
+12194	1	-	-	-	-	read, not a script id
+12195	3	-	-	-	-	read, not a script id
 12196	1	-	-	-	-	no
 12197	3	-	-	-	-	no
+12198	3	-	-	-	-	read, not a script id
+12199	3	-	-	-	-	read, not a script id
+12200	3	-	-	-	-	read, not a script id
+12201	1	-	-	-	-	read, not a script id
+12202	3	-	-	-	-	read, not a script id
+12203	3	-	-	-	-	read, not a script id
+12204	1	-	-	-	-	read, not a script id
+12205	3	-	-	-	-	read, not a script id
+12206	3	-	-	-	-	read, not a script id
+12207	1	-	-	-	-	read, not a script id
 12208	1	-	-	-	-	no
+12209	1	-	-	-	-	read, not a script id
+12210	1	-	-	-	-	read, not a script id
+12938	2	-	-	-	-	read, not a script id
+14435	6	-	-	quest_end_scripts:7786	-	read, not a script id
 14469	22	-	-	-	-	no
 14508	9	-	-	creature_ai_scripts:1134702,creature_ai_scripts:1134802,creature_ai_scripts:1450902	-	no
+14509	9	-	-	creature_ai_scripts:1134704,creature_ai_scripts:1134804,creature_ai_scripts:1450904	-	read, not a script id
+15981	4	-	-	-	-	read, not a script id
 16387	1	-	-	-	-	no
+17950	5	-	-	-	-	read, not a script id
 17951	4	-	-	-	-	no
 17952	2	-	-	-	-	no
 21901	1	-	-	quest_start_scripts:219	-	no
 21902	2	-	-	quest_start_scripts:219	-	no
+25210	1	-	2521	-	-	no
+25211	7	-	2521	-	-	no
+25212	10	-	2521	-	-	no
+25213	11	-	2521	-	-	no
+25214	8	-	2521	-	-	no
+25215	12	-	2521	-	-	no
+25216	8	-	2521	-	-	no
+25217	12	-	2521	-	-	no
+25218	12	-	2521	-	-	no
+25219	12	-	2521	-	-	no
 28870	2	-	-	-	-	no
 28871	2	-	-	-	-	no
 28872	2	-	-	-	-	no
+28873	2	-	-	-	-	read, not a script id
 42650	3	-	-	-	-	no
 42651	2	-	-	-	-	no
 42652	2	-	42650	-	-	no
@@ -104,6 +167,9 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 60401	2	-	-	creature_movement_scripts:142102	-	no
 63101	2	-	-	-	-	no
 63102	2	-	-	-	-	no
+66411	9	-	-	-	-	read, not a script id
+66412	8	-	-	-	-	read, not a script id
+66413	6	-	-	-	-	read, not a script id
 70501	1	-	-	-	-	no
 70502	1	-	-	-	-	no
 93801	17	-	-	quest_start_scripts:938	-	no
@@ -145,6 +211,7 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 151910	1	-	-	-	-	no
 151920	1	-	-	-	-	no
 175266	2	-	-	-	-	no
+175267	1	-	-	-	-	read, not a script id
 180327	22	-	-	gameobject_scripts:21608,gameobject_scripts:21609,gameobject_scripts:21610,gameobject_scripts:28704	-	no
 180328	1	-	-	gameobject_scripts:21608,gameobject_scripts:21609,gameobject_scripts:21610	-	no
 211201	1	-	-	creature_movement_scripts:211201	-	no
