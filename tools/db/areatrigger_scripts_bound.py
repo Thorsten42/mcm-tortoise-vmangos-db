@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """Area-trigger script binding gate.
 
 Tortoise binds C++ area-trigger scripts through scripted_areatrigger(entry, script_name); the vmangos-based core reads

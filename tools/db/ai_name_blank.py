@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """creature_template.ai_name: entries that run EventAI here but have an empty ai_name in the reference world.
 
 The reference gives these creatures no AI name and no script, so the events written for them never run there. Here the

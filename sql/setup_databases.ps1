@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
 # mcm-tortoise-vmangos-db: create/load the vmangos base, then apply missing
 # database_updates/{world,character,auth} migrations in order.
 # Databases: <prefix> (world), <prefix>_characters, <prefix>_logon, <prefix>_logs.

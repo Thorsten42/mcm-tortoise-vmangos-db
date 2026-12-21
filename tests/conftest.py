@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
 """The tools take tool locations from the environment; the unit tests never run them, so placeholders suffice."""
 import os
 

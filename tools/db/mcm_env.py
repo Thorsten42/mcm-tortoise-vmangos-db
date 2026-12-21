@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
 """Locations of external programs and checkouts, taken from the environment (no built-in paths).
 
   MCM_MYSQL        path of the mysql client binary

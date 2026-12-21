@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
 set -euo pipefail
 
 # mcm-tortoise-vmangos-db: create/load the vmangos base, then apply missing

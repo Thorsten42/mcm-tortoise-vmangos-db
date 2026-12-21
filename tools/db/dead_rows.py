@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """Dead rows: rows (and references) the converted world carries that the core's loaders skip with an ERROR line.
 
 The Tortoise source world holds them too (its own core logs the same lines or skips them quietly, see docs/boot-error-classes.md), so

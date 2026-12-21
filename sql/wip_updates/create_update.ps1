@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-or-later
 # Build a timestamped, validated migration from the *.sql files in this wip_updates directory.
 # Usage: create_update.ps1 [-Target world|character|auth]
 $ErrorActionPreference = 'Stop'

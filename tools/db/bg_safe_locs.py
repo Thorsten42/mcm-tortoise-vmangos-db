@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """battleground safe-loc gate: every WorldSafeLocs id the core's battlegrounds ask for resolves on the server's dbc.
 
 TortoiseWoW's WorldSafeLocs.dbc numbers its locations 1..174; battleground_template (vmangos rows, carried as they are)

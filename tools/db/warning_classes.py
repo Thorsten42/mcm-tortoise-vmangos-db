@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """Classify the warning-level boot lines of DBErrors.log.
 
 A class is a log line with its time stamp cut off and every number replaced by a placeholder. The allow-list

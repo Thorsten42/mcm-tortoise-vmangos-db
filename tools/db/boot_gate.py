@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """C0: boot-gate a converted world database on a mangosd binary.
 
 Starts a temporary mangosd against --db using a copy of --conf-template with its own logs

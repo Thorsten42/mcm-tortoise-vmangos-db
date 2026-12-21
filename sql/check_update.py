@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-2.0-or-later
 """check_update.py - validate mcm-tortoise-vmangos-db migration files.
 
 Checks a database_updates/{world,character,auth} SQL file:
