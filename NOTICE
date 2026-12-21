@@ -1,0 +1,38 @@
+NOTICE
+
+mcm-tortoise-vmangos-db is a standalone project (not a fork). It is the data
+companion of mcm-tortoise-vmangos-core, which is a fork of vmangos/core. The
+code in this repository (tools, tests, SQL setup scripts) is licensed under the
+GNU General Public License, version 2 or (at your option) any later version
+(see LICENSE; code files carry an SPDX-License-Identifier line).
+
+1. Origin of the data
+---------------------
+
+- sql/base/ and sql/create_databases.sql: the official vmangos database
+  snapshot db-89a0aef (https://github.com/vmangos/database), GPL-2.0. The
+  world tables are split into one file per table in the style of the Tortoise
+  WoW repository (tw_world_*.sql).
+- sql/rows_package/, sql/easter_egg/, sql/tortoise_source/, sql/overlay/,
+  sql/live_overlay/ and dumps/tw_world_src/: rows and schema derived from the
+  Tortoise WoW world data (script rows, conditions, hook-table rows,
+  references, raid creature rows, client-DBC table schemas), renumbered and
+  diffed against vmangos for the core. Tortoise WoW content is publicly
+  known game data; the rows here are derived from it and published as derived
+  data. The rights of the Tortoise WoW project in the original content are not
+  affected by this repository.
+- Game text (creature, quest, item and spell names, dialogue, books) belongs to
+  its original rights holders; it is data of the game being emulated.
+
+2. Integrity files
+------------------
+
+sql/rows_package/MD5SUMS.txt and dumps/tw_world_src/*.sha256 are checksums of
+the files next to them; the apply tools verify them. Do not edit those data
+files by hand.
+
+3. Tools
+--------
+
+tools/db/ holds converters and gates written for this project. They use the
+mysql/mariadb client and Python 3; no third-party code is bundled.

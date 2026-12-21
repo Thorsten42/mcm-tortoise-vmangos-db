@@ -95,3 +95,12 @@ on top as separate steps.
 ## Source and license note
 
 The Turtle-derived content here (`dumps/tw_world_src/`, `sql/rows_package/`, `sql/easter_egg/`, `sql/tortoise_source/`, the overlays that carry Turtle rows) is Tortoise WoW content, copied from the Tortoise WoW world data, renumbered and diffed against vmangos for this core. The same Source note applies as for the modules of the core (`modules/ORIGINS.md`, `NOTICE`): the rights to publish it are those of the Tortoise WoW project and are not stated in this repository. The vmangos base is upstream content (GPL-2.0).
+
+## Origin, naming and licence
+
+- **Name:** `mcm-tortoise-vmangos-db` is a new standalone project. It is not a fork of the vmangos database; it
+  contains a split copy of the official vmangos base and adds the Tortoise-derived rows and the tools around them.
+- **Companion:** `mcm-tortoise-vmangos-core` is the fork of vmangos/core that loads these rows (its module
+  `mod-tortoise-db-scripts`).
+- **Licence:** GPL-2.0-or-later for the code (`LICENSE`); see `NOTICE` for the origin of each data directory.
+  Credentials are never stored here; pass them with flags or environment variables.
