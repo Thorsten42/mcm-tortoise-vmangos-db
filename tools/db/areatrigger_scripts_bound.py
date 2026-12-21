@@ -27,12 +27,12 @@ import subprocess
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import mcm_env  # noqa: E402
 from carry_src import MYSQL  # noqa: E402
 
-DEFAULT_ROOTS = [
-    "C:/WOW/source/mcm-tortoise-vmangos-core/src/scripts",
-    "C:/WOW/source/mcm-tortoise-vmangos-core/modules",
-]
+def default_roots():
+    core = mcm_env.core_dir()
+    return [os.path.join(core, "src", "scripts"), os.path.join(core, "modules")]
 
 # (table, entry) -> reason; these entries are not flagged when the world does not carry the Tortoise name
 MODULE_BOUND = {
@@ -168,12 +168,13 @@ def main(argv=None):
     ap.add_argument("--port", type=int, default=3317)
     ap.add_argument("--user", default="mangos")
     ap.add_argument("--password", default="mangos")
-    ap.add_argument("--source-roots", nargs="*", default=DEFAULT_ROOTS)
+    ap.add_argument("--source-roots", nargs="*", default=None)
     ap.add_argument("--tortoise-db", default=None)
     ap.add_argument("--module-world", action="store_true",
                     help="the world runs the modules: the module-bound creatures must carry their script names")
     a = ap.parse_args(argv)
 
+    a.source_roots = a.source_roots or default_roots()
     roots = [r for r in a.source_roots if os.path.isdir(r)]
     if not roots:
         raise SystemExit("no source root exists: %s" % a.source_roots)
