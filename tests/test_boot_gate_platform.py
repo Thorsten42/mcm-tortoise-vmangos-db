@@ -59,11 +59,6 @@ class GatePath(unittest.TestCase):
     def test_libmysql_passes_to_launch(self):
         self.assertEqual(self._run("libmysql.dll"), "reached-launch")
 
-
-if __name__ == "__main__":
-    unittest.main()
-
-
     def test_bots_config_beside_the_template_is_copied_next_to_the_gate_config(self):
         import tempfile
         from unittest import mock
@@ -82,3 +77,7 @@ if __name__ == "__main__":
                 with self.assertRaises(_Reached):
                     boot_gate.main()
             self.assertEqual((d / "w" / "aiplayerbot.conf").read_text(encoding="utf-8"), "AiPlayerbot.Enabled = 1\n")
+
+
+if __name__ == "__main__":
+    unittest.main()
