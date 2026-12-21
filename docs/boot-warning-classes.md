@@ -36,8 +36,10 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
       57 ids appear as a number in C++; each was read (coordinates, NPC/spell/text ids, no script id), marked in the proof file. **Kept: 791501**
       (Walking Bomb, Gnomeregan): `instance_gnomeregan.cpp` says the bomb walks by "its own spawn script (EventAI 791501)", the stock
       `creature_ai_scripts` 791501 starts generic 791501 (command 39), but Tortoise's row 791501 of the same id replaced it (cast only), so the
-      walk script has no caller: a possible module/port gap, reported to the manager.
-    - Lines after the move: 800 - 331 = **469** (468 Turtle-layer inherited, enumerated in the warning allow-list, and 791501).
+      walk script has no caller. Checked against Tortoise: its lab world has the same cast-only caller and no generic 791501; the bomb walks by C++
+      (`mod-gnomeregan` `boss_thermaplugg.cpp`, `MoveFollow` once landed) and a module's script registration replaces the core's, so with the module
+      on this is Tortoise's behaviour, not a gap. The row stays (module-off fallback) and the line is allow-listed with that reason.
+    - Lines after the move: 800 - 331 = **469**, all explained in the allow-list (468 Turtle-layer inherited, and 791501 above).
 
 ## All classes
 
