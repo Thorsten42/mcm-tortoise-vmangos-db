@@ -139,3 +139,13 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
   the Tortoise world (13 type-52 guids, quest 7670, 10036001); the core already skips them, so they move to `mcm_dead_conditions` by rules
   `conditions_db_guid_missing`, `conditions_quest_missing`, `conditions_dangling_link_1/2` (no runtime change). The other rows that name these
   conditions (event_scripts 3600101, gameobject_scripts 26206) keep their own line.
+
+## Slice 5 (2026-12-21): the last 13 unexplained lines
+
+All 13 are Tortoise rows present in source_world (raw Tortoise), allow-listed with their origin:
+8 creature_equip_template lines (entries 20153, 20184-20186, 20189, 20195, 20196, 20445: a non-hand item in a hand slot; the same item is in the raw row),
+reputation_reward_rate empty (empty in source_world and vm_world), gossip_menu_option 5500930 id 1 (option 20 unknown to the core), spell_scripts 19250 (no script effect),
+and the two script lines naming condition 10036002 (Deadmines cannon; its operand 10036001, type 55, is in source_world but the conversion could not carry it, so the core skips the
+condition exactly as it skips the dependent scripts).
+With the conditions rules (slice 3), the generic-orphan move and the core collector (devops rebuild with core bfb40e7b8), the expected unexplained count of a rerun is 0;
+the --max-warnings default is set from that measurement.
