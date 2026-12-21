@@ -1,6 +1,6 @@
 9f05ff295e82f869b1a094e3178d893e *10_conditions.sql
-60c5ca81ca87ca6e23994c4448e88a69 *20_generic_scripts.sql
-2eb69cf92fcc9a5c874a12bf8215695b *30_hook_tables.sql
+2a673f2b6de7c19b9e4338d420668822 *20_generic_scripts.sql
+59d62884d5cdff96442904dd65a6a4ec *30_hook_tables.sql
 e3af635c13872f9b81a6f46640a77651 *40_references.sql
 03b4973b28ed37240fba9343cc3ec8d2 *45_condition_content.sql
 e5acc01a5400178ba39c8b3af3d79652 *46_script_tables.sql
@@ -17,6 +17,6 @@ b9159f6304efa386d2fb0f4f49b913ed *56_creature_ai_missing_conditions.sql
 8042b228eda249f70dcf2e9149c5ece8 *58_kt_pull_portal_z.sql
 f0f53606bbffb610736250e72484fe07 *59_kt_pull_guard_script_loaded.sql
 8193097435b420b22416af8c9023367b *60_stock_conditions_repointed.sql
-4db25c74e7e353c6c9290b8098c0c60d *61_script_callers.sql
-0f07827b8ceb47161cfebb2e8e354002 *62_held_callers.sql
+ca342e2715d78090ecbdb8f4914114ae *61_script_callers.sql
+53c3b3e1dac55616cadcc2db6d6a90d0 *62_held_callers.sql
 c6acdb0babc36730dc7081531daf315f *91_content_version.sql
