@@ -7,7 +7,7 @@ directory and world port, waits for "World initialized.", counts load lines and 
 stops the process. Does not modify the template or the DB.
 
 Usage:
-  python tools/db/boot_gate.py --db vmlin_dbconv \
+  python tools/db/boot_gate.py --db mcm_dbconv \
     --mangosd /opt/mcm/server-mcm/bin/mangosd \
     --conf-template /opt/mcm/server-mcm/etc/mangosd.conf \
     --work-dir /tmp/mcm-boot-gate --port 8115 --data-dir /opt/mcm/data
