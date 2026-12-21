@@ -15,16 +15,20 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
 - **498 of 2140 lines explained** (47 classes): Tortoise's own server prints the same class from the same kind of row.
   Counts match within a factor 1.6 (older dump), origin Tortoise data, the 1:1 rule keeps them. Allow-list entries carry the Tortoise count.
 - **1642 lines in 36 classes stay open** (rows below), to be fixed or explained per slice.
-- **generic_scripts "not referenced from anywhere" (1219 lines, the biggest class), first look:**
+- **generic_scripts "not referenced from anywhere" (1219 lines, the biggest class):**
   - MCM-1447's inflation is gone: `t1_i1449.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
-  - The line counts ids that the core's collector (`ScriptMgr::CollectPossibleGenericIds`, upstream version) does not find. The Tortoise core's
-    collector is wider (commands 31, 105, 113, 3, 68 second script, the five Tortoise tables, gameobject_spawn_state). With the Tortoise rules
-    (`tools/db/generic_script_refs.py`) **1219 becomes 800 ids** (3003 rows); the raw Tortoise dump has 22 under the same rules and the upstream DB 0.
-  - The 800 left: 468 are ids of the Tortoise layer (`modules/mod-tortoise-db-scripts/sql/import/tw_ids.txt`, package 20), 71 are upstream scripts whose
-    callers the Tortoise data replaced, 11 are in the raw dump, the rest come from the other generators. Tortoise's own 2026-09-28 log has 1 such line,
-    so in Tortoise they all have a caller; whether the caller is a row our conversion lost or C++ is **not yet known** (slice 2).
-  - Two causes need a decision before a fix: (a) the upstream collector in our core is narrower than Tortoise's (core change, the manager decides),
-    (b) callers missing from the converted rows (db change).
+  - The upstream collector in our core (`ScriptMgr::CollectPossibleGenericIds`) was narrower than the Tortoise server's. Core commit bfb40e7b8
+    copies the Tortoise rules (commands 31, 105, 113, 3, 68 second script, `item_scripts`, the five Tortoise script tables, `gameobject_spawn_state`;
+    differences: `areatrigger_scripts` kept, a table the stock schema lacks is asked only when it exists, shorter code through two helpers). The set
+    feeds only two boot log lines (proof: `tools/testlab_pipeline/generic_collector_test.py`). Run on `t1_i1449` the function's own queries leave
+    **800 ids** (3003 rows); that is the expected new line count (a boot with a rebuilt core confirms it).
+  - Origin of the 800 (read-only analysis, `tools/db/generic_script_refs.py`; Tortoise lab world `w1_world` as reference):
+    - 461: Turtle-layer ids (`tw_ids.txt`) that are unreferenced in Tortoise's own lab world `w1_world` too (1074 ids there): inherited, no row of
+      Tortoise calls them (their caller is C++ or nothing). No row-level port gap: every Turtle-layer id that `w1_world` references is referenced here.
+    - 7: Turtle-layer ids 4091900-4091906 that `w1_world` lacks (module sql); to look at in the next slice.
+    - 332: upstream vmangos scripts (newer stock base dump) whose callers the Tortoise data replaced; Tortoise itself does not have these scripts, so
+      its log never prints them. 58 of the 332 appear as a number in core/module C++; the other 274 (+ about 60 that only they call) are candidates for a
+      lossless `dead_rows` rule (ledger), decision pending because a bulk delete of upstream scripts is not undone by the conversion.
 
 ## All classes
 
