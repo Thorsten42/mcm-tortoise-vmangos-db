@@ -27,8 +27,15 @@ from pathlib import Path
 
 
 def required_runtime_files(platform: str = sys.platform) -> tuple:
-    """Files that must sit beside mangosd: the MySQL client dll exists on Windows only."""
-    return ("libmysql.dll",) if platform == "win32" else ()
+    """Patterns, one per needed library, that must each match a file beside mangosd.
+
+    A pattern may list alternatives separated by "|". The MySQL client library is
+    libmysql.dll or libmariadb*.dll (package-manager builds); exists on Windows only."""
+    return ("libmysql.dll|libmariadb*.dll",) if platform == "win32" else ()
+
+
+def runtime_file_present(directory: Path, spec: str) -> bool:
+    return any(any(True for _ in directory.glob(alt)) for alt in spec.split("|"))
 
 
 def set_conf_key(lines: list[str], key: str, value: str) -> list[str]:
