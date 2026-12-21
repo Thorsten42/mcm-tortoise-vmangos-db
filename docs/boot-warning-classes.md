@@ -25,10 +25,16 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
   - Origin of the 800 (read-only analysis, `tools/db/generic_script_refs.py`; Tortoise lab world `w1_world` as reference):
     - 461: Turtle-layer ids (`tw_ids.txt`) that are unreferenced in Tortoise's own lab world `w1_world` too (1074 ids there): inherited, no row of
       Tortoise calls them (their caller is C++ or nothing). No row-level port gap: every Turtle-layer id that `w1_world` references is referenced here.
-    - 7: Turtle-layer ids 4091900-4091906 that `w1_world` lacks (module sql); to look at in the next slice.
+    - 7: Turtle-layer ids 4091900-4091906 (Molten Core "Rune of ... - its circle gone", command 81): newer than the lab world, but the raw Tortoise dump
+      has them unreferenced too, so Tortoise's own data has no row that calls them: inherited, explained with the 461.
     - 332: upstream vmangos scripts (newer stock base dump) whose callers the Tortoise data replaced; Tortoise itself does not have these scripts, so
-      its log never prints them. 58 of the 332 appear as a number in core/module C++; the other 274 (+ about 60 that only they call) are candidates for a
-      lossless `dead_rows` rule (ledger), decision pending because a bulk delete of upstream scripts is not undone by the conversion.
+      its log never prints them. **Slice 2b (MCM-1471): 274 of them, plus 60 that only they call, move to `mcm_dead_generic_scripts`** (rule
+      `generic_scripts_upstream_orphan`, 334 ids, 1082 rows, lossless: a move, not a drop). Proof per id in `docs/generic-scripts-orphans.tsv`
+      (made by `tools/db/generic_orphans.py`): no live caller in the converted world by any collector rule (also through generic chains, creature_ai,
+      creature_movement, gossip, spell, quest, event and gameobject scripts and the Tortoise tables), not in the raw Tortoise dump, not a number in
+      core/module C++, upstream callers listed (67 ids had one in `vm_world`, replaced by the Tortoise data), 60 chained ids move only with their parent.
+      The 58 ids that appear as a number in C++ stay; whether those numbers are script ids is the next check.
+    - Lines after the move: 800 - 274 = **526** (468 Turtle-layer inherited, enumerated in the warning allow-list, and the 58).
 
 ## All classes
 

@@ -48,5 +48,24 @@ class WarningAllowList(unittest.TestCase):
         self.assertFalse(hit("2026-12-20 22:57:13 Table `generic_scripts` has script (Id: 12120) not referenced from anywhere"))
 
 
+class UpstreamOrphans(unittest.TestCase):
+    def test_rule_ids_equal_the_proof_file(self):
+        import dead_rows
+        proof = os.path.join(os.path.dirname(__file__), "..", "docs", "generic-scripts-orphans.tsv")
+        ids = [int(ln.split("\t")[0]) for ln in open(proof, encoding="utf-8").read().splitlines()[1:] if ln]
+        self.assertEqual(sorted(dead_rows.UPSTREAM_ORPHAN_GENERIC_IDS), ids)
+        rule = next(r for r in dead_rows.RULES if r[0] == "generic_scripts_upstream_orphan")
+        self.assertEqual(rule[2], "delete")  # a move: dead_rows keeps every deleted row in mcm_dead_generic_scripts
+        self.assertIn("INSERT INTO `mcm_dead_generic_scripts`", dead_rows.rule_sql(rule))
+
+    def test_turtle_orphans_are_explained_but_a_new_one_is_not(self):
+        rules = boot_gate.load_allow_list(LIST)
+        line = "Table `generic_scripts` has script (Id: %d) not referenced from anywhere"
+        first = int(open(os.path.join(os.path.dirname(__file__), "..", "docs", "generic-scripts-orphans.tsv")).read().splitlines()[1].split("\t")[0])
+        self.assertFalse(any(r[0].search(line % first) for r in rules))
+        self.assertFalse(any(r[0].search(line % 4999999) for r in rules))
+        self.assertTrue(any(r[0].search(line % 5090175) for r in rules))
+
+
 if __name__ == "__main__":
     unittest.main()
