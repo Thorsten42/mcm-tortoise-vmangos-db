@@ -15,4 +15,4 @@ No Turtle database is needed to apply them. The module's own mechanism files (00
 
 ## Source
 
-Turtle (Tortoise WoW) content: the rows of this package are derived from the Tortoise WoW world data. Origin: Tortoise WoW (the game server's world database), copied and renumbered for this core; the instance rows (49-54, 57-59) are written for this core to replace the C++ of the raid modules. The rights to publish the Tortoise-derived rows are those of the Tortoise WoW project and are not stated in this repository; see the NOTICE file in the core repository. Do not push this repository to a public remote.
+Turtle (Tortoise WoW) content: the rows of this package are derived from the Tortoise WoW world data. Origin: Tortoise WoW (the game server's world database), copied and renumbered for this core; the instance rows (49-54, 57-59) are written for this core to replace the C++ of the raid modules. The rows are derived, publicly known Tortoise WoW content; see `NOTICE` in the root of this repository.

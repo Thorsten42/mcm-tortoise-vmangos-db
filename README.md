@@ -94,7 +94,7 @@ on top as separate steps.
 
 ## Source and license note
 
-The Turtle-derived content here (`dumps/tw_world_src/`, `sql/rows_package/`, `sql/easter_egg/`, `sql/tortoise_source/`, the overlays that carry Turtle rows) is Tortoise WoW content, copied from the Tortoise WoW world data, renumbered and diffed against vmangos for this core. The same Source note applies as for the modules of the core (`modules/ORIGINS.md`, `NOTICE`): the rights to publish it are those of the Tortoise WoW project and are not stated in this repository. The vmangos base is upstream content (GPL-2.0).
+The Turtle-derived content here (`dumps/tw_world_src/`, `sql/rows_package/`, `sql/easter_egg/`, `sql/tortoise_source/`, the overlays that carry Turtle rows) is Tortoise WoW content, copied from the Tortoise WoW world data, renumbered and diffed against vmangos for this core. They are derived, publicly known content (see `NOTICE`). The vmangos base is upstream content (GPL-2.0).
 
 ## Origin, naming and licence
 
