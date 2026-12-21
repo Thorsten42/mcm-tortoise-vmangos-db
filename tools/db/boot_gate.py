@@ -14,6 +14,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+from collections import Counter
 import json
 import os
 import re
@@ -84,6 +85,10 @@ def main() -> int:
     ap.add_argument("--max-errors", type=int, default=0, help="allowed unexplained ERROR lines (-1 = report only)")
     ap.add_argument("--allow-list", default=str(Path(__file__).with_name("boot_allowlist.tsv")),
                     help="TSV: regex, class, reason (one line each); an ERROR line matching a regex is explained, not counted against --max-errors")
+    ap.add_argument("--max-warnings", type=int, default=-1,
+                    help="allowed unexplained warning-level DBErrors.log lines (-1 = report only; MCM-1471)")
+    ap.add_argument("--warning-allow-list", default=str(Path(__file__).with_name("warning_allowlist.tsv")),
+                    help="TSV: regex, class, reason; a non-ERROR DBErrors.log line matching a regex is explained")
     ap.add_argument("--stall", type=int, default=60,
                     help="give up after this many seconds with no console output and no Server.log")
     ap.add_argument("--out", default="", help="markdown report path")
@@ -208,6 +213,23 @@ def main() -> int:
             unexplained.append(ln)
     unexplained_unique = list(dict.fromkeys(unexplained))
 
+    warn_lines = []
+    dberr = logs / "DBErrors.log"
+    if dberr.is_file():
+        warn_lines = [ln for ln in read_text(dberr).splitlines()
+                      if ln.strip() and not re.search(r"\bERROR\b|\bERROR:", ln)]
+    warn_allow = load_allow_list(args.warning_allow_list)
+    warn_explained: dict = {}
+    warn_unexplained = []
+    for ln in warn_lines:
+        hit = next((r for r in warn_allow if r[0].search(ln)), None)
+        if hit:
+            warn_explained[hit[1]] = warn_explained.get(hit[1], 0) + 1
+        else:
+            warn_unexplained.append(ln)
+    warn_unexplained_classes = Counter(re.sub(r"\d+(?:\.\d+)?", "N", re.sub(r"^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d ", "", ln))
+                                       for ln in warn_unexplained)
+
     report = {
         "db": args.db,
         "mangosd": str(mangosd),
@@ -226,6 +248,12 @@ def main() -> int:
         "unexplained_error_count": len(unexplained),
         "unexplained_unique_count": len(unexplained_unique),
         "first_unexplained": unexplained_unique[:20],
+        "warning_count": len(warn_lines),
+        "explained_warning_count": len(warn_lines) - len(warn_unexplained),
+        "explained_warnings_by_class": warn_explained,
+        "unexplained_warning_count": len(warn_unexplained),
+        "unexplained_warning_classes": len(warn_unexplained_classes),
+        "top_unexplained_warning_classes": warn_unexplained_classes.most_common(20),
         "loaded_dynamic_modules": loaded_dyn,
         "loaded_line_count": len(loaded_summary),
         "arrow_loaded_line_count": len(arrow_loaded),
@@ -248,8 +276,14 @@ def main() -> int:
         f"- ERROR lines: {len(errors)} ({len(error_unique)} unique), explained by the allow-list {len(errors) - len(unexplained)}"
         + (" (" + ", ".join(f"{k} {v}" for k, v in sorted(explained.items())) + ")" if explained else "")
         + f", **unexplained {len(unexplained)}** ({len(unexplained_unique)} unique)",
+        f"- warning lines (DBErrors.log, not ERROR): {len(warn_lines)}, explained by the warning allow-list "
+        f"{len(warn_lines) - len(warn_unexplained)}, **unexplained {len(warn_unexplained)}** in {len(warn_unexplained_classes)} classes",
         "",
     ]
+    if warn_unexplained_classes:
+        md += ["## Unexplained warning classes (top 10)", "", "```text"]
+        md += [f"{n:5d}  {c[:150]}" for c, n in warn_unexplained_classes.most_common(10)]
+        md += ["```", ""]
     if unexplained_unique:
         md += ["## First unexplained errors (unique, max 20)", ""]
         md += ["```text", *unexplained_unique[:20], "```", ""]
@@ -267,6 +301,8 @@ def main() -> int:
     if not booted:
         return 1
     if args.max_errors >= 0 and len(unexplained) > args.max_errors:
+        return 1
+    if args.max_warnings >= 0 and len(warn_unexplained) > args.max_warnings:
         return 1
     return 0
 
