@@ -1,6 +1,6 @@
 # Clean boot ERROR lines: classes and what was done
 
-Baseline: boot of `t1_clean` (installer conversion 2026-12-20), `boot_gate.py --max-errors -1`: **722 ERROR lines**.
+Baseline: boot of `<prefix>_world` (installer conversion 2026-12-20), `boot_gate.py --max-errors -1`: **722 ERROR lines**.
 
 Rule: an ERROR line is never harmless. Either the conversion removes its cause (`tools/db/dead_rows.py`, lossless: every removed or
 zeroed row is kept in `mcm_dead_<table>` with the rule name), or the line is proven identical in upstream vmangos or in Tortoise's own
@@ -18,7 +18,7 @@ core and listed with a reason in `tools/db/boot_allowlist.tsv`. The core is unto
 | pool_creature / pool_gameobject spawn that does not exist, empty pool 43525 | 9 / 6 / 1 | raw | `pool_*_orphan`, `pool_emptied` |
 | game_event_quest, gameobject_questrelation/involvedrelation orphans | 4 / 1 / 1 | raw | `event_quest_orphan`, `go_*relation_orphan` |
 | gossip_menu / fishing_loot_template condition_id that does not exist | 2 / 2 | raw | `*_condition_missing` (condition_id = 0, the core ignores it anyway) |
-| transport period mismatch | 11 | `transports` identical in vm_world, raw, t1_clean | allow-list `transport_period` |
+| transport period mismatch | 11 | `transports` identical in vm_world, raw, <prefix>_world | allow-list `transport_period` |
 | Script registering but script_name not assigned | 102 | upstream C++ scripts Tortoise never assigns; Tortoise's core logs the same | allow-list |
 | No script found for script_name | 28 | Tortoise names with no code yet (module backlog EX05) | allow-list |
 | mod-shop skipped items 314, 456 | 2 | Tortoise rows with an unknown item | allow-list |
@@ -32,8 +32,8 @@ boot, now only with `mod-real.GuardSelfTest = 1` (core 2fb650d28).
 
 ## Origin proof of each allow-listed class
 
-* **transport period (11):** `transports` has the same 13 rows in vm_world (upstream), raw Tortoise `source_world` and t1_clean; the period check compares them with the client DBC path, so the line is upstream's and Tortoise's.
-* **script registering but not assigned (102 lines, 98 names):** 96 of the 98 names are assigned in the stock vmangos DB (vmlin_vmbase) and none are in Tortoise's data: the core registers the upstream C++ scripts (spell_*, at_*, boss_*) that Tortoise data never uses; Tortoise's core logs this message for any unassigned class (ScriptMgr.cpp:4059). 5 names (boss_feugen, boss_magmadar, boss_stalagg, boss_thaddius, mob_masters_eye) are assigned in raw Tortoise but blank in the rows world on purpose: the rows layer replaces the C++ by EventAI rows (checked: creature 11982 and 15928 have script_name '' and ai_name EventAI in t1_clean).
+* **transport period (11):** `transports` has the same 13 rows in vm_world (upstream), raw Tortoise `source_world` and <prefix>_world; the period check compares them with the client DBC path, so the line is upstream's and Tortoise's.
+* **script registering but not assigned (102 lines, 98 names):** 96 of the 98 names are assigned in the stock vmangos DB (vmlin_vmbase) and none are in Tortoise's data: the core registers the upstream C++ scripts (spell_*, at_*, boss_*) that Tortoise data never uses; Tortoise's core logs this message for any unassigned class (ScriptMgr.cpp:4059). 5 names (boss_feugen, boss_magmadar, boss_stalagg, boss_thaddius, mob_masters_eye) are assigned in raw Tortoise but blank in the rows world on purpose: the rows layer replaces the C++ by EventAI rows (checked: creature 11982 and 15928 have script_name '' and ai_name EventAI in <prefix>_world).
 * **no script found (28):** 27 of the names are assigned in raw Tortoise data and exist in no vmangos DB; they are Tortoise C++ scripts without a ported module yet (module backlog EX05); Tortoise's own core resolves them from its modules.
 * **pool map mix (12):** pool_pool rows 5004/5031/5164 -> mother 5665 are the same in raw Tortoise (the mother mixes map 0 and map 229 children); the core's PoolMapChecker is upstream code and skips the foreign members the same way.
 * **mod-shop 314, 456 (2):** both `shop_items` rows are byte-equal in raw Tortoise (item 92041 / 68070 unknown there too); the module skips them by design.
@@ -46,7 +46,7 @@ and `unexplained_error_count`, and `--max-errors` is checked against the unexpla
 
 ## The remaining 155 allow-listed lines, class by class
 
-Measured on `t1_i1449` (a boot-gate run: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv` (class A) and `docs/boot-error-no-code-names.tsv` (the 18 names and the '0' rows cleared in class B, with row counts and code searches in Tortoise and in this core).
+Measured on `<prefix>_world` (a boot-gate run: 155 ERROR lines, all explained). Evidence per name: `docs/boot-error-script-names.tsv` (class A) and `docs/boot-error-no-code-names.tsv` (the 18 names and the '0' rows cleared in class B, with row counts and code searches in Tortoise and in this core).
 
 | class | lines | result |
 |---|---|---|
@@ -56,4 +56,4 @@ Measured on `t1_i1449` (a boot-gate run: 155 ERROR lines, all explained). Eviden
 | D. transport period | 11 | **fixed:** the core moves a transport by the path time it calculates (`SetPeriod(pathTime)`); `transports.period` is only compared with it at boot, and Tortoise's own core never reads the column (its table is guid, entry). `transport_period_calculated` sets the 11 periods to the calculated value and keeps the old ones in `mcm_dead_transports`; no player-visible change. Table: `docs/transport-periods.md`. |
 | E. shop 314 / 456, GO 210287 | 3 | **fixed:** mod-shop now hides a region-locked item with a detail line instead of an ERROR (both rows are region 2; the items exist in item_template, the earlier note about unknown items was wrong); GO 210287 (type 22, spell 0, no spawn, no reference) is moved to `mcm_dead_gameobject_template` by `go_spellcaster_no_spell_unused`. |
 
-Result: 155 allow-listed lines become **109** (A 102 + B 7; D fixed) after a rerun of the installer on a core built with b8da98def; `dead_rows.py count` offending rows on t1_i1449: pool_creature 1, gameobject_template 1 + 355 + 3, creature_template 2 + 12, item_template 2, spell_template 1.
+Result: 155 allow-listed lines become **109** (A 102 + B 7; D fixed) after a rerun of the installer on a core built with b8da98def; `dead_rows.py count` offending rows on <prefix>_world: pool_creature 1, gameobject_template 1 + 355 + 3, creature_template 2 + 12, item_template 2, spell_template 1.

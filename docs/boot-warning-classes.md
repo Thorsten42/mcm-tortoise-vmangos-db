@@ -16,11 +16,11 @@ last slice lands). `tools/db/warning_classes.py table --log ... --baseline ...` 
   Counts match within a factor 1.6 (older dump), origin Tortoise data, the 1:1 rule keeps them. Allow-list entries carry the Tortoise count.
 - **1642 lines in 36 classes stay open** (rows below), to be fixed or explained per slice.
 - **generic_scripts "not referenced from anywhere" (1219 lines, the biggest class):**
-  - The earlier inflation is gone: `t1_i1449.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
+  - The earlier inflation is gone: `<prefix>_world.generic_scripts` has 16549 rows / 3967 ids (raw Tortoise dump 9367 / 1758, upstream 2314 / 442).
   - The upstream collector in our core (`ScriptMgr::CollectPossibleGenericIds`) was narrower than the Tortoise server's. Core commit bfb40e7b8
     copies the Tortoise rules (commands 31, 105, 113, 3, 68 second script, `item_scripts`, the five Tortoise script tables, `gameobject_spawn_state`;
     differences: `areatrigger_scripts` kept, a table the stock schema lacks is asked only when it exists, shorter code through two helpers). The set
-    feeds only two boot log lines (proof: `tools/testlab_pipeline/generic_collector_test.py`). Run on `t1_i1449` the function's own queries leave
+    feeds only two boot log lines (proof: `tools/testlab_pipeline/generic_collector_test.py`). Run on `<prefix>_world` the function's own queries leave
     **800 ids** (3003 rows); that is the expected new line count (a boot with a rebuilt core confirms it).
   - Origin of the 800 (read-only analysis, `tools/db/generic_script_refs.py`; Tortoise lab world `w1_world` as reference):
     - 461: Turtle-layer ids (`tw_ids.txt`) that are unreferenced in Tortoise's own lab world `w1_world` too (1074 ids there): inherited, no row of
