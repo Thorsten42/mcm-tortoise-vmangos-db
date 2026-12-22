@@ -4,6 +4,10 @@ New data for vmangos: the rows package and the overlays that the MCM core (`mcm-
 check tools that go with them, and the pointers to the vmangos base database and to the converted world. The repository holds no raw
 Tortoise data and no conversion tools. It is a new project (not a fork); licence and origin: `LICENSE`, `NOTICE`.
 
+## Used by the installer
+
+This repository is consumed by the installer of the core (`tools/testlab_pipeline/`; see "Quick install" in the core README and its `AGENTS.md`). The installer downloads and checks the vmangos base (`sql/base.source`) and the converted world dump (`sql/world-converted.source`), applies the rows package and the overlays, and runs the gates in `tools/db/`. Check this repository out next to the core (`<root>/core`, `<root>/db`); nothing here is run by hand except `tools/db/package_lint.py` before proposing a change. See also `REVIEW.md`.
+
 ## What is here
 
 - `sql/rows_package/` - the rows package of the core's rows engine `mod-tortoise-db-scripts`: conditions, generic scripts, hook-table
