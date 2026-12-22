@@ -1,0 +1,12 @@
+Table `creature` have creature (GUID: 1300000) that spawned at nonexistent map (Id: 45), skipped.
+Table `creature` have creature (GUID: 1300002) that spawned at nonexistent map (Id: 45), skipped.
+Table `creature` have creature (GUID: 1300006) that spawned at nonexistent map (Id: 45), skipped.
+Table `creature` have creature (GUID: 1300023) that spawned at nonexistent map (Id: 45), skipped.
+Table `creature` have creature (GUID: 2573642) that spawned at nonexistent map (Id: 813), skipped.
+Current map condition (entry 450070, type 33) has invalid Map ID 45
+Current map condition (entry 800007, type 33) has invalid Map ID 800
+Current map condition (entry 802001, type 33) has invalid Map ID 802
+Current map condition (entry 822001, type 33) has invalid Map ID 822
+Current map condition (entry 9322001, type 33) has invalid Map ID 807
+Table `creature_ai_scripts` has invalid map (Id: 807) in SCRIPT_COMMAND_TELEPORT_TO for script id 6074812
+Table `creature_ai_scripts` has invalid map (Id: 818) in SCRIPT_COMMAND_TELEPORT_TO for script id 6267106

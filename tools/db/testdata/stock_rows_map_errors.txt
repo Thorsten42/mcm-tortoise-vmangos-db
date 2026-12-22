@@ -1,0 +1,35 @@
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 35, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 45, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 45, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 45, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 45, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 532, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 800, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 800, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 807, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 807, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 807, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 807, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 807, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 818, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 818, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 818, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 818, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 818, which is no dungeon or raid, skipped.
+ERROR: Table `instance_data_slot` has map 822, which is no dungeon or raid, skipped.
+ERROR: Table `map_player_script` has map 815 not in `map_template`, skipped.
+ERROR: Table `aura_event_script` has script 9322001 for spell 56508, not in `generic_scripts`, skipped.
+ERROR: Table `aura_event_script` has script 9322002 for spell 56510, not in `generic_scripts`, skipped.
+ERROR: Table `aura_event_script` has script 9322003 for spell 56512, not in `generic_scripts`, skipped.
+ERROR: Table `aura_event_script` has script 9322004 for spell 56514, not in `generic_scripts`, skipped.
+ERROR: Table `instance_hook_script` has map 532 not in `map_template`, skipped.

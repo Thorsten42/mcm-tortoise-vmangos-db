@@ -1,0 +1,317 @@
+ERROR: Gameobject (Entry: 148500 GoType: 1) have data3=148501 but GO (Entry 148501) have not GAMEOBJECT_TYPE_TRAP (6) type.
+ERROR: Calculated period for transport 20808 doesn't match db value. (371964 vs 350818)
+ERROR: Calculated period for transport 164871 doesn't match db value. (65469 vs 356284)
+ERROR: Calculated period for transport 175080 doesn't match db value. (87804 vs 303463)
+ERROR: Calculated period for transport 176231 doesn't match db value. (130801 vs 329313)
+ERROR: Calculated period for transport 176244 doesn't match db value. (127512 vs 316251)
+ERROR: Calculated period for transport 176310 doesn't match db value. (566763 vs 295579)
+ERROR: Calculated period for transport 176495 doesn't match db value. (129348 vs 333044)
+ERROR: Calculated period for transport 177233 doesn't match db value. (127555 vs 317040)
+ERROR: Invalid gameobject 181056 in transport table.
+ERROR: Table `taxi_path_transitions`: inPath 499 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 500 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 499 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 499 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 487 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 487 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 486 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 485 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 484 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 482 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 481 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 481 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 478 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 478 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 477 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 476 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 474 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 474 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 471 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 470 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 469 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 470 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 467 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 468 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 467 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 467 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 466 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 466 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 466 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 466 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 461 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 460 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 460 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 460 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 446 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 445 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 455 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 454 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 453 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 453 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 452 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 453 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 452 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 451 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 451 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 451 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 450 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 449 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 449 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 449 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 449 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 448 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 448 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 448 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 113 does not exist in inPath 181
+ERROR: Table `taxi_path_transitions`: inPath 447 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 446 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 444 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 443 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 440 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 440 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 437 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 432 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 437 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 429 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 429 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 427 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 424 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 421 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 421 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 420 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 416 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 412 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 413 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 411 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 411 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 410 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 411 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 407 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 407 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 407 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 407 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 404 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 402 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 402 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 402 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 402 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 402 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 401 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 398 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 398 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 390 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 390 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 387 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 384 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 384 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 384 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 382 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 380 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 379 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 379 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 377 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 377 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 376 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 376 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 376 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 374 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 375 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 373 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 373 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 372 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 372 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 369 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 369 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 369 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 369 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 369 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 366 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 367 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 364 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 361 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 361 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 361 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 359
+ERROR: Table `taxi_path_transitions`: outPath 376 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 450 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 38 does not exist in inPath 356
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 38 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 41 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 41 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 41 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 41 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 41 does not exist in inPath 353
+ERROR: Table `taxi_path_transitions`: inNode 23 does not exist in inPath 352
+ERROR: Table `taxi_path_transitions`: outPath 481 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 46 does not exist in inPath 350
+ERROR: Table `taxi_path_transitions`: inNode 23 does not exist in inPath 346
+ERROR: Table `taxi_path_transitions`: outPath 380 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 31 does not exist in inPath 333
+ERROR: Table `taxi_path_transitions`: inNode 31 does not exist in inPath 333
+ERROR: Table `taxi_path_transitions`: inNode 31 does not exist in inPath 333
+ERROR: Table `taxi_path_transitions`: inNode 51 does not exist in inPath 329
+ERROR: Table `taxi_path_transitions`: outPath 374 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 471 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 28 does not exist in inPath 325
+ERROR: Table `taxi_path_transitions`: outPath 458 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 31 does not exist in inPath 323
+ERROR: Table `taxi_path_transitions`: inNode 18 does not exist in inPath 322
+ERROR: Table `taxi_path_transitions`: outPath 441 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 378 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 406 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 362 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 39 does not exist in inPath 320
+ERROR: Table `taxi_path_transitions`: inNode 39 does not exist in inPath 320
+ERROR: Table `taxi_path_transitions`: inNode 37 does not exist in inPath 319
+ERROR: Table `taxi_path_transitions`: outPath 484 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 44 does not exist in inPath 318
+ERROR: Table `taxi_path_transitions`: inNode 45 does not exist in inPath 318
+ERROR: Table `taxi_path_transitions`: outPath 422 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 459 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 459 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 388 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 57 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: inNode 57 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: inNode 55 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: inNode 57 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: inNode 57 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: inNode 57 does not exist in inPath 305
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 368 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 28 does not exist in inPath 291
+ERROR: Table `taxi_path_transitions`: outPath 500 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 367 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 365 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: inNode 48 does not exist in inPath 286
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 500 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: inNode 20 does not exist in inPath 282
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 280
+ERROR: Table `taxi_path_transitions`: outPath 475 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 11 does not exist in inPath 274
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 267
+ERROR: Table `taxi_path_transitions`: inNode 27 does not exist in inPath 267
+ERROR: Table `taxi_path_transitions`: outPath 404 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 30 does not exist in inPath 264
+ERROR: Table `taxi_path_transitions`: inNode 17 does not exist in inPath 262
+ERROR: Table `taxi_path_transitions`: inNode 17 does not exist in inPath 262
+ERROR: Table `taxi_path_transitions`: inNode 22 does not exist in inPath 260
+ERROR: Table `taxi_path_transitions`: inNode 22 does not exist in inPath 260
+ERROR: Table `taxi_path_transitions`: outPath 469 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 469 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 43 does not exist in inPath 244
+ERROR: Table `taxi_path_transitions`: outPath 450 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 471 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 386 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 65 does not exist in inPath 226
+ERROR: Table `taxi_path_transitions`: inNode 78 does not exist in inPath 225
+ERROR: Table `taxi_path_transitions`: inNode 78 does not exist in inPath 225
+ERROR: Table `taxi_path_transitions`: outPath 459 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 458 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 394 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 464 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 477 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 419 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 387 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 38 does not exist in inPath 161
+ERROR: Table `taxi_path_transitions`: inNode 38 does not exist in inPath 161
+ERROR: Table `taxi_path_transitions`: outPath 464 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 66 does not exist in inPath 141
+ERROR: Table `taxi_path_transitions`: outPath 386 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 385 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 380 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 386 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 464 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 386 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 32 does not exist in inPath 50
+ERROR: Table `taxi_path_transitions`: inNode 33 does not exist in inPath 50
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 417 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 25 does not exist in inPath 47
+ERROR: Table `taxi_path_transitions`: inNode 25 does not exist in inPath 47
+ERROR: Table `taxi_path_transitions`: inNode 25 does not exist in inPath 47
+ERROR: Table `taxi_path_transitions`: outPath 462 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 30 does not exist in inPath 44
+ERROR: Table `taxi_path_transitions`: inNode 42 does not exist in inPath 42
+ERROR: Table `taxi_path_transitions`: inNode 47 does not exist in inPath 41
+ERROR: Table `taxi_path_transitions`: outPath 406 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 378 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 362 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 143 does not exist in inPath 39
+ERROR: Table `taxi_path_transitions`: inNode 143 does not exist in inPath 39
+ERROR: Table `taxi_path_transitions`: outPath 406 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 404 does not exist
+ERROR: Table `taxi_path_transitions`: outNode 20 does not exist in outPath 357
+ERROR: Table `taxi_path_transitions`: outPath 404 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 404 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 438 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 428 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 45 does not exist in inPath 13
+ERROR: Table `taxi_path_transitions`: inNode 45 does not exist in inPath 13
+ERROR: Table `taxi_path_transitions`: inNode 45 does not exist in inPath 13
+ERROR: Table `taxi_path_transitions`: inNode 65 does not exist in inPath 12
+ERROR: Table `taxi_path_transitions`: inNode 65 does not exist in inPath 12
+ERROR: Table `taxi_path_transitions`: outPath 361 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 399 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 398 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 499 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 453 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 389 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 391 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 456 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 459 does not exist
+ERROR: Table `taxi_path_transitions`: inNode 21 does not exist in inPath 281
+ERROR: Table `taxi_path_transitions`: inPath 464 does not exist
+ERROR: Table `taxi_path_transitions`: outPath 467 does not exist
+ERROR: Table `taxi_path_transitions`: inPath 453 does not exist
+ERROR: GameEventMgr: [Dragons of Nightmare] variable does not exist! Setting default.

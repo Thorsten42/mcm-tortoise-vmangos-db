@@ -1,0 +1,153 @@
+Gameobject (Entry: 181056 GoType: 15) have data0=436 but TaxiPath (Id: 436) not exist.
+Spell 14983 (prev: 0, first: 14983, rank: 1, req: 0) listed in `spell_chain` has single rank data, so redundant.
+Spell 11119 listed in `spell_proc_event` has exactly same proc flags as in spell.dbc, field value redundant
+Spell 6346 listed in `spell_proc_event` has exactly same proc flags as in spell.dbc, field value redundant
+Table `creature_display_info_addon` have wrong gender 2 for character race 9 female display id 6895
+Table `creature_display_info_addon` have wrong other gender display id 0 for character race 9 female display id 6895
+Table `creature_display_info_addon` have wrong gender 2 for character race 9 male display id 6894
+Table `creature_display_info_addon` have wrong other gender display id 0 for character race 9 male display id 6894
+Table `creature_display_info_addon` expect have data for character race 10 female display id 15475
+Table `creature_display_info_addon` expect have data for character race 10 male display id 15476
+>> Loaded `reputation_reward_rate`, table is empty!
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 854, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 854, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 569, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 189, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 909, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 209, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 209, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 429, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 869, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 249, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 927, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 289, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 309, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 189, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 310, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 329, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 850, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 349, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 369, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 370, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 389, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 469, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 850, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 512, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 409, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 509, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 449, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 450, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 489, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 510, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 511, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 850, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 512, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 569, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 609, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 509, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 429, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 569, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 630, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 631, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 632, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 633, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 635, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 649, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 854, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 789, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 510, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 829, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 849, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 850, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 851, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 851, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 852, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 631, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 911, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 853, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 669, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 670, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 671, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 529, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 751, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 749, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 750, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 610, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 611, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 689, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 729, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 829, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 830, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 769, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 770, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 771, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 772, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 809, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 810, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 889, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 890, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 891, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 892, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 893, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 894, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 895, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 896, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 897, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 898, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 899, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 209, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 910, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 849, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 634, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 289, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 389, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 389, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 909, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 854, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 927, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 910, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 852, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 429, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 853, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 636, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 229, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 913, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 913, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 469, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 869, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 634, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 909, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 310, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 329, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 329, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 329, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 329, skipped.
+Table `game_graveyard_zone` has record for not existing graveyard (WorldSafeLocs.dbc id) 709, skipped.
+Table 'gameobject_loot_template' entry 2597 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 2599 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 2573 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 2594 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 2595 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 2596 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 14733 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 9937 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 753 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 9946 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 9952 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 9943 (gameobject lootid) not exist but used as loot id in DB.
+Table 'gameobject_loot_template' entry 17461 (gameobject lootid) not exist but used as loot id in DB.
+CreatureEventAI:  Creature 14435 has unknown filter (param2 = 4294967295) of the unit hit in event 1443501.
+CreatureEventAI:  Creature 15262 is using percentage event(1526204) with param1 <= param2 (MaxPercent <= MinPercent). Event will never trigger! 
+CreatureEventAI:  Creature 15277 has unknown filter (param2 = 127) of the unit hit in event 1527705.
+CreatureEventAI:  Creature 15277 has unknown filter (param2 = 127) of the unit hit in event 1527706.
+CreatureEventAI:  Creature 15277 has unknown filter (param2 = 127) of the unit hit in event 1527709.
+CreatureEventAI:  Creature 15338 is using percentage event(1533804) with param1 <= param2 (MaxPercent <= MinPercent). Event will never trigger! 
+Table `battleground_template` for id 2 have nonexistent WorldSafeLocs.dbc id 769 in field `AllianceStartLoc`. BG not created.
+Table `battleground_template` for id 1 have nonexistent WorldSafeLocs.dbc id 611 in field `AllianceStartLoc`. BG not created.
+Table `battleground_template` for id 3 have nonexistent WorldSafeLocs.dbc id 890 in field `AllianceStartLoc`. BG not created.
+Table 'reference_loot_template' entry 1 isn't reference id and not referenced from loot, and then useless.

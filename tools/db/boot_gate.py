@@ -70,6 +70,23 @@ def load_allow_list(path: str):
     return rules
 
 
+def classify_lines(lines, rules):
+    """(explained {class: count}, unexplained [line]): a line is explained by the first rule whose regex finds it."""
+    explained: dict = {}
+    unexplained = []
+    for ln in lines:
+        hit = next((r for r in rules if r[0].search(ln)), None)
+        if hit:
+            explained[hit[1]] = explained.get(hit[1], 0) + 1
+        else:
+            unexplained.append(ln)
+    return explained, unexplained
+
+
+STOCK_ALLOW_LIST = Path(__file__).with_name("stock_boot_allowlist.tsv")
+STOCK_WARNING_ALLOW_LIST = Path(__file__).with_name("stock_warning_allowlist.tsv")
+
+
 def read_text(path: Path) -> str:
     try:
         return path.read_text(encoding="utf-8", errors="replace")
@@ -97,6 +114,8 @@ def main() -> int:
                     help="allowed unexplained warning-level DBErrors.log lines (-1 = report only)")
     ap.add_argument("--warning-allow-list", default=str(Path(__file__).with_name("warning_allowlist.tsv")),
                     help="TSV: regex, class, reason; a non-ERROR DBErrors.log line matching a regex is explained")
+    ap.add_argument("--stock", action="store_true",
+                    help="the world is the stock route (vmangos base + rows package): also explain the lines of stock_boot_allowlist.tsv / stock_warning_allowlist.tsv")
     ap.add_argument("--stall", type=int, default=60,
                     help="give up after this many seconds with no console output and no Server.log")
     ap.add_argument("--out", default="", help="markdown report path")
@@ -216,14 +235,9 @@ def main() -> int:
             error_unique.append(ln)
 
     allow = load_allow_list(args.allow_list)
-    explained: dict = {}
-    unexplained = []
-    for ln in errors:
-        hit = next((r for r in allow if r[0].search(ln)), None)
-        if hit:
-            explained[hit[1]] = explained.get(hit[1], 0) + 1
-        else:
-            unexplained.append(ln)
+    if args.stock:
+        allow = allow + load_allow_list(str(STOCK_ALLOW_LIST))
+    explained, unexplained = classify_lines(errors, allow)
     unexplained_unique = list(dict.fromkeys(unexplained))
 
     warn_lines = []
@@ -232,14 +246,9 @@ def main() -> int:
         warn_lines = [ln for ln in read_text(dberr).splitlines()
                       if ln.strip() and not re.search(r"\bERROR\b|\bERROR:", ln)]
     warn_allow = load_allow_list(args.warning_allow_list)
-    warn_explained: dict = {}
-    warn_unexplained = []
-    for ln in warn_lines:
-        hit = next((r for r in warn_allow if r[0].search(ln)), None)
-        if hit:
-            warn_explained[hit[1]] = warn_explained.get(hit[1], 0) + 1
-        else:
-            warn_unexplained.append(ln)
+    if args.stock:
+        warn_allow = warn_allow + load_allow_list(str(STOCK_WARNING_ALLOW_LIST))
+    warn_explained, warn_unexplained = classify_lines(warn_lines, warn_allow)
     warn_unexplained_classes = Counter(re.sub(r"\d+(?:\.\d+)?", "N", re.sub(r"^\d{4}-\d\d-\d\d \d\d:\d\d:\d\d ", "", ln))
                                        for ln in warn_unexplained)
 
