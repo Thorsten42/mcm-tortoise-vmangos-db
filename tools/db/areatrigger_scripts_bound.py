@@ -29,7 +29,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mcm_env  # noqa: E402
-from carry_src import MYSQL  # noqa: E402
+MYSQL = mcm_env.mysql()
 
 def default_roots():
     core = mcm_env.core_dir()

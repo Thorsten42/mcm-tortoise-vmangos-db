@@ -50,7 +50,30 @@ if (-not $MySQL) {
     $MySQL = $cmd.Source
 }
 if (-not (Test-Path -LiteralPath $createSql)) { Write-Error "Error: missing $createSql"; exit 1 }
-if (-not (Test-Path -LiteralPath $baseDir)) { Write-Error "Error: missing base directory $baseDir"; exit 1 }
+if (-not (Get-ChildItem -Path $baseDir -Filter 'vmangos_world_*.sql' -File -ErrorAction SilentlyContinue)) {
+    # The base is not stored in the repository: download the archive named in base.source (or take MCM_BASE_ARCHIVE) and verify it.
+    $srcFile = Join-Path $scriptDir 'base.source'; $manifest = Join-Path $scriptDir 'base.manifest.tsv'
+    if (-not ((Test-Path -LiteralPath $srcFile) -and (Test-Path -LiteralPath $manifest))) { Write-Error "Error: missing base directory $baseDir and no base.source / base.manifest.tsv"; exit 1 }
+    $kv = @{}; Get-Content -LiteralPath $srcFile | ForEach-Object { if ($_ -match '^([a-z_0-9]+)=(.*)$') { $kv[$Matches[1]] = $Matches[2] } }
+    $archive = $env:MCM_BASE_ARCHIVE; $tmp = $null
+    if (-not $archive) {
+        $tmp = [IO.Path]::GetTempFileName(); $archive = $tmp
+        Write-Host "Downloading the vmangos base: $($kv['archive_url'])"
+        try { [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12; Invoke-WebRequest -UseBasicParsing -Uri $kv['archive_url'] -OutFile $archive }
+        catch { Remove-Item -LiteralPath $tmp -Force -ErrorAction SilentlyContinue; Write-Error "Error: download failed: $($kv['archive_url']) (set MCM_BASE_ARCHIVE=<file> for an offline machine)"; exit 1 }
+    }
+    $got = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+    if ($got -ne $kv['archive_sha256'].ToLowerInvariant()) { if ($tmp) { Remove-Item -LiteralPath $tmp -Force }; Write-Error "Error: SHA-256 of the base archive is $got, expected $($kv['archive_sha256'])"; exit 1 }
+    & tar.exe -xzf $archive -C $scriptDir
+    if ($LASTEXITCODE -ne 0) { Write-Error "Error: cannot extract $archive"; exit 1 }
+    if ($tmp) { Remove-Item -LiteralPath $tmp -Force }
+    $bad = 0
+    Import-Csv -LiteralPath $manifest -Delimiter "`t" | ForEach-Object {
+        $f = Join-Path $scriptDir ($_.file -replace '^sql/', '')
+        if ((Get-FileHash -LiteralPath $f -Algorithm SHA256).Hash.ToLowerInvariant() -ne $_.sha256.ToLowerInvariant()) { Write-Host "Error: base file differs from the manifest: $($_.file)"; $bad = 1 }
+    }
+    if ($bad) { exit 1 }
+}
 
 $worldDb = $Prefix
 $charDb = "${Prefix}_characters"

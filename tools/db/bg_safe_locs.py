@@ -18,7 +18,9 @@ Exit 1 when a start point or a fixed graveyard id does not resolve, or resolves 
 import argparse, os, struct, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from carry_src import MYSQL  # noqa: E402
+import mcm_env  # noqa: E402
+
+MYSQL = mcm_env.mysql()
 
 # the core's fixed ids (BattleGroundWS.h, BattleGroundAB.h/.cpp, BattleGroundAV.h/.cpp) by battleground map
 CORE_IDS = {
