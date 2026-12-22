@@ -1,0 +1,10 @@
+Table `creature` has creature (GUID: 2581911) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561537) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561538) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561539) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561542) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561543) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2561544) with non existing creature entry 81030, skipped.
+Table `creature` has creature (GUID: 2582199) with non existing creature entry 81030, skipped.
+Table `battleground_template` for id 4 associated with nonexistent map id 26.
+Table `battleground_template` for id 5 associated with nonexistent map id 27.

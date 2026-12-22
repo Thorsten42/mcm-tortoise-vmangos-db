@@ -1,0 +1,1747 @@
+ERROR: Script registering but script_name arena_master is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_frostbitten_bronze_soldier is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_dragonspawn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_riftguard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_riftweaver is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_whelp is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_timeripper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_infinite_riftlord is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_aqir_add is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_swamp_mob is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_chronar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_harbringer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_epochronos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rotmaw is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mossheart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_antnormi is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_chronormu is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_gerastrasz is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_black_morass is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_velthelaxx_the_defiler is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_fathom_stone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_kharan_mighthammer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_hurley_blackbreath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_gloomrel is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name quartermaster_zigris is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_blackhand_summoner is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_pyroguard_emberseer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_geolier_main_noire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name event_free_pyroguard_emberseer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shadow_flame_script is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_nefarian_warrior_call is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_nefarian_mage_call is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_nefarian_wild_magic is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_engin_suppression is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_mount_collection is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_companion_collection is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_toy_collection is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_crescent_grove is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_skin_change_token is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ecorcefer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_pusillin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_bogpaw_truthsay is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_gowlfang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_halgan_redbrand is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_searistrasz is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_zuluhed_the_whacked is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_dragonmaw_retreat is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_easter_egg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_egg_hunter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name sanctum_wyrm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name erennius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_emerald_sanctum is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_solnius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arena_ambassador is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arena_vendor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_dark_reaver is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name lurking_shadow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_lord_kazzak is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_daisy is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_landing_site is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_car_controller is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_necropolis_relay is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_necropolis_proxy is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_necrotic_shard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_cultist_engineer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ghoul_berserker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_spectral_soldier is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_skeletal_shocktrooper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_skeletal_trooper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_spectral_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_spectral_apparition is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shadow_of_doom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_necropolis is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name naxx_event_rewards_giver is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_nerubian_overseer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_uldum_sentry is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_uldum_portal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_uldum_suppression is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name GO_pedestal_of_uldum is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_avatar_of_pompa is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_molly_winterveil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_tarangos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_blademaster_kargron is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_mallon_the_moontouched is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_grugthok_the_seer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_twilight_watcher_crendus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_the_wandering_knight is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_crusader_larsarius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_kintozo is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_zareth_terrorblade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_jalakar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_explorer_ashbeard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_flameshocker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_horror_pallid_spawn_point is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_faint_necrotic_crystal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_flameshocker_spawn_point is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mercutio is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name concavius_summoner is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_concavius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_hailar_the_frigid is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_frostmane_ritualist is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_celia is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_lord_mortimer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_gilneas_city is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name genn_greymane is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name greymane_knight is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name greymane_noble is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name matrix_punchograph is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mysterious_stranger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_bargul_blackhammer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_engineer_figgles is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_hatereaver_annhilator is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_hateforge_cleric is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_hateforge_taskmaster is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_twilight_fireblade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_karazhan_crypt is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name skeletal_remains is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name trigger_summon_alarus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name necrotic_rune is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name tomb_bat is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name skeletal_remains_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name tomb_bat_event_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name karazhan_crypt_gate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_brood_queen_araxxna is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name skitterweb_egg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_clawlord_howlfang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_grizikil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_moroes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_lower_karazhan_halls is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name phantom_cook is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name shadowbane_alpha is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name haunted_blacksmith is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name phantom_guardsman is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name haunted_stable_tender is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name shattercage_spearman is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name shattercage_magiskull is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name skitterweb_venomfang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name phantom_servant is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name grellkin_shadow_weaver is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name grellkin_primalist is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name grellkin_channeler is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name dark_rider_champion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name dark_rider_apprentice is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_princess_theradras is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name custom_exploration_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_custom_spell is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_farm_grow_activate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_farm_vegetable_growing_stage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_simple_wooden_planter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_greater_moonlight is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_cat_figurine is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_eastern_crystal_pylon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_northern_crystal_pylon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_western_crystal_pylon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_orb_of_command is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_roleplay_event is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_orb_of_draconic_energy is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_jewelcrafter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name ptr_npc_keklord is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name ptr_npc_vendor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lunaclaw_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sayge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name rat_des_profondeurs is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mithril_dragonling is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name glyph_master is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_magtoor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_speaker_ganto is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ganzih is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_rog is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_magus_bromley is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_truthseeker_magellas is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_naxiar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ardaen_evermoon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_harlus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_zuljin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_barthos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_hizzle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_pazzle_brightwrench is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ansirem is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shalgrig is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bloodsail_traitor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_alphus_wordwill is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_gunthers_favor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_scarlet_magician is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_maverick is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_brother_crowley is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_vladeus_interrogation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_stoutfist is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_questions_and_answers is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ilyara_skyvault is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_malanys_cloudpiercer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_shagu_shisha is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_flying_mount is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_gnome_enlargement is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_tauren_shrink is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_norvok is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_kheyna_wormhole is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sunkiss is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_applebough is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_iluria is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_portal_amanialor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_deino is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rov is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_agne_gambler is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_translocation_orb is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_crypt_door is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_whizzbot is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_portal_goldshire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_magistrix_ishalah is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_shadowforge_cage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_malvinah_sunblade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_farstrider_well is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_kathy_wake is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tomb_shadow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_nert_blastentom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_garthok is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_voldana is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_fm_acquisition is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_portal_alahthalas is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_elsharin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_caledra is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mysterious_stranger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ropaw is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name palkeote is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name rented_mount is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_aspirant_shadewalker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lost_farm_sheep is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shivering_moonkin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_frosty is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_save_shark is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_vip_invite is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tinsel is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_misletoe is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_chihkoa is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_scripted_companion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name lil_foot_pet is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name title_masker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mining_enchanter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name dinka_dinker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_campfire_rested is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_brainwashing_device is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_flying_machine is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_stormwind_fountain is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_portable_wormhole is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_survival_tent is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_radio is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_refreshment_portal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_refreshment_table is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_soulwell_portal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_soulwell is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name shop_racechange is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_holy_wings is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_character_rename is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_scaler is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_summer_vestment is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_sword_of_truth is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_hairdye is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_schnapps is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_winter_tree is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_roleplay_effect is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_holystrike_libram is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_supercharged_chronoboon_displacer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_chronoboon_displacer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name item_warlock_soulwell_ritual is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_guard_emote is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_duke_dreadmoore is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name zebrian_the_mad is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_dummy_npc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_quest_reward_swap is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_kafai is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_klannoc_macleod is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sakgoth is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mathias_brightheart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_beacon_of_power is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_anelace_the_clairvoyant is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_frogger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_altar_of_clackora is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_dissipating_spectre is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_resonating_pedestal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tharessa is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_suspicious_goblin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_snow_vendor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_council_translocation_orb is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_magister_translocation_orb is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rommath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rine is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gazzik is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_frig_thunderforge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_the_orb_of_pyforos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_strange_marble_bust is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_councilman_kyleson is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_velinde_starsong is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_velindes_memory is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_great_cat_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arch_druid_dreamwind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_parnabus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_dark_bishop_mordren is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_runestone_of_cenarius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_runestone_of_nordrassil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_buthok_cloudhorn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_grave_of_franklin_blackheart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_itharius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ralathius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_darius_ravenwood is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_mysterious_mailbox is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_aliattans_campfire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_orvan_darkeye is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_loremaster_taerlon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_master_chemist_volterwhite is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_prospector_gehn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_reserve_pump_lever is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_alpha_channel_valve is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_greta_longpike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_dolvan_bracewind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_ebonlocke is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_commander_starwind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_brolthan_ironglade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_deckmaster_darkhollow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_baron_telraz is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_winter_veil_storytailer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_nibu is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gelweg_darkbrow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bixxle_screwfuse is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_bounty_board is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_magus_halister is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_leeza_fraxtoggle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tazzo_gearfire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_wazlon_headiron is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_pumpworker_zalwan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gizzix_grimegurgle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_kagoro is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_forgotten_keeper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_gong_of_corthan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_maloran_oakbranch is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_faldan_moonshatter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_harlek_vaultshield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_grumnir_battlebeard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_falgran_hastil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_colonel_breen is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_harmonization_crystal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_resonation_crystal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gowlfang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_war_crier_darnakk is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mally_o_flor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_q_controlling_sailors is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_nazz_firecracker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_khan_shaka is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_khan_jehn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_segwar_ironback is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gryan_stoutmantle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_broter_neals is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bert_mano is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_private_q_shields_owner is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_abandoned_murloc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sellick_voss is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sunchaser is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ancient_spirit_wolf is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ekka is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_voljin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_seer_mazek is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lashog is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_karfang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_young_blackrock_worg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_darkseer_geshtol is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_farad_wrightsow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_franklin_hamar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_maltimor_gartside is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_orvak_sternrock is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_chaser is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_watcher_mahar_ba is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_engineer_wigglestip is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sergeant_burnside is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_koli_steamheart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_harker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_wallace_cross is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_jabbey is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_niremius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_grayson is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mournful_apparition_atack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name GO_lyvdia_dawnbird is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sovatir is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_fazgel_mechaflame is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_vildo_onetusk is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ironpatch is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_nribbi is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bombay is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ancestor_of_humility is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ancestor_of_virtue is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ancestor_of_wisdom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sage_palerunner is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tholdan_mountainheart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_moo_rune is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_inunquaq is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_magus_ariden_dusktower is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_korgan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_colonel_hardinus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_yhargosh is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_katokar_bladewind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_pierce_shackleton is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_duke_nargelas is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_seer_bolukk is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_crukzogg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_ashan_stone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_way_stone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_iselus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name magically_sealed_door is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lorthiras is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lapidis is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_fearoth is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_insomni is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_daela_evermoon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_old_greypaw is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_blazno is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_thirael_ghost is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_thirael is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_garfield_sparkblast is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_morgan_the_storm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_keg_of_rum is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_blast_powder_keg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_ironhoof is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_blackeye is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_saltbeard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_marty_moonshine is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_chef_jenkel is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_samuel_boran is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_karl_boran is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arnold_boran is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_torble_and_kex is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_grain_sacks is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_wendo_wobblefizz is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bessy is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name the_cow_king is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name analyzor_53 is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name skeleton_thalo is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name highborne_wraith is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name runed_thalassian_tablet is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_carlos_matos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_horde_defender is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_feral_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_compact_harvest_reaper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shop_refund is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_minion_of_omen is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_incindis is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_incendic_egg is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_incindis_quaking_stomp is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_sorcerer_thane_thaurissan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_image_of_sorcerer_thane is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_twin_golem is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_faerlina_rp is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_void_zone_destination is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_loatheb_corrupted_mind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mutating_injection is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_sapphiron_ice_block is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_onyxia_fireball is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name broodcommander_axelus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_axelus_searing_chains is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_henry_stern is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_lady_faltheress is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tomb_creature is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name razorfen_defender is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_obsidian_destroyer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_abbendis is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_citadel_inquisitor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_citadel_valiant is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_citadel_footman is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_citadel_interrogator is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_chaplain_and_sister is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_citadel_anti_exploit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_darkcaller_rayn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_fallen_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_voidzone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_killzone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_ardaeus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sun is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_invar_onearm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arellas_fireleaf is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_holia_sunshield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_ferren_marcus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_yana_bloodspear is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_orman_stromgarde is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_fellari_swiftarrow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_dorgar_stoenbrow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_valea_twinblades is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_harthal_truesight is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_admiral_barean_westwind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_scarlet_citadel is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_bloodmage_thalnos is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_scorn is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_darkmaster_gandling is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_lord_blackwood is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_reshift is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_healing_touch is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_berserk is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_shapeshift_root_snare_removal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_open_wounds is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_starfire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_idol_of_equilibrium is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_aessinas_bloom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_thorns_explosion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_balance_of_all_things is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_carnage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_eclipse is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_frenzied_regeneration is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_efflorescence is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_rip is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_moonclaw is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_berserk_form_swap is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_tree_of_life_aura is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_preservation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_glyph_of_the_moon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_primal_fury is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_druid_cenarion_blessing is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_stinging_nettle_fire_trap is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_trap is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_lacerate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_bestial_wrath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_kill_command is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_kill_command_damage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_strike_together_damage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_experimental_ammunition_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_coordinated_assault is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_volley is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_experimental_ammunition is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_lock_and_load is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_aimed_shot is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_piercing_shots is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_improved_mend_pet is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_swift_aspects is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_improved_primal_aspects is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_alone_against_the_world is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_hunter_eyes_of_the_beast is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_persistent_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_oracle_healing_bonus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_greater_heal_t3 is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_corrupted_healing is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_vial_of_potent_venoms is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_bonus_healing is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_wolfshead_helm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_endless_bond is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_endless_bond_target is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_whispers_of_aln is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_cacophony_of_knowledge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_trifang_shredders is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_will_of_the_chieftain is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_pysans_wrath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_wild_thrash is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_dreamwalker_healing_touch is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_healing_touch_refund is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_dreamwalker_rejuvenation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_dreamwalker_regrowth is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_holy_power is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_earthshatterer_t3 is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_earthshatterer_t3_aura is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_totemic_power is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_lesser_healing_wave_relic is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_ten_storms_lightning_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_mana_surge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_unrelenting_strikes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_purging_flames is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_opportunistic_strike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_wild_regeneration is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_impending_doom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_elunes_candle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_first_aid is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_gnomish_death_ray is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_gnomish_death_ray_periodic is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_net_o_matic is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_test_fetid_skull is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_goblin_bomb_dispenser is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_gadgetzan_transporter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_everlook_transporter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_melodious_rapture is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_self_target_learn_spell is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_war_mode is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_sunnyglade_spider is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_linkens_boomerang is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_scorpid_surprise is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_brittle_armor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_mercurial_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_brittle_armor_remove_stack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_mercurial_shield_remove_stack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_cannon_fire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_jubling_cooldown is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_aq40_battle_tank is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_alterac_shredder is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rockwing_gargoyle is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_jewel_of_wild_magics is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_loop_of_infused_renewal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_sayges_dark_fortune is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_moonwhisper_bundle_of_beads is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_magic_absorption is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_master_of_elements is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_mana_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_combustion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_resonance_cascade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_arcane_instability is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_improved_blizzard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_icicles is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_icicles_root is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_flash_freeze is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_clear_resist_state is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_arcane_rupture is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_evocation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_arcane_rupture_buff is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_arcane_power is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_arcane_meditation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_brilliance_aura is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_amplify_dampen_magic is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_amplify_dampen_magic_aura is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mage_magic_attunement is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_invulnerability_forbearance is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_judgement_of_command is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_judgement_of_the_crusader is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_holy_strike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_mending_light is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_crusader_strike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_judgement is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_conviction_seals is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_sanctified_command is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_eye_for_an_eye is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_improved_lay_on_hands is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_seal_of_righteousness is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_blessed_strikes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_vengeance is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_righteous_defense is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_judgement_of_light_wisdom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_flash_of_light is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_seal_of_fury_proc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_illumination is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_consecration is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_daybreak_heal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_daybreak_proc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_repentance_passive is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_repent is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_improved_devotion_aura is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_paladin_shield_specialization is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_chastise is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_inspiration is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_book_of_prayer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_vampiric_embrace is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_touch_of_weakness_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_pain_spike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_shadow_mend is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_enlighten is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_enlighten_link is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_shadowguard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_blessed_recovery is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_lightwell is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_priest_elunes_grace is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_champion_buff is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_proclaim_champion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_surprise_attack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_noxious_assault is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_mark_for_death is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_blackjack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_preparation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_deadly_throw_poison is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_exploit_vulnerability is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_honor_among_thieves is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_clean_escape is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_blade_flurry is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_improved_ambush is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_setup is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_rupture is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_cloaked_in_shadows is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_shadow_of_death is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rogue_improved_sap_vanish is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_thunderhead is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_rockbiter_proc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_flametongue_proc is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_molten_blast is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_lightning_strike_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_stormhowl_trigger_elemental_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_lightning_strike_nature_damage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_totemic_slam is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_hex is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_water_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_earth_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_improved_fire_totems is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_stoneskin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_improved_water_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_calming_winds is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_stormstrike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_thundercall is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_healing_way is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_lightning_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_call_of_earth is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_undertow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_tidal_surge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_elemental_focus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_elemental_weapons is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_earthen_bulwark is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_frostbrand_attack is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_lightning_speed is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_earthquake is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_feral_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_ghost_wolf_speed is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_calming_river is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_shaman_totemic_recall is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_spirit_armor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_special_split_weapon_damage is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_crustaceous_claws is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_special_summon_at_target is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_harrowing_nets is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_winterax_ritual_suicide is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_battleground_banner_open is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_decoy_place_loot is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_forbidden_capital_restriction is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_av_tied_up is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_superconducting_magnet is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_baxxil_dummy is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_spell_momentum_passive is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_wisdom_of_the_makaru is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_frostfire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_snowball_knockback is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_cast_in_combat is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_burning_blood_visual is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_dust_of_disappearance is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_inactive_tracker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_vampirism is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_freezing_cold_passive is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_mechanical_companion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_lunar_lantern is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_travelers_boat is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_travelers_tent is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_simple_wooden_planter is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_portable_wormhole is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_picnic_basket is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_toy_train_set is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_summon_utility_object is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_guild_house_teleport is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_city_protector_teleport is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_ritual_table is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_teleport_to_gm_island is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_toggle_gm_invisibility is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_teresas_copper_coin is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_spitelash_shrine_offering is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_display_debug is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_gm_flight_mode is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_jukebox is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_illusion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_jukebox_music is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_green_glow is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_hallowed_wand is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_trick is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_magic_wings is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_item_trick_or_treat is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_glyph_of_the_beastkeeper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_turtle_taming_quest_credit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_wsg_flag is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_av_ryson_eye is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_fire_shield is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_curse_of_agony is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_malediction_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_malediction_curse is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_drain_soul is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_drain_life is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_hellfire is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_enslave_demon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_enslave_demon_break_early is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_soothing_kiss is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_dark_harvest is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_death_coil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_soul_entrapment is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_rapid_deterioration is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_unleashed_potential is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_unleashed_potential_effect is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_felstone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_funnels is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_pyroclasm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_shadow_vulnerability is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_cheat_death is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_consequences is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_soul_siphon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_curse_of_doom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_summon_felguard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_summon_doomguard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_demon_gate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_warlock_demon_gate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_ritual_of_doom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warlock_power_overwhelming is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_shield_specialization is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_execute_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_execute is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_warriors_wrath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_deep_wounds is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_last_stand is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_unbridled_wrath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_master_strike is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_master_strike_polearm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_revenge is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_flurry is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_blood_drinker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_defensive_tactics is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_warrior_retaliation is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_adrift_strikes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_arctiras is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_aszosh_grimflame is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_black_bride is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_nazorna is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_thamgrarr is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_damian_the_ripper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_volkan_cruelblade is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_stormwind_vault is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name stormwind_vault_rat_trap is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_chieftain_stormsong is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_dagar_the_glutton is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_deathlord_tidebane is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_duke_balor_iv is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_eldermaw_the_primordial is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_lady_drazare is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_librarian_theodorus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_oronok_torn_heart is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_subjugator_halthas_shadecrest is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name instance_stormwrought_ruins is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_stormwrought_secret_door is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_atiesh is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_horsemen_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_Aurius is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_atalai_light is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sv_herald is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sv_human_leader is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sv_orc_leader is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sv_trash_mobs is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lore_keeper_of_norgannon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name event_awaken_stone_keeper is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name event_awaken_archaedas is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_anomalus is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_unstable_magic_zone is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_echo_of_medivh is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_keeper_gnarlmoon is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_kruul is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rift_portal is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_ley_line_disturbance is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_lunar_shift is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_flock_of_ravens is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_restore_creature_to_life is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_kruul_call_from_twisting_nether is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_rift_feedback is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_overflowing_hatred is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name spell_form_rift_elemental is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_evolving_ectoplasm is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_disciple_of_naralex is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_bonespeaker_narlgom is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_champion_rotag is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_chieftain_shalk_blackwind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_windhorn_storm_guardian is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tyrande is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_alunasha is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_bolvar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_sacred_water is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_muglash is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_naga_brazier is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mobs_spitelashes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_loramus_thalipedes is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_servant is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tharnariun_treetender is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_serpent_statue is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_caravan_vendor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_den_commander is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_den_recruit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_ello_ebonlocke is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tabetha is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_balos_jacken is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_darrowshire_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npcs_riverbreeze_and_silversky is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_niby_the_almighty is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_gregan_brewspewer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_thromrar_darkflame is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_blacksmithing_specialisations is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tinker_mekkatorque is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name boss_magni_bronzebeard is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_saean is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_great_bear_spirit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_elder_starstrider is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_skorn_whitecloud is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_duke_sherwood is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shenthul is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_corporal_keeshan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_dorius_stonetender is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_highlord_demitrian is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_prince_thunderaan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_boss_vam is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_arcanist_nozzlespring is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_captain_blackanvil is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_hivezora_abomination is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_janela_stouthammer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name trigger_field_duty_alliance is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_hiveregal_hunterkiller is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_krug_skullsplit is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_merok_longstride is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_orgrimmar_legion_grunt is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_shadow_priestess_shai is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_astor_hadren is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lady_katrana_prestor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lord_gregor_lescovar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tyrion_spybot is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_tyrion is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_master_wood is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_molthor is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_heart_of_hakkar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_servant_of_the_hand is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_aquementas is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_slickwick_control_panel is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_mist is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_sethir is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_treshala_fallowbrook is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_taskmaster_fizzule is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_polly is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_regthar_deathgate is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_kolkar_invader is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_axe_thrower is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_warlord_kromzar is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_razormane_stalker is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_jorn_skyseer is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_bubbling_fissure is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_cairne_bloodhoof is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_saern_priderunner is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_mausoleum_door is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_mausoleum_trigger is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npcs_dithers_and_arbington is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_lorax is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_rivern_frostwind is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_witch_doctor_mauari is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name npc_brazier is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_table_madness is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_spawn_of_marli is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_zealot_lorkhan is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name mob_zealot_zath is not assigned in database. Script will not be used.
+ERROR: Script registering but script_name go_pile_dechets is not assigned in database. Script will not be used.
+ERROR: custom_merchant: row 910200001 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200002 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200003 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200004 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200005 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200006 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200007 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200008 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200009 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200010 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200011 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200012 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200013 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200014 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200015 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200016 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200017 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200018 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200019 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200020 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200021 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200022 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200023 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200024 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200025 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200026 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200027 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200028 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200029 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200030 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200031 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200032 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200033 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200034 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200035 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200036 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200037 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200038 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200039 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200040 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200041 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200042 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200043 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200044 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200045 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200046 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200047 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200048 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200049 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200050 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200051 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200052 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200053 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200054 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200055 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200056 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200057 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200058 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200059 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200060 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200061 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200062 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200063 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200064 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200065 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200066 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200067 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200068 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200069 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200070 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200071 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200072 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200073 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200074 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200075 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200076 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200077 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200078 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200079 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200080 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200081 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200082 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200083 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200084 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200085 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200086 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200087 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200088 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200089 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200090 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200091 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200092 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200093 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200094 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200095 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200096 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200097 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200098 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200099 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200100 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200101 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200102 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200103 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200104 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200105 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200106 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200107 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200108 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200109 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200110 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200111 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200112 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200113 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200114 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200115 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200116 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200117 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200118 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200119 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200120 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200121 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200122 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200123 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200124 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200125 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200126 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200127 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200128 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200129 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200130 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200131 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200132 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200133 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200134 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200135 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200136 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200137 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200138 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200139 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200140 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200141 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200142 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200143 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200144 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200145 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200146 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200147 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200148 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200149 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200150 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200151 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200152 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200153 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200154 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200155 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200156 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200157 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200158 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200159 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200160 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200161 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200162 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200163 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200164 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200165 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200166 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200167 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200168 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200169 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200170 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200171 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200172 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200173 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200174 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200175 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200176 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200177 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200178 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200179 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200180 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200181 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200182 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200183 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200184 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200185 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200186 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200187 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200188 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200189 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200190 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200191 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200192 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200193 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200194 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200195 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200196 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200197 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200198 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200199 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200200 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200201 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200202 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200203 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200204 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200205 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200206 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200207 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200208 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200209 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200210 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200211 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200212 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200213 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200214 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200215 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200216 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200217 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200218 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200219 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200220 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200221 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200222 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200223 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200224 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200225 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200226 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200227 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200228 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200229 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200230 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910200231 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210001 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210002 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210003 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210004 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210005 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210006 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210007 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210008 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210009 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210010 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210011 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210012 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210013 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210014 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210015 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210016 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210017 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210018 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210019 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210020 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210021 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210022 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210023 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210024 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210025 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210026 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210027 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210028 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210029 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210030 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210031 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210032 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210033 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210034 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210035 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210036 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210037 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210038 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210039 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210040 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210041 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210042 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210043 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210044 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210045 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210046 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210047 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210048 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210049 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210050 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210051 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210052 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210053 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210054 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210055 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210056 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210057 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210058 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210059 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210060 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210061 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210062 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210063 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210064 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210065 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210066 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210067 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210068 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210069 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210070 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210071 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210072 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210073 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210074 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210075 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210076 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210077 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210078 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210079 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210080 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210081 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210082 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210083 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210084 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210085 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210086 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210087 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210088 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210089 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210090 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210091 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210092 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210093 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210094 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210095 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210096 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210097 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210098 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210099 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210100 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210101 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210102 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210103 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210104 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210105 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210106 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210107 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210108 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210109 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210110 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210111 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210112 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210113 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210114 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210115 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210116 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210117 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210118 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210119 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210120 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210121 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210122 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210123 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210124 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210125 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210126 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210127 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210128 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210129 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210130 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210131 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210132 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210133 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210134 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210135 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210136 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210137 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210138 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210139 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210140 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210141 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210142 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210143 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210144 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210145 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210146 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210147 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210148 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210149 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210150 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210151 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210152 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210153 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210154 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210155 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210156 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210157 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210158 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210159 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210160 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210161 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210162 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210163 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210164 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210165 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210166 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210167 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210168 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210169 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210170 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210171 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210172 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210173 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210174 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210175 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210176 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210177 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210178 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210179 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210180 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210181 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210182 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210183 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210184 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210185 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210186 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210187 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210188 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210189 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210190 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210191 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210192 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210193 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210194 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210195 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210196 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210197 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210198 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210199 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210200 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210201 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210202 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210203 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210204 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210205 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210206 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210207 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210208 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210209 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210210 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210211 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210212 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210213 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210214 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210215 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210216 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210217 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210218 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210219 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210220 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210221 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210222 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210223 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210224 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210225 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210226 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210227 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210228 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210229 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210230 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210231 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210232 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210233 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210234 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210235 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210236 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210237 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210238 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210239 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210240 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210241 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210242 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210243 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210244 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210245 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210246 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210247 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210248 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910210249 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240001 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240002 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240003 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240004 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240005 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240006 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240007 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240008 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240009 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240010 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240011 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240012 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240013 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240014 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240015 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240016 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240017 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240018 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240019 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240020 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240021 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240022 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240023 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240024 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240025 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240026 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240027 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240028 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240029 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240030 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240031 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240032 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240033 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240034 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240035 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240036 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240037 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240038 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240039 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240040 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240041 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910240042 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250001 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250002 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250003 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250004 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250005 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250006 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250007 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250008 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250009 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250010 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250011 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250012 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250013 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250014 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250015 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250016 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250017 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250018 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250019 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250020 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250021 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250022 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250023 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250024 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250025 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250026 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250027 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250028 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250029 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250030 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250031 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250032 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250033 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250034 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250035 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250036 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250037 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250038 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250039 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250040 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250041 ignored (bad entry, item, count or duplicate id).
+ERROR: custom_merchant: row 910250042 ignored (bad entry, item, count or duplicate id).
+ERROR: instance_data_slot: row (map 35, slot 0, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 35, slot 1, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 35, slot 2, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 35, slot 3, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 35, slot 4, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 35, slot 5, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 45, slot 0, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 45, slot 1, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 45, slot 2, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 45, slot 3, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 0, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 1, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 2, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 3, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 4, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 532, slot 5, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 800, slot 0, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 800, slot 1, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 807, slot 1, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 807, slot 10, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 807, slot 11, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 807, slot 8, flags 3) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 807, slot 9, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 818, slot 4, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 818, slot 5, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 818, slot 6, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 818, slot 7, flags 4) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 818, slot 8, flags 1) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: instance_data_slot: row (map 822, slot 0, flags 0) is no dungeon or raid, past slot 63 or has unknown flags (known: 0x1F).
+ERROR: mod-shop: shop item 1 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 2 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 3 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 4 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 5 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 6 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 7 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 8 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 9 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 10 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 11 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 12 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 13 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 14 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 15 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 17 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 18 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 20 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 21 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 22 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 23 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 24 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 25 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 26 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 27 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 28 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 29 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 30 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 31 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 32 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 33 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 34 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 35 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 36 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 37 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 38 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 39 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 40 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 41 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 42 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 43 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 44 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 45 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 46 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 47 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 48 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 49 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 50 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 51 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 52 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 56 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 57 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 58 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 59 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 61 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 62 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 63 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 64 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 65 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 66 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 67 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 68 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 69 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 70 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 71 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 86 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 87 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 88 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 89 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 90 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 94 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 95 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 96 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 97 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 101 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 102 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 103 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 104 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 105 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 106 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 107 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 108 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 109 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 110 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 125 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 127 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 128 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 130 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 132 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 141 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 142 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 143 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 145 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 146 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 147 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 148 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 149 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 151 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 162 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 165 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 181 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 182 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 183 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 184 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 185 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 186 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 187 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 188 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 189 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 190 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 225 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 226 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 227 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 228 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 229 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 230 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 231 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 232 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 233 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 234 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 235 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 236 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 246 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 247 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 248 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 249 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 251 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 252 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 253 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 254 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 255 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 256 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 257 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 258 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 259 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 260 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 261 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 262 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 263 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 264 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 265 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 266 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 267 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 268 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 269 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 270 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 271 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 272 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 273 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 274 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 275 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 276 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 277 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 278 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 291 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 292 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 293 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 294 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 295 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 296 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 297 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 298 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 299 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 300 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 301 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 302 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 303 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 304 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 305 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 306 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 307 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 308 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 309 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 310 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 311 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 312 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 313 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 401 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 402 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 405 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 406 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 407 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 408 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 409 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 411 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 412 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 413 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 415 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 416 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 417 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 419 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 420 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 421 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 422 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 423 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 424 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 425 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 426 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 427 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 428 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 429 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 430 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 431 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 433 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 434 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 435 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 436 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 437 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 438 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 439 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 440 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 441 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 442 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 443 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 444 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 445 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 446 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 447 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 448 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 449 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 450 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 451 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 452 skipped (no price, unknown category or item).
+ERROR: mod-shop: shop item 453 skipped (no price, unknown category or item).
