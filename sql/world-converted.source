@@ -1,6 +1,0 @@
-# The converted world dump is a release asset, not stored in this repository.
-asset_name=world-converted.sql.gz
-asset_url=https://github.com/kalistoking/mcm-tortoise-vmangos-db/releases/download/data-1/world-converted.sql.gz
-asset_sha256=4d50dbc9325954ab1617f2873c6dc555b4d9396e6b3d68b491e1100f51943cc4
-asset_size=36167735
-# next to it: world-converted.sha256 and world-converted.manifest.json (tables, rows, producer commits, gate results)

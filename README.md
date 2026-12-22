@@ -1,12 +1,12 @@
 # mcm-tortoise-vmangos-db
 
 New data for vmangos: the rows package and the overlays that the MCM core (`mcm-tortoise-vmangos-core`, a fork of vmangos/core) loads, the
-check tools that go with them, and the pointers to the vmangos base database and to the converted world. The repository holds no raw
+check tools that go with them, and the pointer to the vmangos base database. The repository holds no raw
 Tortoise data and no conversion tools. It is a new project (not a fork); licence and origin: `LICENSE`, `NOTICE`.
 
 ## Used by the installer
 
-This repository is consumed by the installer of the core (`tools/testlab_pipeline/`; see "Quick install" in the core README and its `AGENTS.md`). The installer downloads and checks the vmangos base (`sql/base.source`) and the converted world dump (`sql/world-converted.source`), applies the rows package and the overlays, and runs the gates in `tools/db/`. Check this repository out next to the core (`<root>/core`, `<root>/db`); nothing here is run by hand except `tools/db/package_lint.py` before proposing a change. See also `REVIEW.md`.
+This repository is consumed by the installer of the core (`tools/testlab_pipeline/`; see "Quick install" in the core README and its `AGENTS.md`). The installer downloads and checks the vmangos base (`sql/base.source`), applies the rows package, and runs the gates in `tools/db/`. Check this repository out next to the core (`<root>/core`, `<root>/db`); nothing here is run by hand except `tools/db/package_lint.py` before proposing a change. See also `REVIEW.md`.
 
 ## What is here
 
@@ -23,12 +23,9 @@ This repository is consumed by the installer of the core (`tools/testlab_pipelin
   gates, condition and package lint, safe-locations check, dead-row and boot-warning classes).
 - `docs/` - the boot error and warning classes and the allow-lists that the boot gate uses.
 
-## The converted world
+## No built world is published
 
-The complete converted world (the vmangos world database with the Tortoise-derived rows applied) is published as a release asset of this
-repository, `world-converted.sql.gz`, with `world-converted.sha256` and `world-converted.manifest.json`. The core installer
-(`database.world.source = dump`, the default) downloads it, checks the SHA-256 and imports it. `database.world.source = stock` installs the
-plain vmangos world and applies the rows package.
+Nothing assembled is published: a clean server is built from the vmangos base (`sql/base.source`) plus the rows package, by the core installer's default route (`database.world.source = stock`). A converted world dump of your own can be loaded with `database.world.source = dump` and `database.world.dump.file`.
 
 ## Setup of the base databases
 

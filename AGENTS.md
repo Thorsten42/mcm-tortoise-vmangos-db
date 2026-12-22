@@ -6,7 +6,7 @@ For AI coding agents.
 
 The data half of the MCM test environment: new data for vmangos. It holds the rows package (`sql/rows_package`: creature and instance
 scripts as database rows), the overlays (`sql/overlay`), the setup scripts and migrations (`sql/`), a pointer to the vmangos base
-database (`sql/base.source`) and the checkers (`tools/db`, tested by `tests/`). The converted world is a release asset, not a file here.
+database (`sql/base.source`) and the checkers (`tools/db`, tested by `tests/`). No built or converted world is published or stored here.
 
 ## Installing
 

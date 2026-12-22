@@ -4,7 +4,7 @@
 The data half of a VMaNGOS-based server project (MCM): creature and instance scripts stored as database rows instead of C++, loaded by the core's `mod-tortoise-db-scripts`. This repository holds only the finished data and the gates that check it. The vmangos base database is not stored here; it is a pinned, checksummed download.
 
 ## Install a clean server
-Everything is driven from the core repository: read its `AGENTS.md` and `REVIEW.md` and run `make_config.py`, then `Install-Testlab.ps1` (Windows) or `setup-testlab.sh` (Linux). Check this repository out next to the core checkout. Default route: the installer downloads the converted world dump (release asset) and verifies its SHA-256, then applies `sql/rows_package`, `sql/overlay` and `sql/easter_egg` and runs the gates. Alternative: `world.source = stock` builds from the vmangos base plus the rows package.
+Everything is driven from the core repository: read its `AGENTS.md` and `REVIEW.md` and run `make_config.py`, then `Install-Testlab.ps1` (Windows) or `setup-testlab.sh` (Linux). Check this repository out next to the core checkout. Default route (`world.source = stock`): the installer builds the world from the vmangos base plus `sql/rows_package` and runs the gates. No built or converted world is published.
 
 ## What to look at
 - `sql/rows_package/` - the rows layer (numbered files, `MD5SUMS` checked by the apply tools).
