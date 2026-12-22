@@ -1,6 +1,7 @@
 id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	cpp_number
 100	16	-	-	-	-	read, not a script id
 314	3	-	-	-	-	read, not a script id
+1356	1	-	1451101,1451102,1451103,1451104,1451105,1451106,1451107,1451108,1451109,1451110	generic_scripts:1451101	-	read, not a script id
 2521	28	-	-	-	-	read, not a script id
 2755	7	-	-	-	-	read, not a script id
 4340	4	-	-	-	-	read, not a script id
@@ -123,6 +124,7 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 12209	1	-	-	-	-	read, not a script id
 12210	1	-	-	-	-	read, not a script id
 12938	2	-	-	-	-	read, not a script id
+12940	3	-	66413	generic_scripts:66413	-	read, not a script id
 14435	6	-	-	quest_end_scripts:7786	-	read, not a script id
 14469	22	-	-	-	-	no
 14508	9	-	-	creature_ai_scripts:1134702,creature_ai_scripts:1134802,creature_ai_scripts:1450902	-	no
@@ -167,9 +169,11 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 60401	2	-	-	creature_movement_scripts:142102	-	no
 63101	2	-	-	-	-	no
 63102	2	-	-	-	-	no
+66410	3	-	66413	generic_scripts:66413,quest_start_scripts:6641	-	read, not a script id
 66411	9	-	-	-	-	read, not a script id
 66412	8	-	-	-	-	read, not a script id
 66413	6	-	-	-	-	read, not a script id
+66414	11	-	66413	generic_scripts:66413	-	read, not a script id
 70501	1	-	-	-	-	no
 70502	1	-	-	-	-	no
 93801	17	-	-	quest_start_scripts:938	-	no
@@ -212,6 +216,8 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 151920	1	-	-	-	-	no
 175266	2	-	-	-	-	no
 175267	1	-	-	-	-	read, not a script id
+175270	8	-	48841,48842	generic_scripts:48841,generic_scripts:48842	-	read, not a script id
+175705	2	-	48841,48842	generic_scripts:48841,generic_scripts:48842	-	read, not a script id
 180327	22	-	-	gameobject_scripts:21608,gameobject_scripts:21609,gameobject_scripts:21610,gameobject_scripts:28704	-	no
 180328	1	-	-	gameobject_scripts:21608,gameobject_scripts:21609,gameobject_scripts:21610	-	no
 211201	1	-	-	creature_movement_scripts:211201	-	no
@@ -292,25 +298,12 @@ id	rows	our_live_callers	our_dead_parents	vm_world_callers	raw_tortoise_callers	
 591701	1	-	-	-	-	no
 591702	1	-	-	-	-	no
 619001	5	-	-	-	-	no
-621201	2	-	-	-	-	no
 690902	1	-	-	-	-	no
 716704	3	-	-	-	-	no
 716801	1	-	-	-	-	no
 723301	1	-	-	-	-	no
 723304	1	-	-	-	-	no
-780001	1	-	-	-	-	no
 780401	2	-	-	-	-	no
-785001	4	-	-	-	-	no
-785002	9	-	785001	-	-	no
-785003	4	-	785001	-	-	no
-785004	3	-	-	-	-	no
-799801	2	-	-	-	-	no
-799802	2	-	-	-	-	no
-799803	4	-	-	-	-	no
-799804	2	-	-	-	-	no
-799805	8	-	-	-	-	no
-799806	1	-	799801,799802,799803,799804	-	-	no
-799807	14	-	-	-	-	no
 838301	1	-	-	-	-	no
 838302	1	-	-	-	-	no
 838303	1	-	-	-	-	no

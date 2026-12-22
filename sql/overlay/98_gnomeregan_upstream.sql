@@ -1381,8 +1381,8 @@ INSERT INTO `creature_ai_scripts` (`id`, `delay`, `priority`, `command`, `datalo
 (639204, 0, 0,  1,     1, 1, 6, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Holdout Medic - Emote OneShotTalk or OneShotQuestion'),
 (639205, 0, 0, 28,     8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Holdout Medic - Kneel');
 CREATE TABLE IF NOT EXISTS `mcm_dead_generic_scripts` AS SELECT CAST('' AS CHAR(48)) AS `mcm_rule`, t.* FROM `generic_scripts` t WHERE 0;
-INSERT INTO `mcm_dead_generic_scripts` SELECT 'gnomeregan_orphaned_generic_scripts', t.* FROM `generic_scripts` t WHERE t.`id` IN (799849, 901340, 901341, 901370, 901371, 901378, 901379, 901380, 901390, 901391, 901393, 901394, 901395);
-DELETE t FROM `generic_scripts` t WHERE t.`id` IN (799849, 901340, 901341, 901370, 901371, 901378, 901379, 901380, 901390, 901391, 901393, 901394, 901395);
+INSERT INTO `mcm_dead_generic_scripts` SELECT 'gnomeregan_orphaned_generic_scripts', t.* FROM `generic_scripts` t WHERE t.`id` IN (799849, 901340, 901341, 901370, 901371, 901372, 901373, 901374, 901375, 901376, 901377, 901378, 901379, 901380, 901390, 901391, 901392, 901393, 901394, 901395);
+DELETE t FROM `generic_scripts` t WHERE t.`id` IN (799849, 901340, 901341, 901370, 901371, 901372, 901373, 901374, 901375, 901376, 901377, 901378, 901379, 901380, 901390, 901391, 901392, 901393, 901394, 901395);
 INSERT INTO `mcm_layers` VALUES ('gnomeregan_upstream_20261204135142');
 END IF;
 END$$
