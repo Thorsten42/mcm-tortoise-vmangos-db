@@ -149,3 +149,7 @@ and the two script lines naming condition 10036002 (Deadmines cannon; its operan
 condition exactly as it skips the dependent scripts).
 With the conditions rules (slice 3), the generic-orphan move and the core collector (a rebuild with core bfb40e7b8), the expected unexplained count of a rerun is 0;
 the --max-warnings default is set from that measurement.
+
+## Measured result (2026-12-22)
+
+Fresh installs of core 1fe2e978c with this database (718d955): selection `all` 0 unexplained errors and 0 unexplained warnings; selection `rows` ERROR 195/0 unexplained and warnings 1538/0 unexplained; selection `both` (35/35 modules) 0 unexplained. The installers now pass `--max-warnings` from `gates.boot_max_warnings` (default 0), so a boot with an unexplained warning fails the gate. Last classes closed on the way: generic script 175268 moved with its orphaned parent 175270 (895628b), the rows-only script_waypoint lines (7 escort NPCs without escort AI in rows) allow-listed with their reason, the rows-only battleground_template lines gone with mod-world-safe-locs in the rows selection.
