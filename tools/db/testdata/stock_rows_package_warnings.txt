@@ -1,0 +1,1037 @@
+BroadcastText (Id: 818085) in table `broadcast_text` has SoundId 60603 but sound does not exist.
+BroadcastText (Id: 818086) in table `broadcast_text` has SoundId 60621 but sound does not exist.
+BroadcastText (Id: 6249701) in table `broadcast_text` has SoundId 60516 but sound does not exist.
+BroadcastText (Id: 6249804) in table `broadcast_text` has SoundId 60517 but sound does not exist.
+BroadcastText (Id: 6249805) in table `broadcast_text` has SoundId 60519 but sound does not exist.
+BroadcastText (Id: 6249806) in table `broadcast_text` has SoundId 60518 but sound does not exist.
+Item (Entry: 51356) has wrong (not existing) spell in spellid_1 (58052)
+Creature (Entry: 59976) is using display_id1 (18668), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59999) is using display_id1 (20496), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 60426) is using display_id2 (21512), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 60737) is using display_id1 (18833), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 61192) is using display_id1 (20492), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 61222) is using display_id1 (19136), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 61946) is using display_id1 (20806), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62498) is using display_id1 (18808), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62671) is using display_id1 (21152), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62672) is using display_id1 (20708), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62673) is using display_id1 (20689), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62692) is using display_id1 (21145), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62693) is using display_id1 (21146), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62694) is using display_id1 (21147), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62695) is using display_id1 (21148), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62696) is using display_id1 (21149), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62702) is using display_id1 (21145), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62703) is using display_id1 (21146), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62704) is using display_id1 (21148), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 62705) is using display_id1 (21149), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 63202) is using display_id1 (18892), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 65117) is using display_id1 (18079), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 65118) is using display_id1 (18038), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 65119) is using display_id1 (18080), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 65130) has nonexistent faction template (1689)
+Creature (Entry: 65130) is using display_id1 (16083), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 65132) is using display_id1 (21533), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 81041) is using display_id1 (18544), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 81048) is using display_id1 (18495), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 81265) is using display_id1 (18045), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 91001) is using display_id1 (18495), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 91782) is using display_id1 (18575), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 2000000) is using display_id1 (18683), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 2000002) is using display_id1 (18676), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 2000004) is using display_id1 (18678), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59967) is using display_id1 (21111), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59968) is using display_id1 (21113), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59970) is using display_id1 (21114), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59971) is using display_id1 (21112), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59981) is using display_id1 (20805), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59997) is using display_id1 (21109), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 59998) is using display_id1 (21110), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 60738) is using display_id1 (18236), but creature_display_info_addon data is missing for this id.
+Creature (Entry: 91928) is using display_id1 (18135), but creature_display_info_addon data is missing for this id.
+Quest 80411 has `RewItemId1` = 81288 but item with entry 81288 does not exist, quest will not reward this item.
+Quest 80411 has PrevQuestId 80410, but no such quest
+Quest 60060 has `SrcItemId` = 51709 but item with entry 51709 does not exist, quest can't be done.
+Quest 60060 has `ReqItemId1` = 51706 but item with entry 51706 does not exist, quest can't be done.
+Quest 60060 has `ReqItemId2` = 51707 but item with entry 51707 does not exist, quest can't be done.
+Quest 60060 has `ReqItemId3` = 51708 but item with entry 51708 does not exist, quest can't be done.
+Quest 60060 has `ReqItemId4` = 51716 but item with entry 51716 does not exist, quest can't be done.
+Quest 60060 has `RewItemId1` = 51705 but item with entry 51705 does not exist, quest will not reward this item.
+Quest 60060 has `RewItemId2` = 51719 but item with entry 51719 does not exist, quest will not reward this item.
+Quest 60060 has `RewSpell` = 46063 but spell 46063 does not exist, spell removed as display reward.
+Quest 40799 has PrevQuestId 40798, but no such quest
+Quest 60041 has `ReqItemId1` = 51325 but item with entry 51325 does not exist, quest can't be done.
+Quest 60041 has `RewItemId1` = 51330 but item with entry 51330 does not exist, quest will not reward this item.
+Quest 60041 has `RewItemId2` = 51332 but item with entry 51332 does not exist, quest will not reward this item.
+Quest 20001 has PrevQuestId 20000, but no such quest
+Quest 40114 has PrevQuestId 40113, but no such quest
+Quest 40372 has `SrcItemId` = 83012 but item with entry 83012 does not exist, quest can't be done.
+Quest 40372 has `ReqItemId1` = 83012 but item with entry 83012 does not exist, quest can't be done.
+Quest 40372 has `RewItemId1` = 83016 but item with entry 83016 does not exist, quest will not reward this item.
+Quest 40826 has PrevQuestId 40825, but no such quest
+Quest 3580 has PrevQuestId 3579, but no such quest
+Quest 50311 has `RewItemId1` = 51004 but item with entry 51004 does not exist, quest will not reward this item.
+Quest 41703 has `ReqItemId1` = 41763 but item with entry 41763 does not exist, quest can't be done.
+Quest 41703 has `ReqItemId2` = 41764 but item with entry 41764 does not exist, quest can't be done.
+Quest 41703 has `ReqItemId3` = 41765 but item with entry 41765 does not exist, quest can't be done.
+Quest 41703 has `ReqItemId4` = 41766 but item with entry 41766 does not exist, quest can't be done.
+Quest 41703 has `ReqSourceId1` = 41763 but item with entry 41763 does not exist, quest can't be done.
+Quest 41703 has `ReqSourceId2` = 41764 but item with entry 41764 does not exist, quest can't be done.
+Quest 41703 has `ReqSourceId3` = 41765 but item with entry 41765 does not exist, quest can't be done.
+Quest 41703 has `ReqSourceId4` = 41766 but item with entry 41766 does not exist, quest can't be done.
+Quest 41703 has `RewChoiceItemId2` = 58072 but item with entry 58072 does not exist, quest will not reward this item.
+Quest 41703 has `RewChoiceItemId1` = 58071 but item with entry 58071 does not exist, quest will not reward this item.
+Quest 41803 has PrevQuestId 41802, but no such quest
+Quest 41668 has `ReqItemId1` = 41736 but item with entry 41736 does not exist, quest can't be done.
+Quest 41668 has `ReqItemId2` = 41737 but item with entry 41737 does not exist, quest can't be done.
+Quest 41668 has `ReqItemId3` = 41738 but item with entry 41738 does not exist, quest can't be done.
+Quest 41668 has `ReqSourceId1` = 41737 but item with entry 41737 does not exist, quest can't be done.
+Quest 41668 has `ReqSourceId2` = 41738 but item with entry 41738 does not exist, quest can't be done.
+Quest 41668 has NextQuestId 41669, but no such quest
+Quest 41637 has `RewItemId1` = 58014 but item with entry 58014 does not exist, quest will not reward this item.
+Quest 41915 has `RewRepFaction1` = 10 but raw faction (faction.dbc) 10 does not exist, quest will not reward reputation for this faction.
+Quest 41915 has PrevQuestId 41914, but no such quest
+Quest 50310 has `RewItemId1` = 50522 but item with entry 50522 does not exist, quest will not reward this item.
+Quest 50310 has `RewItemId2` = 51002 but item with entry 51002 does not exist, quest will not reward this item.
+Quest 41911 has `ReqItemId1` = 42133 but item with entry 42133 does not exist, quest can't be done.
+Quest 41911 has `ReqSourceId1` = 42133 but item with entry 42133 does not exist, quest can't be done.
+Quest 41911 has `RewRepFaction1` = 10 but raw faction (faction.dbc) 10 does not exist, quest will not reward reputation for this faction.
+Quest 41911 has PrevQuestId 41910, but no such quest
+Quest 42085 has `RewChoiceItemId3` = 42393 but item with entry 42393 does not exist, quest will not reward this item.
+Quest 42085 has `RewChoiceItemId2` = 42392 but item with entry 42392 does not exist, quest will not reward this item.
+Quest 42085 has `RewChoiceItemId1` = 42391 but item with entry 42391 does not exist, quest will not reward this item.
+Quest 42085 has PrevQuestId 42084, but no such quest
+Quest 41762 has `SrcItemId` = 41859 but item with entry 41859 does not exist, quest can't be done.
+Quest 41762 has `ReqCreatureOrGOId1` = -2020225 but gameobject 2020225 does not exist, quest can't be done.
+Quest 41762 has `ReqCreatureOrGOId2` = -2020226 but gameobject 2020226 does not exist, quest can't be done.
+Quest 41762 has `ReqCreatureOrGOId3` = -2020227 but gameobject 2020227 does not exist, quest can't be done.
+Quest 41762 has `ReqCreatureOrGOId4` = -2020228 but gameobject 2020228 does not exist, quest can't be done.
+Quest 41684 has `ReqItemId1` = 41747 but item with entry 41747 does not exist, quest can't be done.
+Quest 41684 has `ReqSourceId1` = 41747 but item with entry 41747 does not exist, quest can't be done.
+Quest 40375 has `SrcItemId` = 83014 but item with entry 83014 does not exist, quest can't be done.
+Quest 40375 has `ReqItemId1` = 83014 but item with entry 83014 does not exist, quest can't be done.
+Quest 40375 has `RewItemId1` = 83018 but item with entry 83018 does not exist, quest will not reward this item.
+Quest 50313 has `RewItemId1` = 51005 but item with entry 51005 does not exist, quest will not reward this item.
+Quest 39983 has `ReqItemId1` = 40002 but item with entry 40002 does not exist, quest can't be done.
+Quest 39983 has `ReqSourceId1` = 40002 but item with entry 40002 does not exist, quest can't be done.
+Quest 39983 has PrevQuestId 39982, but no such quest
+Quest 50312 has `RewItemId1` = 50523 but item with entry 50523 does not exist, quest will not reward this item.
+Quest 50312 has `RewItemId2` = 51003 but item with entry 51003 does not exist, quest will not reward this item.
+Quest 50316 has `RewItemId1` = 51009 but item with entry 51009 does not exist, quest will not reward this item.
+Quest 20002 has `ReqItemId2` = 82001 but item with entry 82001 does not exist, quest can't be done.
+Quest 20002 has `ReqSourceId1` = 82001 but item with entry 82001 does not exist, quest can't be done.
+Quest 40106 has PrevQuestId 40105, but no such quest
+Quest 40371 has `ReqItemId1` = 83016 but item with entry 83016 does not exist, quest can't be done.
+Quest 40371 has `ReqItemId2` = 83017 but item with entry 83017 does not exist, quest can't be done.
+Quest 40371 has `ReqItemId3` = 83018 but item with entry 83018 does not exist, quest can't be done.
+Quest 40371 has `ReqItemId4` = 83019 but item with entry 83019 does not exist, quest can't be done.
+Quest 40371 has `ReqSourceId1` = 83016 but item with entry 83016 does not exist, quest can't be done.
+Quest 40371 has `ReqSourceId2` = 83017 but item with entry 83017 does not exist, quest can't be done.
+Quest 40371 has `ReqSourceId3` = 83018 but item with entry 83018 does not exist, quest can't be done.
+Quest 40371 has `ReqSourceId4` = 83019 but item with entry 83019 does not exist, quest can't be done.
+Quest 40371 has `RewItemId1` = 65018 but item with entry 65018 does not exist, quest will not reward this item.
+Quest 40371 has PrevQuestId 80256, but no such quest
+Quest 40373 has `SrcItemId` = 83013 but item with entry 83013 does not exist, quest can't be done.
+Quest 40373 has `ReqItemId1` = 83013 but item with entry 83013 does not exist, quest can't be done.
+Quest 40373 has `RewItemId1` = 83017 but item with entry 83017 does not exist, quest will not reward this item.
+Quest 40374 has `SrcItemId` = 83015 but item with entry 83015 does not exist, quest can't be done.
+Quest 40374 has `ReqItemId1` = 83015 but item with entry 83015 does not exist, quest can't be done.
+Quest 40374 has `RewItemId1` = 83019 but item with entry 83019 does not exist, quest will not reward this item.
+Quest 40377 has `ReqItemId1` = 60148 but item with entry 60148 does not exist, quest can't be done.
+Quest 40377 has `ReqSourceId1` = 60148 but item with entry 60148 does not exist, quest can't be done.
+Quest 40377 has PrevQuestId 40376, but no such quest
+Quest 40382 has PrevQuestId 40381, but no such quest
+Quest 40660 has `RewRepFaction1` = 1011 but raw faction (faction.dbc) 1011 does not exist, quest will not reward reputation for this faction.
+Quest 40961 has PrevQuestId 40960, but no such quest
+Quest 41074 has `ReqItemId1` = 61763 but item with entry 61763 does not exist, quest can't be done.
+Quest 41074 has `ReqSourceId1` = 61763 but item with entry 61763 does not exist, quest can't be done.
+Quest 41074 has `RewItemId1` = 61765 but item with entry 61765 does not exist, quest will not reward this item.
+Quest 41074 has PrevQuestId 41073, but no such quest
+Quest 41243 has `SrcItemId` = 41197 but item with entry 41197 does not exist, quest can't be done.
+Quest 41243 has `ReqItemId1` = 41197 but item with entry 41197 does not exist, quest can't be done.
+Quest 41243 has `RewChoiceItemId2` = 41183 but item with entry 41183 does not exist, quest will not reward this item.
+Quest 41243 has `RewChoiceItemId1` = 41182 but item with entry 41182 does not exist, quest will not reward this item.
+Quest 41243 has PrevQuestId 41242, but no such quest
+Quest 41320 has `RewRepFaction1` = 10 but raw faction (faction.dbc) 10 does not exist, quest will not reward reputation for this faction.
+Quest 41320 has PrevQuestId 40033, but no such quest
+Quest 41326 has `RewChoiceItemId4` = 55481 but item with entry 55481 does not exist, quest will not reward this item.
+Quest 41326 has `RewChoiceItemId3` = 55480 but item with entry 55480 does not exist, quest will not reward this item.
+Quest 41326 has `RewChoiceItemId2` = 55479 but item with entry 55479 does not exist, quest will not reward this item.
+Quest 41326 has `RewChoiceItemId1` = 55478 but item with entry 55478 does not exist, quest will not reward this item.
+Quest 41326 has `RewRepFaction1` = 10 but raw faction (faction.dbc) 10 does not exist, quest will not reward reputation for this faction.
+Quest 41326 has PrevQuestId 41325, but no such quest
+Quest 41636 has `ReqItemId1` = 41606 but item with entry 41606 does not exist, quest can't be done.
+Quest 41636 has `ReqSourceId1` = 41606 but item with entry 41606 does not exist, quest can't be done.
+Quest 41642 has `ReqItemId1` = 41687 but item with entry 41687 does not exist, quest can't be done.
+Quest 41642 has `ReqSourceId1` = 41687 but item with entry 41687 does not exist, quest can't be done.
+Quest 41648 has `ReqItemId1` = 41693 but item with entry 41693 does not exist, quest can't be done.
+Quest 41648 has `ReqItemId2` = 41694 but item with entry 41694 does not exist, quest can't be done.
+Quest 41648 has `ReqItemId3` = 41695 but item with entry 41695 does not exist, quest can't be done.
+Quest 41648 has `ReqSourceId1` = 41693 but item with entry 41693 does not exist, quest can't be done.
+Quest 41648 has `ReqSourceId2` = 41694 but item with entry 41694 does not exist, quest can't be done.
+Quest 41648 has `ReqSourceId3` = 41695 but item with entry 41695 does not exist, quest can't be done.
+Quest 41648 has PrevQuestId 41647, but no such quest
+Quest 41667 has `ReqItemId1` = 41735 but item with entry 41735 does not exist, quest can't be done.
+Quest 41667 has `ReqSourceId1` = 41735 but item with entry 41735 does not exist, quest can't be done.
+Quest 41667 has `RewItemId1` = 58026 but item with entry 58026 does not exist, quest will not reward this item.
+Quest 41677 has `RewChoiceItemId2` = 58032 but item with entry 58032 does not exist, quest will not reward this item.
+Quest 41677 has `RewChoiceItemId1` = 58031 but item with entry 58031 does not exist, quest will not reward this item.
+Quest 41694 has `ReqItemId1` = 41754 but item with entry 41754 does not exist, quest can't be done.
+Quest 41694 has `ReqSourceId1` = 41754 but item with entry 41754 does not exist, quest can't be done.
+Quest 41694 has `RewChoiceItemId2` = 58063 but item with entry 58063 does not exist, quest will not reward this item.
+Quest 41694 has `RewChoiceItemId1` = 58062 but item with entry 58062 does not exist, quest will not reward this item.
+Quest 41694 has PrevQuestId 41693, but no such quest
+Quest 41698 has PrevQuestId 41695, but no such quest
+Quest 41698 has NextQuestId 41699, but no such quest
+Quest 41709 has `ReqItemId1` = 41773 but item with entry 41773 does not exist, quest can't be done.
+Quest 41709 has `ReqSourceId1` = 41773 but item with entry 41773 does not exist, quest can't be done.
+Quest 41709 has `RewRepFaction1` = 1011 but raw faction (faction.dbc) 1011 does not exist, quest will not reward reputation for this faction.
+Quest 41711 has `RewChoiceItemId2` = 58078 but item with entry 58078 does not exist, quest will not reward this item.
+Quest 41711 has `RewChoiceItemId1` = 58077 but item with entry 58077 does not exist, quest will not reward this item.
+Quest 41711 has `RewItemId1` = 58079 but item with entry 58079 does not exist, quest will not reward this item.
+Quest 41711 has `RewRepFaction1` = 1011 but raw faction (faction.dbc) 1011 does not exist, quest will not reward reputation for this faction.
+Quest 41711 has PrevQuestId 41710, but no such quest
+Quest 41742 has `SrcItemId` = 41812 but item with entry 41812 does not exist, quest can't be done.
+Quest 41742 has `RewChoiceItemId4` = 41818 but item with entry 41818 does not exist, quest will not reward this item.
+Quest 41742 has `RewChoiceItemId3` = 41817 but item with entry 41817 does not exist, quest will not reward this item.
+Quest 41742 has `RewChoiceItemId2` = 41816 but item with entry 41816 does not exist, quest will not reward this item.
+Quest 41742 has `RewChoiceItemId1` = 41815 but item with entry 41815 does not exist, quest will not reward this item.
+Quest 41742 has PrevQuestId 41741, but no such quest
+Quest 41764 has `ReqCreatureOrGOId1` = -2020225 but gameobject 2020225 does not exist, quest can't be done.
+Quest 41764 has `ReqCreatureOrGOId2` = -2020226 but gameobject 2020226 does not exist, quest can't be done.
+Quest 41764 has `ReqCreatureOrGOId3` = -2020227 but gameobject 2020227 does not exist, quest can't be done.
+Quest 41764 has `ReqCreatureOrGOId4` = -2020228 but gameobject 2020228 does not exist, quest can't be done.
+Quest 41764 has `RewItemId1` = 58167 but item with entry 58167 does not exist, quest will not reward this item.
+Quest 41764 has `RewRepFaction1` = 1001 but raw faction (faction.dbc) 1001 does not exist, quest will not reward reputation for this faction.
+Quest 41768 has `SrcItemId` = 36669 but item with entry 36669 does not exist, quest can't be done.
+Quest 41768 has `ReqItemId1` = 41864 but item with entry 41864 does not exist, quest can't be done.
+Quest 41768 has `ReqItemId2` = 41865 but item with entry 41865 does not exist, quest can't be done.
+Quest 41768 has `ReqItemId3` = 41866 but item with entry 41866 does not exist, quest can't be done.
+Quest 41768 has `ReqSourceId1` = 41864 but item with entry 41864 does not exist, quest can't be done.
+Quest 41768 has `ReqSourceId2` = 41865 but item with entry 41865 does not exist, quest can't be done.
+Quest 41768 has `ReqSourceId3` = 41866 but item with entry 41866 does not exist, quest can't be done.
+Quest 41768 has `RewChoiceItemId2` = 58019 but item with entry 58019 does not exist, quest will not reward this item.
+Quest 41768 has `RewChoiceItemId1` = 58018 but item with entry 58018 does not exist, quest will not reward this item.
+Quest 41912 has `RewRepFaction1` = 10 but raw faction (faction.dbc) 10 does not exist, quest will not reward reputation for this faction.
+Quest 42073 has PrevQuestId 42072, but no such quest
+Quest 60061 has `SrcItemId` = 51709 but item with entry 51709 does not exist, quest can't be done.
+Quest 60061 has `ReqItemId1` = 51706 but item with entry 51706 does not exist, quest can't be done.
+Quest 60061 has `ReqItemId2` = 51707 but item with entry 51707 does not exist, quest can't be done.
+Quest 60061 has `ReqItemId3` = 51708 but item with entry 51708 does not exist, quest can't be done.
+Quest 60061 has `ReqItemId4` = 51716 but item with entry 51716 does not exist, quest can't be done.
+Quest 60061 has `RewItemId1` = 51705 but item with entry 51705 does not exist, quest will not reward this item.
+Quest 60061 has `RewItemId2` = 51719 but item with entry 51719 does not exist, quest will not reward this item.
+Quest 60061 has `RewSpell` = 46063 but spell 46063 does not exist, spell removed as display reward.
+Quest 80702 has PrevQuestId 80701, but no such quest
+(Not)Active event condition (entry 18987, type 12) requires existing event id (163), skipped
+ObjectMgr::LoadConditions: invalid condition_entry 18987, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 349013, type 50) uses non-existent GameObject guid 1371690
+ObjectMgr::LoadConditions: invalid condition_entry 349013, skip
+ObjectMgr::LoadConditions: invalid condition_entry 450070, skip
+NPC Entry condition (entry 469423, type 16) has invalid non-existent NPC entry 0
+ObjectMgr::LoadConditions: invalid condition_entry 469423, skip
+NPC Entry condition (entry 469424, type 16) has invalid non-existent NPC entry 0
+ObjectMgr::LoadConditions: invalid condition_entry 469424, skip
+CONDITION _AND or _OR (entry 469448, type -2) has value3 469423 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 469448, skip
+CONDITION _AND or _OR (entry 469454, type -2) has value4 469448 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 469454, skip
+CONDITION _AND or _OR (entry 469456, type -2) has value2 469454 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 469456, skip
+CONDITION _AND or _OR (entry 469457, type -2) has value2 469456 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 469457, skip
+CONDITION _AND or _OR (entry 469460, type -1) has value1 469457 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 469460, skip
+ObjectMgr::LoadConditions: invalid condition_entry 800007, skip
+CONDITION _AND or _OR (entry 800008, type -1) has value2 800007 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 800008, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800011, type 50) uses non-existent GameObject guid 4013143
+ObjectMgr::LoadConditions: invalid condition_entry 800011, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800012, type 50) uses non-existent GameObject guid 4013144
+ObjectMgr::LoadConditions: invalid condition_entry 800012, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800013, type 50) uses non-existent GameObject guid 4013145
+ObjectMgr::LoadConditions: invalid condition_entry 800013, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800014, type 50) uses non-existent GameObject guid 4013147
+ObjectMgr::LoadConditions: invalid condition_entry 800014, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800015, type 50) uses non-existent GameObject guid 4013148
+ObjectMgr::LoadConditions: invalid condition_entry 800015, skip
+CONDITION_OBJECT_FIT_CONDITION (entry 800016, type 50) uses non-existent GameObject guid 4013149
+ObjectMgr::LoadConditions: invalid condition_entry 800016, skip
+CONDITION _AND or _OR (entry 800020, type -1) has value1 800011 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 800020, skip
+CONDITION _AND or _OR (entry 800021, type -1) has value1 800014 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 800021, skip
+CONDITION _AND or _OR (entry 800024, type -1) has value2 800020 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 800024, skip
+ObjectMgr::LoadConditions: invalid condition_entry 802001, skip
+CONDITION _AND or _OR (entry 802002, type -1) has value2 802001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 802002, skip
+ObjectMgr::LoadConditions: invalid condition_entry 822001, skip
+CONDITION_AURA_STACKS (entry 8140155, type 85) has value1 = 51109, which is not an existing spell, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 8140155, skip
+ObjectMgr::LoadConditions: invalid condition_entry 9322001, skip
+CONDITION _AND or _OR (entry 9322007, type -1) has value1 9322001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9322007, skip
+CONDITION _AND or _OR (entry 9322008, type -1) has value1 9322001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9322008, skip
+CONDITION _AND or _OR (entry 9322009, type -1) has value1 9322001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9322009, skip
+CONDITION _AND or _OR (entry 9322010, type -1) has value1 9322001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9322010, skip
+CONDITION _AND or _OR (entry 9322011, type -1) has value1 9322001 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9322011, skip
+NPC Entry condition (entry 9420002, type 16) has invalid non-existent NPC entry 0
+ObjectMgr::LoadConditions: invalid condition_entry 9420002, skip
+CONDITION _AND or _OR (entry 9420011, type -1) has value1 9420002 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 9420011, skip
+(Not)Active event condition (entry 11000072, type 12) requires existing event id (156), skipped
+ObjectMgr::LoadConditions: invalid condition_entry 11000072, skip
+CONDITION _AND or _OR (entry 11000076, type -1) has value1 11000072 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 11000076, skip
+CONDITION _AND or _OR (entry 11000077, type -1) has value1 11000072 without proper condition, skipped
+ObjectMgr::LoadConditions: invalid condition_entry 11000077, skip
+(Not)Active event condition (entry 11000078, type 12) requires existing event id (158), skipped
+ObjectMgr::LoadConditions: invalid condition_entry 11000078, skip
+Table 'creature_loot_template' entry 80935 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 50673 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000205 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 91928 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000094 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 60742 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 60425 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000143 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000127 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 61222 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000214 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000214 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000177 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000197 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000198 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 60737 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000221 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000221 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000221 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000239 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000239 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000239 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 61206 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000243 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000243 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000239 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 61212 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 61946 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 62498 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 62671 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 62673 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000385 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000128 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000417 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 2000092 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 50112 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 59981 (creature entry) not exist but used as loot id in DB.
+Table 'creature_loot_template' entry 62664 (creature entry) not exist but used as loot id in DB.
+Table `gossip_scripts` has datalong = 5503071 in SCRIPT_COMMAND_TERMINATE_CONDITION for script id 5503002, but this condition_id does not exist.
+Table `gossip_scripts` contain unused script, id 61773.
+Table `gossip_scripts` contain unused script, id 760401.
+Table `gossip_scripts` contain unused script, id 760701.
+Table `gossip_scripts` contain unused script, id 799800.
+Table `gossip_scripts` contain unused script, id 5500122.
+Table `gossip_scripts` contain unused script, id 5500123.
+Table `gossip_scripts` contain unused script, id 5500602.
+Table `gossip_scripts` contain unused script, id 5500860.
+Table `gossip_scripts` contain unused script, id 5501812.
+Table `gossip_scripts` contain unused script, id 5503002.
+Table `quest_start_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 6403
+Table `quest_start_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 6403
+Table `quest_start_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 6403
+Table `quest_start_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 6403
+Table `quest_start_scripts` has quest (ID: 42085) in SCRIPT_COMMAND_QUEST_EXPLORED in `datalong` for script id 42085, but quest not have flag QUEST_SPECIAL_FLAG_EXPLORATION_OR_EVENT in quest flags. Script command or quest flags wrong. Quest modified to require objective.
+Table `quest_start_scripts` has script (Id: 995) not referenced from anywhere
+Table `quest_start_scripts` has script (Id: 6403) not referenced from anywhere
+Table `quest_start_scripts` has script (Id: 40107) not referenced from anywhere
+Table `quest_end_scripts` has script (Id: 252) not referenced from anywhere
+Table `quest_end_scripts` has script (Id: 8315) not referenced from anywhere
+Table `quest_end_scripts` has script (Id: 8743) not referenced from anywhere
+Table `spell_scripts` has unsupported spell (Id: 9439) without SPELL_EFFECT_SCRIPT_EFFECT (77) spell effect
+Table `spell_scripts` has unsupported spell (Id: 14250) without SPELL_EFFECT_SCRIPT_EFFECT (77) spell effect
+Table `spell_scripts` has unsupported spell (Id: 23424) without SPELL_EFFECT_SCRIPT_EFFECT (77) spell effect
+Table `spell_scripts` has not existing spell (Id: 51086) as script id
+Table `spell_scripts` has not existing spell (Id: 51185) as script id
+Table `spell_scripts` has not existing spell (Id: 51199) as script id
+Table `gameobject_scripts` has invalid gameobject (GUID: 1371690) in SCRIPT_COMMAND_DESPAWN_GAMEOBJECT for script id 1371690
+Table `gameobject_scripts` has not existing gameobject (GUID: 1371690) as script id
+Table `generic_scripts` has invalid gameobject (GUID: 1371690) in SCRIPT_COMMAND_RESPAWN_GAMEOBJECT for script id 1371620
+Table `generic_scripts` has condition = 349013 for script id 1371620, but this condition entry does not exist.
+Table `generic_scripts` has condition = 349013 for script id 1371620, but this condition entry does not exist.
+Table `generic_scripts` has condition = 349013 for script id 1371621, but this condition entry does not exist.
+Table `generic_scripts` has quest (ID: 8945) in SCRIPT_COMMAND_QUEST_EXPLORED in `datalong` for script id 3291017, but quest not have flag QUEST_SPECIAL_FLAG_EXPLORATION_OR_EVENT in quest flags. Script command or quest flags wrong. Quest modified to require objective.
+Table `generic_scripts` has condition = 469460 for script id 4690254, but this condition entry does not exist.
+Table `generic_scripts` has invalid gameobject (GUID: 5100090) in SCRIPT_COMMAND_RESPAWN_GAMEOBJECT for script id 5100013
+Table `generic_scripts` has datalong2 = 1609 in SCRIPT_COMMAND_SET_FACTION for script id 5500706, but this faction does not exist.
+Table `generic_scripts` has datalong2 = 1610 in SCRIPT_COMMAND_SET_FACTION for script id 5500706, but this faction does not exist.
+Table `generic_scripts` has datalong2 = 1609 in SCRIPT_COMMAND_SET_FACTION for script id 5500707, but this faction does not exist.
+Table `generic_scripts` has datalong2 = 1610 in SCRIPT_COMMAND_SET_FACTION for script id 5500707, but this faction does not exist.
+Table `generic_scripts` has datalong2 = 1609 in SCRIPT_COMMAND_SET_FACTION for script id 5500708, but this faction does not exist.
+Table `generic_scripts` has datalong2 = 1610 in SCRIPT_COMMAND_SET_FACTION for script id 5500708, but this faction does not exist.
+Table `generic_scripts` has condition = 9322007 for script id 9322001, but this condition entry does not exist.
+Table `generic_scripts` has condition = 9322008 for script id 9322002, but this condition entry does not exist.
+Table `generic_scripts` has condition = 9322009 for script id 9322003, but this condition entry does not exist.
+Table `generic_scripts` has condition = 9322010 for script id 9322004, but this condition entry does not exist.
+Table `generic_scripts` has script (Id: 21001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 51210) not referenced from anywhere
+Table `generic_scripts` has script (Id: 51211) not referenced from anywhere
+Table `generic_scripts` has script (Id: 55003) not referenced from anywhere
+Table `generic_scripts` has script (Id: 55004) not referenced from anywhere
+Table `generic_scripts` has script (Id: 57100) not referenced from anywhere
+Table `generic_scripts` has script (Id: 60114) not referenced from anywhere
+Table `generic_scripts` has script (Id: 60115) not referenced from anywhere
+Table `generic_scripts` has script (Id: 114982) not referenced from anywhere
+Table `generic_scripts` has script (Id: 114983) not referenced from anywhere
+Table `generic_scripts` has script (Id: 243513) not referenced from anywhere
+Table `generic_scripts` has script (Id: 243514) not referenced from anywhere
+Table `generic_scripts` has script (Id: 243515) not referenced from anywhere
+Table `generic_scripts` has script (Id: 243516) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367850) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367851) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367854) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367856) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367857) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367860) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367862) not referenced from anywhere
+Table `generic_scripts` has script (Id: 367865) not referenced from anywhere
+Table `generic_scripts` has script (Id: 450820) not referenced from anywhere
+Table `generic_scripts` has script (Id: 450821) not referenced from anywhere
+Table `generic_scripts` has script (Id: 799849) not referenced from anywhere
+Table `generic_scripts` has script (Id: 851630) not referenced from anywhere
+Table `generic_scripts` has script (Id: 851631) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901340) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901341) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901379) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901390) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901391) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901393) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901394) not referenced from anywhere
+Table `generic_scripts` has script (Id: 901395) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018110) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018141) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018142) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018143) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018144) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018500) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1018506) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090039) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090040) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090041) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090042) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090043) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090044) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1090045) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1150010) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1167702) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1353303) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1371623) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1371624) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1400030) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1400031) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1636301) not referenced from anywhere
+Table `generic_scripts` has script (Id: 1728001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490201) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490202) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490203) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490204) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490220) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490221) not referenced from anywhere
+Table `generic_scripts` has script (Id: 2490224) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3057021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3100201) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310015) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310016) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310017) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310018) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310032) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310052) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310053) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310054) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310074) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310098) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3310099) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3490014) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3490060) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3568012) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3600102) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3600103) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3600105) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610002) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610003) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610004) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610005) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610006) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610007) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610008) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610009) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610010) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610011) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610012) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610013) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610014) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610015) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610016) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610017) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610018) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610019) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610020) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610022) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610023) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610024) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610025) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610026) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610027) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610028) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3610029) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3800011) not referenced from anywhere
+Table `generic_scripts` has script (Id: 3800021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4000011) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4000021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4000040) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4000045) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4139601) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4139602) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4276050) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500041) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500042) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500043) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500045) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4500061) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600022) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600023) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600024) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600025) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600031) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4600040) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4800052) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4800053) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4800101) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4900033) not referenced from anywhere
+Table `generic_scripts` has script (Id: 4900034) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5100021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5100041) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5100042) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5320101) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5391014) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5400021) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500071) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500079) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500135) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500136) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500236) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500237) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500238) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500239) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500240) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500241) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500242) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500243) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500310) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500311) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500312) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500333) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500360) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500432) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500433) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500434) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500435) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500436) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500501) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500503) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500505) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500507) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500509) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500513) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500514) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500518) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500519) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500601) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500603) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500610) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500611) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500612) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500613) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500614) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500615) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500616) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500617) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500618) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500621) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500622) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500701) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500721) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500722) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500723) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500731) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500732) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500733) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500746) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500747) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500748) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500749) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500755) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500761) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500762) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500801) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500835) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500836) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500951) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5500960) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501004) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501006) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501008) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501011) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501024) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501033) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501034) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501035) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501036) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501037) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501038) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501045) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501142) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501143) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501147) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501227) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501242) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501243) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501250) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501297) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501594) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501713) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501936) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501937) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501939) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501940) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501945) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501946) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501947) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501948) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501949) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5501963) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502331) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502332) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502333) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502334) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502335) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502336) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502337) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502338) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502339) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502340) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502341) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502342) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502343) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502344) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502345) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502346) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502347) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502348) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502349) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502451) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502601) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502602) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502603) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502604) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502611) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502612) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502613) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502614) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502615) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502616) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502781) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502782) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502783) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502784) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502785) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502801) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502924) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502925) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502926) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502927) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5502928) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503490) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503491) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503492) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503614) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503615) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503616) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503801) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503803) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503804) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503805) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503806) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503808) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503809) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5503810) not referenced from anywhere
+Table `generic_scripts` has script (Id: 5504031) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6074530) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6074850) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6074853) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6120430) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6120431) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6122130) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6266430) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6267132) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6267133) not referenced from anywhere
+Table `generic_scripts` has script (Id: 6497010) not referenced from anywhere
+Table `generic_scripts` has script (Id: 7000103) not referenced from anywhere
+Table `generic_scripts` has script (Id: 7000111) not referenced from anywhere
+Table `generic_scripts` has script (Id: 8000001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 8000002) not referenced from anywhere
+Table `generic_scripts` has script (Id: 8000003) not referenced from anywhere
+Table `generic_scripts` has script (Id: 8070202) not referenced from anywhere
+Table `generic_scripts` has script (Id: 8140001) not referenced from anywhere
+Table `generic_scripts` has script (Id: 9262030) not referenced from anywhere
+Table `generic_scripts` has script (Id: 10459301) not referenced from anywhere
+Table `generic_scripts` has script (Id: 10459302) not referenced from anywhere
+Table `generic_scripts` has script (Id: 14181201) not referenced from anywhere
+Table `generic_scripts` has script (Id: 14185701) not referenced from anywhere
+Table `generic_scripts` has script (Id: 14185801) not referenced from anywhere
+Table `generic_scripts` has script (Id: 14185901) not referenced from anywhere
+Table `generic_scripts` does not contain script (Id: 9322001) referenced from another script
+Table `generic_scripts` does not contain script (Id: 9322002) referenced from another script
+Table `generic_scripts` does not contain script (Id: 9322003) referenced from another script
+Table `generic_scripts` does not contain script (Id: 9322004) referenced from another script
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 780011
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 780012
+Table `creature_ai_scripts` has invalid creature (Entry: 533003) in SCRIPT_COMMAND_TEMP_SUMMON_CREATURE for script id 1595611
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 3310048
+Table `creature_ai_scripts` has target_param1 = 68758 for id 5124801, but this creature guid does not exist.
+Table `creature_ai_scripts` using nonexistent spell (id: 42040) in SCRIPT_COMMAND_CAST_SPELL for script id 5214511
+Table `creature_ai_scripts` using nonexistent spell (id: 42036) in SCRIPT_COMMAND_CAST_SPELL for script id 5214512
+Table `creature_ai_scripts` has invalid creature (Entry: 52147) in SCRIPT_COMMAND_TEMP_SUMMON_CREATURE for script id 5214513
+Table `creature_ai_scripts` has invalid creature (Entry: 52146) in SCRIPT_COMMAND_TEMP_SUMMON_CREATURE for script id 5214513
+Table `creature_ai_scripts` has invalid creature (Entry: 52146) in SCRIPT_COMMAND_TEMP_SUMMON_CREATURE for script id 5214513
+Table `creature_ai_scripts` has invalid creature (datalong3: 52146) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 5214514
+Table `creature_ai_scripts` has invalid creature (datalong3: 52147) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 5214514
+Table `creature_ai_scripts` using nonexistent spell (id: 42037) in SCRIPT_COMMAND_CAST_SPELL for script id 5214515
+Table `creature_ai_scripts` using nonexistent spell (id: 42042) in SCRIPT_COMMAND_CAST_SPELL for script id 5214612
+Table `creature_ai_scripts` using nonexistent spell (id: 42042) in SCRIPT_COMMAND_CAST_SPELL for script id 5214613
+Table `creature_ai_scripts` using nonexistent spell (id: 42044) in SCRIPT_COMMAND_CAST_SPELL for script id 5214712
+Table `creature_ai_scripts` using nonexistent spell (id: 42044) in SCRIPT_COMMAND_CAST_SPELL for script id 5214713
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5500702
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5500730
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5500730
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5500730
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5503601
+Table `creature_ai_scripts` has nonsensical flag combination (data_flags = 255) without a buddy for script id 5503609
+Table `creature_ai_scripts` using nonexistent spell (id: 52722) in SCRIPT_COMMAND_CAST_SPELL for script id 5764201
+Table `creature_ai_scripts` using nonexistent spell (id: 52723) in SCRIPT_COMMAND_CAST_SPELL for script id 5764202
+Table `creature_ai_scripts` using nonexistent spell (id: 52724) in SCRIPT_COMMAND_CAST_SPELL for script id 5764204
+Table `creature_ai_scripts` using nonexistent spell (id: 52729) in SCRIPT_COMMAND_CAST_SPELL for script id 5764204
+Table `creature_ai_scripts` using nonexistent spell (id: 52724) in SCRIPT_COMMAND_CAST_SPELL for script id 5764205
+Table `creature_ai_scripts` using nonexistent spell (id: 52729) in SCRIPT_COMMAND_CAST_SPELL for script id 5764205
+Table `creature_ai_scripts` using nonexistent spell (id: 52724) in SCRIPT_COMMAND_CAST_SPELL for script id 5764206
+Table `creature_ai_scripts` using nonexistent spell (id: 52729) in SCRIPT_COMMAND_CAST_SPELL for script id 5764206
+Table `creature_ai_scripts` using nonexistent spell (id: 52724) in SCRIPT_COMMAND_CAST_SPELL for script id 5764207
+Table `creature_ai_scripts` using nonexistent spell (id: 52729) in SCRIPT_COMMAND_CAST_SPELL for script id 5764207
+Table `creature_ai_scripts` using nonexistent spell (id: 52725) in SCRIPT_COMMAND_CAST_SPELL for script id 5764220
+Table `creature_ai_scripts` using nonexistent spell (id: 52726) in SCRIPT_COMMAND_CAST_SPELL for script id 5764221
+Table `creature_ai_scripts` using nonexistent spell (id: 52727) in SCRIPT_COMMAND_CAST_SPELL for script id 5764230
+Table `creature_ai_scripts` has invalid creature (Entry: 57643) in SCRIPT_COMMAND_TEMP_SUMMON_CREATURE for script id 5764230
+Table `creature_ai_scripts` has invalid creature (datalong3: 57643) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 5764240
+Table `creature_ai_scripts` has invalid creature (datalong3: 57643) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 5764241
+Table `creature_ai_scripts` using nonexistent spell (id: 52722) in SCRIPT_COMMAND_CAST_SPELL for script id 5764301
+Table `creature_ai_scripts` using nonexistent spell (id: 52723) in SCRIPT_COMMAND_CAST_SPELL for script id 5764302
+Table `creature_ai_scripts` has target_param1 = 65021 for id 6502001, but this creature_template does not exist.
+Table `creature_ai_scripts` has invalid creature (datalong3: 65021) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 6502001
+Table `creature_ai_scripts` has target_param1 = 65020 for id 6502101, but this creature_template does not exist.
+Table `creature_ai_scripts` has invalid creature (datalong3: 65020) in SCRIPT_COMMAND_START_SCRIPT_FOR_ALL for script id 6502101
+Table `creature_ai_scripts` has script (Id: 274802) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 274803) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 274810) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 274811) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 291717) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338903) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338904) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338905) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338906) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338907) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338908) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338909) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338910) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338911) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338912) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 338925) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 343904) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 343906) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 343907) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 346510) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 358406) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 364003) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 364004) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 367806) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 367807) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 367808) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 367809) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 367810) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 369210) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 478102) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 478104) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 624804) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 624805) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 666901) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 707605) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 707704) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 727312) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 727511) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 730904) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 760701) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 778711) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 778811) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 778911) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 779611) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 780007) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 780011) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 780012) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 785002) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 785003) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 785005) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 785006) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799811) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799812) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799813) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799814) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799815) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799816) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799817) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 799818) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 851601) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 887611) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 887711) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1018416) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1018436) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1018438) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1032307) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1121801) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1150033) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1183801) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1183901) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1184001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1222501) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1328203) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1371604) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1536202) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1538331) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1543131) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1543231) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1543431) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1543731) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1544531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1544631) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1544831) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545131) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545231) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545331) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545631) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545731) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1545931) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1546031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1546931) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1547731) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1550831) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1551231) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1551531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1552231) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1552531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1552831) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1552931) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1553231) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1553331) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1553431) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1553531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1557117) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1557120) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1557121) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1563431) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1563434) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1563435) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1563438) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585331) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585334) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585335) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585338) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585531) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585534) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585535) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1585538) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1586131) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1586134) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1586135) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1586138) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 1720976) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 2101031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 2490102) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 2490104) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 2490134) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3000801) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100848) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100849) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100850) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100851) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100852) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100853) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100854) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100855) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100856) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100857) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3100858) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3310037) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3490001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3490002) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3490003) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3568001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3800031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 3800032) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4000041) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4000060) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4000071) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4000072) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4000073) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500030) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500032) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500070) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500071) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4500072) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4600058) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4800001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4900043) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4900053) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4900056) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 4900059) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5100031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5123601) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5123701) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5124601) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5124801) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5212001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5391001) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5391002) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5391003) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400030) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400031) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400032) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400033) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400036) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5400037) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500058) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500060) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500323) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500326) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500464) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500468) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500702) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500703) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500728) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500729) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500730) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500732) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500738) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500739) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500740) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500756) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500758) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500867) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500871) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500872) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500883) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500910) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500931) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500932) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500955) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500956) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500957) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500966) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5500967) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501006) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501007) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501008) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501013) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501014) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501015) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501016) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501023) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501024) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501025) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501026) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501048) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501049) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501106) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501107) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501109) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501116) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501117) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501118) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501119) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501125) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501126) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501127) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501266) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501275) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501276) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501289) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501475) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501476) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501485) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501486) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501491) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501702) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501703) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501704) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501705) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501707) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501708) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501709) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501710) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501711) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501822) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501823) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501824) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501835) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501846) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501852) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5501902) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5502901) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5502902) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5503145) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5503601) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5503825) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 5503838) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6073801) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6074811) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6074812) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6074813) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6122207) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6198503) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249611) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249614) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249714) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249811) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249812) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6249814) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6267106) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497002) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497003) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497004) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497005) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497006) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497007) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 6497008) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 9026110) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 9026120) not used by any creature AI events.
+Table `creature_ai_scripts` has script (Id: 9097401) not used by any creature AI events.

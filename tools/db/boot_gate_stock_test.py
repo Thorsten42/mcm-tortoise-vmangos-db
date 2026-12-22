@@ -45,6 +45,25 @@ class StockAllowList(unittest.TestCase):
             lines("stock_rows_map_warnings.txt"), rules("warning_allowlist.tsv", "stock_warning_allowlist.tsv", True))
         self.assertEqual(unexplained, [])
 
+    def test_rows_package_references_to_absent_content(self):
+        r = rules("warning_allowlist.tsv", "stock_warning_allowlist.tsv", True)
+        explained, unexplained = boot_gate.classify_lines(lines("stock_rows_package_warnings.txt"), r)
+        self.assertEqual(unexplained, [])
+        self.assertEqual(explained, {"package_script_without_caller": 625, "package_script_target_absent": 80,
+                                     "package_content_absent": 263, "package_condition_target_absent": 69})
+        # none of these classes may hide a line the baseline (no package) already shows or that a stock boot without the package shows
+        _, base_unexplained = boot_gate.classify_lines(lines("stock_baseline_warnings.txt"), r)
+        self.assertEqual(base_unexplained, [])
+        for ln in lines("stock_baseline_warnings.txt"):
+            hit = next((x for x in r if x[0].search(ln)), None)
+            self.assertFalse(hit and hit[1].startswith("package_"), ln)
+
+    def test_a_new_package_warning_kind_stays_unexplained(self):
+        r = rules("warning_allowlist.tsv", "stock_warning_allowlist.tsv", True)
+        new = ["Table `spawns_creatures` has a brand new kind of complaint 5"]
+        _, unexplained = boot_gate.classify_lines(new, r)
+        self.assertEqual(unexplained, new)
+
     def test_not_loaded_without_stock(self):
         _, unexplained = boot_gate.classify_lines(
             lines("stock_baseline_errors.txt"), rules("boot_allowlist.tsv", "stock_boot_allowlist.tsv", False))
@@ -61,7 +80,7 @@ class StockAllowList(unittest.TestCase):
     def test_every_rule_has_a_reason_and_a_known_class(self):
         for name in ("stock_boot_allowlist.tsv", "stock_warning_allowlist.tsv"):
             for rx, cls, reason in boot_gate.load_allow_list(str(HERE / name)):
-                self.assertTrue(cls.startswith("base_floor_") or cls == "tortoise_map_absent", cls)
+                self.assertTrue(cls.startswith(("base_floor_", "package_")) or cls == "tortoise_map_absent", cls)
                 self.assertGreater(len(reason), 20)
 
 
