@@ -3,3 +3,5 @@ generic_scripts=16549
 mcm_condition_map=267
 tw_script_ids=3549
 tw_conditions=5952
+gossip_menu=16
+gossip_menu_option=12

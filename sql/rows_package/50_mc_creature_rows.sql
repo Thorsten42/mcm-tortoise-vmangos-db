@@ -101,3 +101,20 @@ UPDATE `creature_template` SET `ai_name` = 'EventAI' WHERE `entry` = 57642;
 UPDATE `creature_template` SET `ai_name` = 'EventAI' WHERE `entry` = 57643;
 UPDATE `creature_template` SET `ai_name` = 'EventAI' WHERE `entry` = 65020;
 UPDATE `creature_template` SET `ai_name` = 'EventAI' WHERE `entry` = 65021;
+
+-- Majordomo Executus' gossip (the menu he is given above, its two follow-ups and the script of the last option); the rows that go with gossip_menu_id 1201800.
+DELETE FROM `gossip_scripts` WHERE `id` IN (1201800);
+INSERT INTO `gossip_scripts` (`id`,`delay`,`priority`,`command`,`datalong`,`datalong2`,`datalong3`,`datalong4`,`target_param1`,`target_param2`,`target_type`,`data_flags`,`dataint`,`dataint2`,`dataint3`,`dataint4`,`x`,`y`,`z`,`o`,`condition_id`,`comments`) VALUES
+(1201800,0,0,4,147,1,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,'Majordomo Executus - gossip off'),
+(1201800,0,1,0,0,0,0,0,0,0,0,0,7649,0,0,0,0,0,0,0,0,'Majordomo Executus - "Very well, $n."'),
+(1201800,0,2,39,4090028,0,0,0,0,0,0,0,100,0,0,0,0,0,0,0,0,'Majordomo Executus - the summoning');
+DELETE FROM `gossip_menu` WHERE `entry` IN (1201800,1201801,1201802);
+INSERT INTO `gossip_menu` (`entry`,`text_id`,`script_id`,`condition_id`) VALUES
+(1201800,4995,0,0),
+(1201801,5011,0,0),
+(1201802,5012,0,0);
+DELETE FROM `gossip_menu_option` WHERE `menu_id` IN (1201800,1201801,1201802) AND `id` = 0;
+INSERT INTO `gossip_menu_option` (`menu_id`,`id`,`option_icon`,`option_text`,`option_broadcast_text`,`option_id`,`npc_option_npcflag`,`action_menu_id`,`action_poi_id`,`action_script_id`,`box_coded`,`box_money`,`box_text`,`box_broadcast_text`,`condition_id`) VALUES
+(1201800,0,0,'Tell me more.',7646,1,1,1201801,0,0,0,0,NULL,0,0),
+(1201801,0,0,'What else do you have to say?',7673,1,1,1201802,0,0,0,0,NULL,0,0),
+(1201802,0,0,'You challenged us and we have come. Where is this master you speak of?',7675,1,1,-1,0,1201800,0,0,NULL,0,0);
