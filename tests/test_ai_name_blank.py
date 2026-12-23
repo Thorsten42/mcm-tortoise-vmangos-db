@@ -12,12 +12,6 @@ class Blank(unittest.TestCase):
         self.assertFalse(set(m.BLANK) & set(m.NO_EVENTS))
         self.assertEqual(len(m.ALL), len(set(m.ALL)))
 
-    def test_committed_overlay_is_the_generated_one(self):
-        path = os.path.join(os.path.dirname(__file__), "..", m.GENERIC_FILE)
-        with open(path, "rb") as f:
-            committed = f.read().decode("utf-8").replace("\r\n", "\n")
-        self.assertEqual(committed, m.generic_sql())
-
     def test_guards(self):
         sql = m.generic_sql()
         self.assertIn("`ai_name` = 'EventAI'", sql)

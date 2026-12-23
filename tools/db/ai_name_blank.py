@@ -6,9 +6,9 @@ The reference gives these creatures no AI name and no script, so the events writ
 entries listed in BLANK carry ai_name 'EventAI' (added by later updates), which makes those events run. This blanks them again.
 
   ai_name_blank.py check   --db WORLD [--src SRC]   exit 1 while a listed entry still has ai_name 'EventAI' (with --src: only where SRC has it empty)
-  ai_name_blank.py apply   --db WORLD               applies sql/overlay/96_ai_name_blank.sql; reruns change nothing
+  ai_name_blank.py apply   --db WORLD               runs the SQL that `generic` prints; reruns change nothing
   ai_name_blank.py undo    --db WORLD               restores the saved values (table creature_template_ai_name_ref) on rows still blank
-  ai_name_blank.py generic                          prints the migration SQL (the committed overlay file is this output)
+  ai_name_blank.py generic                          prints the migration SQL
   ai_name_blank.py undo-sql                         prints the undo SQL
 
 Entries in NO_EVENTS are blanked only while the world has no creature_ai_events row for them (a world that gave them events keeps the name).
@@ -24,7 +24,6 @@ BLANK = (1892, 1893, 1896, 3284, 3285, 3385, 5661, 6047, 11064, 11746, 16390)
 # entries without events of their own: the name is blanked only while that stays true
 NO_EVENTS = (17055, 14599)
 ALL = BLANK + NO_EVENTS
-GENERIC_FILE = "sql/overlay/96_ai_name_blank.sql"
 
 
 def _in(entries):

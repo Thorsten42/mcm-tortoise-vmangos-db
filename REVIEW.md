@@ -9,7 +9,7 @@ Everything is driven from the core repository: read its `AGENTS.md` and `REVIEW.
 ## What to look at
 - `sql/base/world/` - the finished world.
 - `sql/rows_package/` - the rows layer, already contained in the world (numbered files, `MD5SUMS` checked by the apply tools).
-- `sql/overlay/` - ordered corrections, already contained in the world; `sql/easter_egg/` - an extra applied by hand.
+- `sql/easter_egg/` - an extra applied by hand.
 - `tools/db/` - the gates the installer runs (boot gate, allow-lists, AI-name, area-trigger and battleground checks, dead rows) and `package_lint.py`; `tests/` covers exactly these.
 - `docs/boot-*-classes.md` - why each allow-listed boot message is accepted.
 

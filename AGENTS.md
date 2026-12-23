@@ -5,8 +5,8 @@ For AI coding agents.
 ## What this repository is
 
 The data half of the MCM test environment. It holds the complete converted world and the base of the other databases as plain SQL
-(`sql/base`), the updates on top (`sql/database_updates`), the setup scripts (`sql/`), the rows package and overlays that are already part of
-the world (`sql/rows_package`, `sql/overlay`) and the checkers (`tools/db`, tested by `tests/`).
+(`sql/base`), the updates on top (`sql/database_updates`), the setup scripts (`sql/`), the rows package that is already part of
+the world (`sql/rows_package`) and the checkers (`tools/db`, tested by `tests/`).
 
 ## Installing
 
