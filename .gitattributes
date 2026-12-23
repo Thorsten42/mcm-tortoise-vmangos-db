@@ -1,3 +1,5 @@
 *.gz binary
 sql/rows_package/* -text
 sql/easter_egg/* -text
+sql/base/world/* -text
+sql/base/*.sql -text

@@ -1,0 +1,49 @@
+-- mcm-tortoise-vmangos-db: converted world, table `taxipathnode`. Derived in part from Tortoise WoW data; see NOTICE.
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+DROP TABLE IF EXISTS `taxipathnode`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `taxipathnode` (
+  `id` int(10) unsigned NOT NULL DEFAULT 0,
+  `pathId` int(10) unsigned NOT NULL DEFAULT 0,
+  `nodeIndex` int(10) unsigned NOT NULL DEFAULT 0,
+  `mapId` int(10) unsigned NOT NULL DEFAULT 0,
+  `x` float NOT NULL DEFAULT 0,
+  `y` float NOT NULL DEFAULT 0,
+  `z` float NOT NULL DEFAULT 0,
+  `flags` int(10) unsigned NOT NULL DEFAULT 0,
+  `delay` int(10) unsigned NOT NULL DEFAULT 0,
+  `arrivalEventId` int(10) unsigned NOT NULL DEFAULT 0,
+  `departureEventId` int(10) unsigned NOT NULL DEFAULT 0,
+  PRIMARY KEY (`id`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci ROW_FORMAT=COMPRESSED KEY_BLOCK_SIZE=8 COMMENT='Tortoise taxi nodes; no reader found in the vmangos core (client DBC is the vmangos source)';
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+LOCK TABLES `taxipathnode` WRITE;
+/*!40000 ALTER TABLE `taxipathnode` DISABLE KEYS */;
+INSERT INTO `taxipathnode` VALUES
+(11140,355,0,1,6705.3701171875,-6476.47021484375,74.31999969482422,0,0,0,0),
+(11141,355,1,1,6550,-6500,95,0,0,0,0),
+(11142,355,2,1,6300,-6550,130,0,0,0,0);
+/*!40000 ALTER TABLE `taxipathnode` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+

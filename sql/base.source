@@ -1,9 +1,0 @@
-# The vmangos base database is not stored in this repository.
-snapshot=db-89a0aef
-upstream=https://github.com/vmangos/database
-licence=GPL-2.0
-archive_name=vmangos-base-db-89a0aef.tar.gz
-archive_url=https://github.com/kalistoking/mcm-tortoise-vmangos-db/releases/download/data-1/vmangos-base-db-89a0aef.tar.gz
-archive_sha256=6d2c01b2cac7e16fc64af475978d9d3056cc4ce7d5f31eea0838cc579afa6c1b
-archive_files=178
-# sql/base.manifest.tsv lists size and SHA-256 of every file inside the archive (paths relative to sql/).

@@ -1,31 +1,28 @@
 # mcm-tortoise-vmangos-db
 
-New data for vmangos: the rows package and the overlays that the MCM core (`mcm-tortoise-vmangos-core`, a fork of vmangos/core) loads, the
-check tools that go with them, and the pointer to the vmangos base database. The repository holds no raw
-Tortoise data and no conversion tools. It is a new project (not a fork); licence and origin: `LICENSE`, `NOTICE`.
+The complete converted world for the MCM core (`mcm-tortoise-vmangos-core`, a fork of vmangos/core) as plain SQL, the updates on top of it,
+and the check tools that go with them. Installing only loads SQL; no conversion runs on your machine. It is a new project (not a fork);
+licence and origin: `LICENSE`, `NOTICE`, `sql/base/world/LICENSE`.
 
 ## Used by the installer
 
-This repository is consumed by the installer of the core (`tools/testlab_pipeline/`; see "Quick install" in the core README and its `AGENTS.md`). The installer downloads and checks the vmangos base (`sql/base.source`), applies the rows package, and runs the gates in `tools/db/`. Check this repository out next to the core (`<root>/core`, `<root>/db`); nothing here is run by hand except `tools/db/package_lint.py` before proposing a change. See also `REVIEW.md`.
+This repository is consumed by the installer of the core (`tools/testlab_pipeline/`; see "Quick install" in the core README and its `AGENTS.md`). The installer loads `sql/base` and the updates, then runs the gates in `tools/db/`. Check this repository out next to the core (`<root>/core`, `<root>/db`); nothing here is run by hand. See also `REVIEW.md`.
 
 ## What is here
 
-- `sql/rows_package/` - the rows package of the core's rows engine `mod-tortoise-db-scripts`: conditions, generic scripts, hook-table
-  rows, references and the raid creature rows (Naxxramas, Molten Core, AQ20, AQ40), with `MD5SUMS.txt`, `EXPECTED.txt` and
-  `91_content_version.sql` (see its README).
-- `sql/overlay/` - value and row overlays applied after the package. `sql/easter_egg/` - the mod-easter-egg-loot rows and their reverse
-  (applied by a person).
-- `sql/create_databases.sql`, `sql/setup_databases.*` - create the four databases and load the vmangos base; `sql/database_updates/`,
-  `sql/wip_updates/`, `sql/check_update.py` - dated migrations and their checker.
-- `sql/base.source`, `sql/base.manifest.tsv` - the vmangos base database (snapshot `db-89a0aef`) is not stored here; the setup
-  script downloads the archive named in `base.source` and checks the SHA-256 of the archive and of every file.
+- `sql/base/world/` - the complete converted world, one file per table (vmangos base plus the Tortoise WoW content). `sql/base/*.sql` -
+  the other three databases (vmangos base).
+- `sql/database_updates/`, `sql/wip_updates/` - later fixes: ordinary dated SQL updates applied on top of the base.
+- `sql/rows_package/` - the creature and instance scripts as database rows (conditions, generic scripts, hook-table rows, references, raid
+  creature rows), already contained in `sql/base/world`; the installer applies only its files 53 and 54 for the rows selections
+  without the raid modules.
+- `sql/overlay/` - value and row overlays, already contained in `sql/base/world`. `sql/easter_egg/` - the mod-easter-egg-loot rows and their
+  reverse (applied by a person).
+- `sql/create_databases.sql`, `sql/setup_databases.*` - create the four databases, load `sql/base` and apply the updates;
+  `sql/check_update.py` - checks the updates.
 - `tools/db/`, `tests/` - the gates and checkers that the installer runs on the finished data (boot gate, area-trigger and AI-name
   gates, condition and package lint, safe-locations check, dead-row and boot-warning classes).
 - `docs/` - the boot error and warning classes and the allow-lists that the boot gate uses.
-
-## No built world is published
-
-Nothing assembled is published: a clean server is built from the vmangos base (`sql/base.source`) plus the rows package, by the core installer's default route (`database.world.source = stock`). A converted world dump of your own can be loaded with `database.world.source = dump` and `database.world.dump.file`.
 
 ## Setup of the base databases
 
@@ -38,9 +35,6 @@ bash sql/setup_databases.sh --host 127.0.0.1 --port 3306 --user <user> --passwor
 Windows: `sql\setup_databases.bat --host 127.0.0.1 --port 3306 --user <user> --password <password> --prefix vmangos`
 (or `powershell -File sql\setup_databases.ps1 ...`; add `-MySQL C:\path\to\mysql.exe` when neither `mariadb` nor `mysql` is on `PATH`).
 The database user needs server-level `CREATE`/`DROP` and database `ALTER`/`INDEX`/`INSERT` privileges.
-
-The base is looked up in `sql/base/`; when it is missing the script downloads the archive from `sql/base.source`. For a machine without
-network access put the archive on disk and pass it with `MCM_BASE_ARCHIVE=<file>` (the SHA-256 is still checked).
 
 Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`, `P_logs`. When `P.migrations` already has rows the base is not
 reloaded; only migrations whose 14-digit timestamp is not in the `migrations` table are applied and recorded.
@@ -55,6 +49,6 @@ reloaded; only migrations whose 14-digit timestamp is not in the `migrations` ta
 
 ## Source and licence
 
-The base database is the official vmangos database snapshot `db-89a0aef` (GPL-2.0). The rows in `sql/rows_package/`, `sql/overlay/` and
-`sql/easter_egg/` are derived from Tortoise WoW world data, converted and renumbered for vmangos; game text belongs to its rights holders.
-The code (tools, tests, setup scripts) is GPL-2.0-or-later (`LICENSE`). See `NOTICE`.
+The base is the official vmangos database snapshot `db-89a0aef` (GPL-2.0) with the Tortoise WoW world content (AGPL-3.0, see
+`sql/base/world/LICENSE`) converted into the world database; game text belongs to its rights holders. The code (tools, tests, setup
+scripts) is GPL-2.0-or-later (`LICENSE`). See `NOTICE`.

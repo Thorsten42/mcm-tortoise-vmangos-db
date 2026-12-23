@@ -1,0 +1,186 @@
+-- mcm-tortoise-vmangos-db: converted world, table `tw_x_areatrigger_teleport`. Derived in part from Tortoise WoW data; see NOTICE.
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+DROP TABLE IF EXISTS `tw_x_areatrigger_teleport`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `tw_x_areatrigger_teleport` (
+  `id` mediumint(8) unsigned NOT NULL DEFAULT 0 COMMENT 'Identifier',
+  `patch` tinyint(3) unsigned NOT NULL DEFAULT 0 COMMENT 'Content patch in which this exact version of the entry was added',
+  `required_phase` tinyint(3) unsigned NOT NULL DEFAULT 0 COMMENT 'Tortoise source column',
+  PRIMARY KEY (`id`,`patch`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='Tortoise-only columns of `areatrigger_teleport` (required_phase), kept out of the core-loaded table; key: id, patch';
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+LOCK TABLES `tw_x_areatrigger_teleport` WRITE;
+/*!40000 ALTER TABLE `tw_x_areatrigger_teleport` DISABLE KEYS */;
+INSERT INTO `tw_x_areatrigger_teleport` VALUES
+(45,0,0),
+(78,0,0),
+(101,0,0),
+(107,0,0),
+(109,0,0),
+(119,0,0),
+(121,0,0),
+(145,0,0),
+(194,0,0),
+(226,0,0),
+(228,0,0),
+(242,0,0),
+(244,0,0),
+(257,0,0),
+(259,0,0),
+(286,0,0),
+(288,0,0),
+(322,0,0),
+(324,0,0),
+(442,0,0),
+(444,0,0),
+(446,0,0),
+(448,0,0),
+(503,0,0),
+(523,0,0),
+(525,0,0),
+(527,0,0),
+(542,0,0),
+(602,0,0),
+(604,0,0),
+(606,0,0),
+(608,0,0),
+(610,0,0),
+(612,0,0),
+(614,0,0),
+(702,0,0),
+(704,0,0),
+(882,0,0),
+(902,0,0),
+(922,0,0),
+(924,0,0),
+(942,0,0),
+(943,0,0),
+(944,0,0),
+(1064,0,0),
+(1103,0,0),
+(1104,0,0),
+(1466,0,0),
+(1468,0,0),
+(1470,0,0),
+(1472,0,0),
+(1626,0,0),
+(1629,0,0),
+(1632,0,0),
+(2068,0,0),
+(2166,0,0),
+(2171,0,0),
+(2173,0,0),
+(2175,0,0),
+(2214,0,0),
+(2216,0,0),
+(2217,0,0),
+(2221,0,0),
+(2226,0,0),
+(2230,0,0),
+(2406,0,0),
+(2407,0,0),
+(2408,0,0),
+(2409,0,0),
+(2410,0,0),
+(2411,0,0),
+(2527,0,0),
+(2530,0,0),
+(2532,0,0),
+(2534,0,0),
+(2547,0,0),
+(2548,0,0),
+(2549,0,0),
+(2567,0,0),
+(2568,0,0),
+(2606,0,0),
+(2608,0,0),
+(2848,0,0),
+(2886,0,0),
+(2890,0,0),
+(3126,0,0),
+(3131,0,0),
+(3133,0,0),
+(3134,0,0),
+(3183,0,0),
+(3184,0,0),
+(3185,0,0),
+(3186,0,0),
+(3187,0,0),
+(3189,0,0),
+(3190,0,0),
+(3191,0,0),
+(3193,0,0),
+(3194,0,0),
+(3195,0,0),
+(3196,0,0),
+(3197,0,0),
+(3528,0,0),
+(3529,0,0),
+(3669,0,0),
+(3671,0,0),
+(3726,0,1),
+(3728,0,0),
+(3928,0,1),
+(3930,0,0),
+(3948,0,0),
+(3949,0,0),
+(4006,0,0),
+(4008,0,2),
+(4010,0,2),
+(4012,0,0),
+(4055,0,3),
+(5002,0,0),
+(5003,0,0),
+(5004,0,0),
+(5005,0,0),
+(5008,0,0),
+(5009,0,0),
+(5011,0,0),
+(5012,0,0),
+(5013,0,0),
+(5014,0,0),
+(5015,0,0),
+(5016,0,0),
+(5017,0,1),
+(5018,0,0),
+(5019,0,0),
+(5337,0,0),
+(5343,0,0),
+(5344,0,0),
+(5345,0,0),
+(5346,0,0),
+(5347,0,0),
+(5348,0,0),
+(5605,0,0),
+(5606,0,0),
+(5611,0,0),
+(5612,0,0),
+(5613,0,0),
+(5614,0,0),
+(5662,0,0),
+(5663,0,0),
+(5665,0,0);
+/*!40000 ALTER TABLE `tw_x_areatrigger_teleport` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+

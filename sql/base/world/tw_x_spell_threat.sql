@@ -1,0 +1,159 @@
+-- mcm-tortoise-vmangos-db: converted world, table `tw_x_spell_threat`. Derived in part from Tortoise WoW data; see NOTICE.
+
+/*!40101 SET @OLD_CHARACTER_SET_CLIENT=@@CHARACTER_SET_CLIENT */;
+/*!40101 SET @OLD_CHARACTER_SET_RESULTS=@@CHARACTER_SET_RESULTS */;
+/*!40101 SET @OLD_COLLATION_CONNECTION=@@COLLATION_CONNECTION */;
+/*!40101 SET NAMES utf8mb4 */;
+/*!40103 SET @OLD_TIME_ZONE=@@TIME_ZONE */;
+/*!40103 SET TIME_ZONE='+00:00' */;
+/*!40014 SET @OLD_UNIQUE_CHECKS=@@UNIQUE_CHECKS, UNIQUE_CHECKS=0 */;
+/*!40014 SET @OLD_FOREIGN_KEY_CHECKS=@@FOREIGN_KEY_CHECKS, FOREIGN_KEY_CHECKS=0 */;
+/*!40101 SET @OLD_SQL_MODE=@@SQL_MODE, SQL_MODE='NO_AUTO_VALUE_ON_ZERO' */;
+/*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
+DROP TABLE IF EXISTS `tw_x_spell_threat`;
+/*!40101 SET @saved_cs_client     = @@character_set_client */;
+/*!40101 SET character_set_client = utf8 */;
+CREATE TABLE `tw_x_spell_threat` (
+  `entry` mediumint(8) unsigned NOT NULL,
+  `ap_bonus` float DEFAULT NULL COMMENT 'Tortoise source column, no counterpart in the target',
+  PRIMARY KEY (`entry`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci COMMENT='Original Tortoise columns of `spell_threat` that the conversion lost or changed; key: entry';
+/*!40101 SET character_set_client = @saved_cs_client */;
+
+LOCK TABLES `tw_x_spell_threat` WRITE;
+/*!40000 ALTER TABLE `tw_x_spell_threat` DISABLE KEYS */;
+INSERT INTO `tw_x_spell_threat` VALUES
+(72,0),
+(78,0),
+(99,0),
+(284,0),
+(285,0),
+(633,0),
+(770,0),
+(779,0),
+(845,0),
+(1022,0),
+(1038,0),
+(1044,0),
+(1160,0),
+(1608,0),
+(1715,0),
+(1735,0),
+(2139,0),
+(5242,0),
+(5599,0),
+(5672,0),
+(5677,0),
+(6190,0),
+(6192,0),
+(6343,0),
+(6572,0),
+(6574,0),
+(6673,0),
+(6807,0),
+(6940,0),
+(7369,0),
+(7372,0),
+(7373,0),
+(7379,0),
+(7386,0),
+(7405,0),
+(8042,0),
+(8092,0),
+(8198,0),
+(8204,0),
+(8205,0),
+(8380,0),
+(9490,0),
+(9747,0),
+(9898,0),
+(10278,0),
+(10491,0),
+(10493,0),
+(10494,0),
+(11549,0),
+(11550,0),
+(11551,0),
+(11554,0),
+(11555,0),
+(11556,0),
+(11564,0),
+(11565,0),
+(11566,0),
+(11567,0),
+(11580,0),
+(11581,0),
+(11596,0),
+(11597,0),
+(11600,0),
+(11601,0),
+(11608,0),
+(11609,0),
+(12809,0),
+(14274,0),
+(15237,0),
+(15629,0),
+(15630,0),
+(15631,0),
+(15632,0),
+(16191,0),
+(16857,0),
+(17355,0),
+(17360,0),
+(17735,0),
+(19740,0),
+(19742,0),
+(19834,0),
+(19835,0),
+(19836,0),
+(19837,0),
+(19838,0),
+(19977,0),
+(19978,0),
+(19979,0),
+(20169,0),
+(20243,0),
+(20569,0),
+(20729,0),
+(20736,0),
+(20911,0),
+(20912,0),
+(20913,0),
+(20914,0),
+(20925,0),
+(20927,0),
+(20928,0),
+(21992,0),
+(23922,0),
+(23923,0),
+(23924,0),
+(23925,0),
+(24394,0),
+(24640,0),
+(25286,0),
+(25288,0),
+(25289,0),
+(25291,0),
+(25782,0),
+(25890,0),
+(25894,0),
+(25895,0),
+(25898,0),
+(25899,0),
+(25916,0),
+(27648,0),
+(45966,0),
+(51514,0),
+(52315,0);
+/*!40000 ALTER TABLE `tw_x_spell_threat` ENABLE KEYS */;
+UNLOCK TABLES;
+/*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
+
+/*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
+/*!40014 SET FOREIGN_KEY_CHECKS=@OLD_FOREIGN_KEY_CHECKS */;
+/*!40014 SET UNIQUE_CHECKS=@OLD_UNIQUE_CHECKS */;
+/*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
+/*!40101 SET CHARACTER_SET_RESULTS=@OLD_CHARACTER_SET_RESULTS */;
+/*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
+/*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
+

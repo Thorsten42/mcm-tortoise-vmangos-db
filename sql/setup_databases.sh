@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 set -euo pipefail
 
-# mcm-tortoise-vmangos-db: create/load the vmangos base, then apply missing
+# mcm-tortoise-vmangos-db: create the databases, load sql/base (complete world, other databases: vmangos base), then apply missing
 # database_updates/{world,character,auth} migrations in order.
 #
 # Usage:
@@ -142,31 +142,6 @@ if [[ ! -f "$CREATE_SQL" ]]; then
   echo "Error: missing $CREATE_SQL" >&2
   exit 1
 fi
-ensure_base() {
-  # The base is not stored in the repository: download the archive named in base.source (or take MCM_BASE_ARCHIVE) and verify it.
-  if compgen -G "$BASE_DIR/vmangos_world_*.sql" >/dev/null; then return 0; fi
-  local src="$SCRIPT_DIR/base.source" manifest="$SCRIPT_DIR/base.manifest.tsv" url want archive="${MCM_BASE_ARCHIVE:-}" got tmp=""
-  [[ -f "$src" && -f "$manifest" ]] || { echo "Error: missing base directory $BASE_DIR and no base.source / base.manifest.tsv" >&2; exit 1; }
-  url="$(sed -n 's/^archive_url=//p' "$src")"; want="$(sed -n 's/^archive_sha256=//p' "$src")"
-  if [[ -z "$archive" ]]; then
-    tmp="$(mktemp)"; archive="$tmp"
-    echo "Downloading the vmangos base: $url"
-    curl -fL --retry 3 -o "$archive" "$url" || { echo "Error: download failed: $url (set MCM_BASE_ARCHIVE=<file> for an offline machine)" >&2; rm -f "$tmp"; exit 1; }
-  fi
-  got="$( (sha256sum "$archive" 2>/dev/null || shasum -a 256 "$archive") | cut -d' ' -f1 )"
-  if [[ "${got,,}" != "${want,,}" ]]; then echo "Error: SHA-256 of the base archive is $got, expected $want" >&2; [[ -n "$tmp" ]] && rm -f "$tmp"; exit 1; fi
-  tar -xzf "$archive" -C "$SCRIPT_DIR" || { echo "Error: cannot extract $archive" >&2; exit 1; }
-  [[ -n "$tmp" ]] && rm -f "$tmp"
-  local name size hash bad=0
-  while IFS=$'\t' read -r name size hash; do
-    [[ "$name" == "file" ]] && continue
-    got="$( (sha256sum "$SCRIPT_DIR/${name#sql/}" 2>/dev/null || shasum -a 256 "$SCRIPT_DIR/${name#sql/}") | cut -d' ' -f1 )"
-    [[ "${got,,}" == "${hash,,}" ]] || { echo "Error: base file differs from the manifest: $name" >&2; bad=1; }
-  done < "$manifest"
-  [[ $bad -eq 0 ]] || exit 1
-}
-ensure_base
-
 echo "Using database client: $MYSQL_BIN"
 shopt -s nullglob
 
@@ -182,14 +157,16 @@ else
       "$CREATE_SQL" > "$tmp_sql"
   run_mysql_file "" "$tmp_sql" "create_databases.sql (prefix ${PREFIX})"
 
-  world_files=("$BASE_DIR"/vmangos_world_*.sql)
-  if [[ ${#world_files[@]} -eq 0 ]]; then
-    echo "Error: no vmangos_world_*.sql base files in $BASE_DIR" >&2
+  # The complete world, one file per table. The migrations table goes last: a run that stops before it is repeated.
+  world_files=("$BASE_DIR"/world/*.sql)
+  if [[ ${#world_files[@]} -eq 0 || ! -f "$BASE_DIR/world/migrations.sql" ]]; then
+    echo "Error: no world base files in $BASE_DIR/world" >&2
     exit 1
   fi
   for sql_file in "${world_files[@]}"; do
-    run_mysql_file "$WORLD_DB" "$sql_file" "base/$(basename "$sql_file")"
+    [[ "$sql_file" == "$BASE_DIR/world/migrations.sql" ]] || run_mysql_file "$WORLD_DB" "$sql_file" "base/world/$(basename "$sql_file")"
   done
+  run_mysql_file "$WORLD_DB" "$BASE_DIR/world/migrations.sql" "base/world/migrations.sql"
   for pair in "${CHAR_DB}:vmangos_characters.sql" "${LOGON_DB}:vmangos_logon.sql" "${LOGS_DB}:vmangos_logs.sql"; do
     db="${pair%%:*}"
     file="$BASE_DIR/${pair#*:}"
