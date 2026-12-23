@@ -12,6 +12,13 @@ No Turtle database is needed to apply them. The module's own mechanism files (00
 - **Content version:** `91_content_version.sql` creates `mcm_content_version(package, version, numbering_version)` with the row ('rows', 1, 1). The module expects version 1 and logs a warning when the table is missing and an error when the version differs. Raise it together with the module constant.
 - **Regenerate** after every change of the import (maintainers, needs the Turtle DB): run the generators of the core's `modules/mod-tortoise-db-scripts/tools` with `--out` (or `MCM_ROWS_PACKAGE_DIR`) set to this directory, then rewrite `MD5SUMS.txt` and commit. Files 40-62 other than the generated ones (47 rows, 48, 49-54, 57-59) are written by hand or by tools of this repository (`tools/db/package_fixups.py`).
 
+## 63: the rows of Tortoise's row packages (converted world only)
+
+`63_tortoise_d6_rows.sql` carries what Tortoise's dungeon and raid row packages add or change and the converted world did not yet hold:
+creature AI rows and their scripts, the conditions they name, spawns, gameobject scripts and state, gossip and the creature settings the rows need.
+It is applied to the converted world (`sql/base`), by the installers of the core, with selection `rows` only. It is not part of the stock route
+(`apply.py`): it needs the converted world. Selections `all` and `both` build C++ dungeon modules and do not apply it. It is idempotent.
+
 ## Source
 
 Turtle (Tortoise WoW) content: the rows of this package are derived from the Tortoise WoW world data. Origin: Tortoise WoW (the game server's world database), copied and renumbered for this core; the instance rows (49-54, 57-59) are written for this core to replace the C++ of the raid modules. The rows are derived, publicly known Tortoise WoW content; see `NOTICE` in the root of this repository.
