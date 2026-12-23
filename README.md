@@ -39,6 +39,28 @@ The database user needs server-level `CREATE`/`DROP` and database `ALTER`/`INDEX
 Databases created from prefix `P`: `P` (world), `P_characters`, `P_logon`, `P_logs`. When `P.migrations` already has rows the base is not
 reloaded; only migrations whose 14-digit timestamp is not in the `migrations` table are applied and recorded.
 
+### Updates applied by the server, and the rules both share
+
+`mangosd` applies the folders of `sql/database_updates` when it starts (`Database.AutoUpdate.Enabled` and
+`Database.AutoUpdate.Path = <this repository>/sql/database_updates`), and follows
+the same rules as `setup_databases`:
+
+- **Back up the databases before applying updates.** Nothing is backed up for you.
+- `migrations` says what is applied; `mcm_update_log` (id, file name, sha256,
+  started_at, finished_at, error) is written before a file starts and completed
+  when it has finished.
+- A file that was started and not finished (failing statement, crash, kill) stops
+  both the server and the script. Nothing is retried: the message says how to
+  clear the record once the database has been repaired.
+- One applier at a time: each target database is locked with
+  `GET_LOCK('mcm_update:<database>')`, waiting up to 10 minutes.
+- A file that changed after it was applied is reported and not applied again.
+- `USE` and `CREATE DATABASE` are not allowed in an update file.
+- The server runs each file in one transaction; the script runs it as the `mysql`
+  client does. Either way **schema changes (DDL) commit immediately** and
+  non-transactional tables cannot be rolled back, so a failed file may be partly
+  applied.
+
 ## Adding a migration
 
 1. Put one or more `*.sql` files in `sql/wip_updates/`.
