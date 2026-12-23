@@ -16,8 +16,6 @@ This repository is consumed by the installer of the core (`tools/testlab_pipelin
 - `sql/rows_package/` - the creature and instance scripts as database rows (conditions, generic scripts, hook-table rows, references, raid
   creature rows), already contained in `sql/base/world`; the installer applies only its files 53 and 54 for the rows selections
   without the raid modules.
-- `sql/easter_egg/` - the mod-easter-egg-loot rows and their
-  reverse (applied by a person).
 - `sql/create_databases.sql`, `sql/setup_databases.*` - create the four databases, load `sql/base` and apply the updates;
   `sql/check_update.py` - checks the updates.
 - `tools/db/`, `tests/` - the gates and checkers that the installer runs on the finished data (boot gate, area-trigger and AI-name
