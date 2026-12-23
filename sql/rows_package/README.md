@@ -12,12 +12,16 @@ No Turtle database is needed to apply them. The module's own mechanism files (00
 - **Content version:** `91_content_version.sql` creates `mcm_content_version(package, version, numbering_version)` with the row ('rows', 1, 1). The module expects version 1 and logs a warning when the table is missing and an error when the version differs. Raise it together with the module constant.
 - **Regenerate** after every change of the import (maintainers, needs the Turtle DB): run the generators of the core's `modules/mod-tortoise-db-scripts/tools` with `--out` (or `MCM_ROWS_PACKAGE_DIR`) set to this directory, then rewrite `MD5SUMS.txt` and commit. Files 40-62 other than the generated ones (47 rows, 48, 49-54, 57-59) are written by hand or by tools of this repository (`tools/db/package_fixups.py`).
 
-## 63: the rows of Tortoise's row packages (converted world only)
+## 63 and 64: the rows of Tortoise's row packages (converted world only)
 
 `63_tortoise_d6_rows.sql` carries what Tortoise's dungeon and raid row packages add or change and the converted world did not yet hold:
 creature AI rows and their scripts, the conditions they name, spawns, gameobject scripts and state, gossip and the creature settings the rows need.
-It is applied to the converted world (`sql/base`), by the installers of the core, with selection `rows` only. It is not part of the stock route
-(`apply.py`): it needs the converted world. Selections `all` and `both` build C++ dungeon modules and do not apply it. It is idempotent.
+`64_tortoise_d6_rows_cpp_covered.sql` holds the part that belongs to the dungeons, events and zones with a C++ module in
+`modules/COMPILES.txt` of the core (Stratholme, both Karazhan Halls, Stormwind Vaults, Zul'Gurub, Silithus, Ironforge, Mirage Raceway, War Effort, The Cleaner).
+
+The installers of the core apply them to the converted world (`sql/base`): selection `rows` applies 63 and 64, selection `both` applies 63 only
+(its C++ modules run the content of 64), selection `all` applies neither. They are not part of the stock route (`apply.py`): they need the
+converted world. Both are idempotent; 64 applies after 63.
 
 ## Source
 
